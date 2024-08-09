@@ -1,0 +1,180 @@
+package org.aol.testbase;
+
+import java.io.File;
+import java.io.FileReader;
+import java.io.IOException;
+import java.net.URL;
+import java.text.SimpleDateFormat;
+import java.time.Duration;
+import java.util.Date;
+import java.util.Properties;
+
+import org.apache.commons.lang3.RandomStringUtils;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.Platform;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.remote.DesiredCapabilities;
+import org.openqa.selenium.remote.RemoteWebDriver;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Parameters;
+
+import com.google.common.io.Files;
+
+public class BaseClass 
+{
+	static public WebDriver driver;
+	public Logger logger;
+	public Properties properties;
+
+	//setUp Method
+	@BeforeClass(groups = {"sanity", "regression", "master"})
+	@Parameters({"os","browser"})
+	public void setup(String os,String br) throws IOException 
+	{
+		// Loading properties file
+		FileReader file = new FileReader(".//src//test//resources//config.properties");
+		properties = new Properties();
+		properties.load(file);
+
+		// Loading log4j
+		logger = LogManager.getLogger(this.getClass());
+
+		// Setting Execution Environment
+		if(properties.getProperty("execution_env").equalsIgnoreCase("remote"))
+		{
+			DesiredCapabilities capabilities=new DesiredCapabilities();
+			//Setting Os
+			if(os.equalsIgnoreCase("windows"))
+			{
+				capabilities.setPlatform(Platform.WINDOWS);
+			}
+			else if(os.equalsIgnoreCase("linux"))
+			{
+				capabilities.setPlatform(Platform.LINUX);
+			}
+			else if (os.equalsIgnoreCase("mac"))
+			{
+				capabilities.setPlatform(Platform.MAC);
+			}
+			else
+			{
+				System.out.println("No matching os");
+				return;
+			}
+			//Setting browser
+			switch(br.toLowerCase())
+			{
+			case "chrome": capabilities.setBrowserName("chrome"); break;
+			case "edge": capabilities.setBrowserName("MicrosoftEdge"); break;
+			case "firefox": capabilities.setBrowserName("firefox"); break;
+			default: System.out.println("No matching browser"); return;
+			}
+			driver=new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"),capabilities);
+		}
+		//Setting Local Env.
+		if(properties.getProperty("execution_env").equalsIgnoreCase("local"))
+		{
+			//Setting linux
+			if (os.equalsIgnoreCase("linux") && br.equalsIgnoreCase("chrome")) 
+			{
+				System.setProperty("webdriver.chrome.driver", "/usr/bin/chromedriver");
+				ChromeOptions options = new ChromeOptions(); 
+				options.addArguments("--headless");
+				options.addArguments("--no-sandbox");
+				options.addArguments("--disable-dev-shm-usage");
+				options.addArguments("--remote-allow-origins=*");
+				options.addArguments("--disable-gpu"); // Applicable to Windows OS only
+				options.addArguments("--window-size=1920,1080");
+				driver = new ChromeDriver(options);
+			}
+			else 
+			{
+				switch(br.toLowerCase()) 
+				{ 
+				case "chrome" : driver=new ChromeDriver(); break;
+				case "edge" : driver=new EdgeDriver(); break; 
+				case "firefox": driver=new FirefoxDriver(); break; 
+				default : System.out.println("Invalid browser name.."); 
+				return; 
+				}
+			}
+		}
+		driver.manage().deleteAllCookies();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
+		driver.manage().window().maximize();
+		driver.get(properties.getProperty("appURL"));
+	}
+
+	@AfterClass(groups = {"sanity", "regression", "master"})
+	public void tearDown() 
+	{
+		if (driver != null) 
+		{
+			driver.quit();
+		}
+	}
+
+	// Random String Methods
+	public String randomString() 
+	{
+		return RandomStringUtils.randomAlphabetic(5);
+	}
+
+	public String randomNumber(int len) 
+	{
+		return RandomStringUtils.randomNumeric(len);
+	}
+
+	public String randomAlphaNumeric() {
+		String str = RandomStringUtils.randomAlphabetic(3);
+		String num = RandomStringUtils.randomNumeric(3);
+		return (str + "@" + num);
+	}
+
+	public String randomGmail() {
+		String str = RandomStringUtils.randomAlphabetic(3);
+		return (str + "@" + "gmail" + '.' + "com");
+	}
+
+	// Capture screenshot
+	public String captureScreen(String tname) {
+		String timeStamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
+		TakesScreenshot takesScreenshot = (TakesScreenshot) driver;
+		File sourceFile = takesScreenshot.getScreenshotAs(OutputType.FILE);
+		String destFilePath = System.getProperty("user.dir") + "//screenshots//" + tname + "_" + timeStamp + ".png";
+		File destFile = new File(destFilePath);
+		try {
+			Files.copy(sourceFile, destFile);
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+		return destFilePath;
+	}
+
+	public void switchToWindow() 
+	{
+		for (String winHandle : driver.getWindowHandles()) 
+		{
+			driver.switchTo().window(winHandle);
+		}
+	}
+	public void scrollIntoView(WebElement element) 
+	{
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+		// Scrolling down the page till the element is found
+		js.executeScript("arguments[0].scrollIntoView(true);", element);
+	}
+}
+
+

@@ -1,0 +1,283 @@
+package org.aol.pages;
+
+import java.util.List;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.FindBys;
+
+
+public class CourseDetailsPage extends BasePage
+{
+	public CourseDetailsPage(WebDriver driver)
+	{
+		super(driver);
+	}
+
+	/************************* Elements *************************/
+
+	@FindBy(xpath="//span[text()='Course Details']") 
+	WebElement courseDetailsHeading;
+	
+	@FindBy(xpath="//button[contains(@class,'px-4 text-sm')]") 
+	public WebElement courseTypeDropDownBtn;
+
+	@FindBy(xpath="//div[@data-value='47']") 
+	public WebElement ArtOfLivingPart1;
+
+	@FindBy(xpath="//span[text()='Course type is a required field']") 
+	public WebElement courseTypeIsRequiredErrorMsg;
+
+	@FindBy(xpath="(//select)[2]") 
+	public WebElement selectCourseNameDropDown;
+
+	@FindBy(xpath="//span[text()='Course Name is a required field']") 
+	public WebElement courseNameIsRequiredErrorMsg;
+
+	@FindBy(xpath="//input[contains(@class,'undefined')]") 
+	WebElement teacherField;
+
+	@FindBy(xpath="//div[text()='Enter Teacher Name']") 
+	WebElement assistantTeacherFiled;
+	
+	@FindBy(xpath="(//button[text()='Add'])[1]")
+	public WebElement TeacherAddBtn;
+	
+	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	List<WebElement> listOfTeachers;
+
+	@FindBy(xpath="(//button[text()='Add'])[1]") 
+	WebElement addAssistantTeacherBtn;
+
+	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	List<WebElement> listOfAssistantTeachers;
+
+	@FindBy(xpath="(//button[text()='Add'])[2]") 
+	WebElement addTaughtLanguageBtn;
+
+	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	public List<WebElement> listOfTaughtLanguges;
+
+	@FindBy(xpath="(//button[text()='Add'])[3]") 
+	WebElement addTranslationLanguageBtn;
+
+	@FindBy(xpath="//div[text()='Select translation languages']") 
+	WebElement translationLanguageField;
+
+	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	public List<WebElement> listOfTranslationLanguges;
+
+	@FindBy(xpath="//input[@placeholder='Enter no. of attendees']") 
+	WebElement maxCapacityField;
+	
+	@FindBy(xpath="//button[@id='31']")
+	WebElement publicRadioBtn;
+	
+	@FindBy(xpath="//button[@id='32']")
+	WebElement privateRadioBtn;
+
+	@FindBy(xpath="//input[@type='radio' and @value='31']") 
+	WebElement publicRadioCheck;
+
+	@FindBy(xpath="//input[@type='radio' and @value='32']") 
+	WebElement privateRadioCheck;
+
+	@FindBy(xpath="//button[text()='Next']") 
+	WebElement nextBtn;
+
+	@FindBy(xpath="//button[text()='Previous']") 
+	WebElement previousBtn;
+
+	@FindBy(xpath="//span[text()='At least 2 teachers are required for co-teaching']") 
+	WebElement atLeast2TeachersRequiredErrorMsg;
+
+	/************************* Actions *************************/
+	
+	public void clickOnCourseTypeDropdownBtn()
+	{
+		courseTypeDropDownBtn.click();
+	}
+	
+	public void clickOnArtOfLivingPart1()
+	{
+		ArtOfLivingPart1.click();
+	}
+	
+	public void clickOnTeacherAddBtn()
+	{
+		TeacherAddBtn.click();
+	}
+	public void selectTeacher(String teacherName)
+	{
+		for (WebElement teacher : listOfTeachers)
+		{
+			if (teacher.getText().equals(teacherName))
+			{
+				teacher.click();
+				break;
+			}
+		}
+	}
+	public void clickOnAddAssistantTeacherBtn()
+	{
+		addAssistantTeacherBtn.click();
+	}
+	public void clickOnAddTaughtLanguageBtn()
+	{
+		addTaughtLanguageBtn.click();
+	}
+	public void clickOnAddTranslationLanguageBtn()
+	{
+		addTranslationLanguageBtn.click();
+	}
+	public void clickOnTranslationLangugeField()
+	{
+		translationLanguageField.click();
+	}
+	public void enterTheMaxCapcity(String value)
+	{
+		maxCapacityField.sendKeys(value);
+	}
+	public void clickOnPublicRadioBtn()
+	{
+		publicRadioBtn.click();
+	}
+	public void clickOnPrivateRadioBtn()
+	{
+		privateRadioBtn.click();
+	}
+	public void clickOnPreviousBtn()
+	{
+		previousBtn.click();
+	}
+	public void clickOnNextBtn()
+	{
+		nextBtn.click();
+	}
+	public void selectAssistantTeacher(String teacher)
+	{
+		for (WebElement assitantTeacher : listOfAssistantTeachers) 
+		{
+			if (assitantTeacher.getText().equals(teacher)) 
+			{
+				assitantTeacher.click();
+				break;
+			}
+		}
+	}
+	public void selectTaughtLanguage(String language) 
+	{
+		List<WebElement> languages = listOfTaughtLanguges;
+		for (WebElement lang : languages) 
+		{
+			if (lang.getText().equals(language)) 
+			{
+				lang.click();
+				break;
+			}
+		}
+	}
+	public void selectTranslationLanguage(String language) 
+	{
+		List<WebElement> languages = listOfTranslationLanguges;
+		for(WebElement lang : languages) 
+		{
+			if (lang.getText().equals(language)) 
+			{
+				lang.click();
+				break;
+			}
+		}
+	}
+
+	public boolean isCourseDetailsPageDisplayed() 
+	{
+		if(courseDetailsHeading.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isCourseTypeIsRequiredFieldErrorMsgDisplayed() 
+	{
+		if(courseTypeIsRequiredErrorMsg.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isCourseNameIsRequiredFieldErrorMsgDisplayed() 
+	{
+		if(courseNameIsRequiredErrorMsg.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isTeacherFieldIsDisabled() 
+	{
+		if(teacherField.isEnabled()) 
+		{
+			return false;
+		}
+		return true;
+	}
+	public boolean isAtLeast2TeachersRequiredErrorMsgDisplayed() 
+	{
+		if(atLeast2TeachersRequiredErrorMsg.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isAssistantTeacherFieldIsDisplayed() 
+	{
+		if(addAssistantTeacherBtn.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isLanguagesTaughtFieldIsDisplayed() 
+	{
+		if(addTaughtLanguageBtn.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isTranslationLanguagesFieldIsDisplayed() 
+	{
+		if(addTranslationLanguageBtn.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+
+	public boolean isMaxCapacityFieldIsDisplayedAndEnabled() 
+	{
+		if(maxCapacityField.isDisplayed() && maxCapacityField.isEnabled()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isPublicRadioBtnSelected() 
+	{
+		if(publicRadioCheck.isSelected()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isPrivateRadioBtnSelected() 
+	{
+		if(privateRadioCheck.isSelected()) 
+		{
+			return true;
+		}
+		return false;
+	}
+}

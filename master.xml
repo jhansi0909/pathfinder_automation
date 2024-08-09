@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+	<listeners>
+		<listener class-name="org.aol.utilities.ExtentReportManager" />
+	</listeners>
+	<test name="chrometest">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="org.aol.tests.BX_LF_TC_001" />
+			<class name="org.aol.tests.BX_NC_TC_002" />
+			<class name="org.aol.tests.BX_NC_TC_003" />
+			<class name="org.aol.tests.BX_NC_TC_004" />
+			<class name="org.aol.tests.BX_NC_TC_005" />
+			<!--<class name="org.aol.tests.BX_NC_TC_006" />
+			<class name="org.aol.tests.BX_NC_TC_007" />
+			<class name="org.aol.tests.BX_NC_TC_008" />
+			<class name="org.aol.tests.BX_NC_TC_009" />
+			<class name="org.aol.tests.BX_NC_TC_010" />
+			<class name="org.aol.tests.BX_NC_TC_011" />
+			<class name="org.aol.tests.BX_NC_TC_012" />
+			<class name="org.aol.tests.BX_NC_TC_013" />
+			<class name="org.aol.tests.BX_NC_TC_014" />
+			<class name="org.aol.tests.BX_NC_TC_015" />
+			<class name="org.aol.tests.BX_NC_TC_016" />
+			<class name="org.aol.tests.BX_NC_TC_017" />
+			<class name="org.aol.tests.BX_NC_TC_018" />
+			<class name="org.aol.tests.BX_NC_TC_019" />
+			<class name="org.aol.tests.BX_NC_TC_020" />
+			<class name="org.aol.tests.BX_NC_TC_021" />
+			<class name="org.aol.tests.BX_NC_TC_022" />
+			<class name="org.aol.tests.BX_NC_TC_023" />
+			<class name="org.aol.tests.BX_NC_TC_024" />
+			<class name="org.aol.tests.BX_NC_TC_025" />
+			<class name="org.aol.tests.BX_NC_TC_026" />
+			<class name="org.aol.tests.BX_NC_TC_027" />
+			<class name="org.aol.tests.BX_NC_TC_028" />
+			<class name="org.aol.tests.BX_NC_TC_029" />
+			<class name="org.aol.tests.BX_NC_TC_030" />
+			<class name="org.aol.tests.BX_NC_TC_031" />
+			<class name="org.aol.tests.BX_NC_TC_032" />
+			<class name="org.aol.tests.BX_NC_TC_033" />
+			<class name="org.aol.tests.BX_NC_TC_034" />
+			<class name="org.aol.tests.BX_NC_TC_035" />
+			<class name="org.aol.tests.BX_NC_TC_036" />
+			<class name="org.aol.tests.BX_NC_TC_037" />
+			<class name="org.aol.tests.BX_NC_TC_038" />
+			<class name="org.aol.tests.BX_NC_TC_039" />
+			<class name="org.aol.tests.BX_NC_TC_040" />
+			<class name="org.aol.tests.BX_NC_TC_041" />
+			<class name="org.aol.tests.BX_NC_TC_042" />
+			<class name="org.aol.tests.BX_NC_TC_043" />
+			<class name="org.aol.tests.BX_NC_TC_044" />
+			<class name="org.aol.tests.BX_NC_TC_045" />
+			<class name="org.aol.tests.BX_NC_TC_046" />
+			<class name="org.aol.tests.BX_NC_TC_047" />
+			<class name="org.aol.tests.BX_NC_TC_048" />
+			<class name="org.aol.tests.BX_NC_TC_049" />
+			<class name="org.aol.tests.BX_NC_TC_050" />
+			<class name="org.aol.tests.BX_NC_TC_051" />
+			<class name="org.aol.tests.RX_PR_TC_101" />-->
+		</classes>
+	</test>
+	<!--<test name="edgetest">
+		<parameter name="os" value="windows" />
+		<parameter name="browser" value="edge" />
+		<classes>
+			<class name="org.aol.tests.RX_PR_TC_101" />
+		</classes>
+	</test>-->
+</suite>

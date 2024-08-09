@@ -1,0 +1,241 @@
+16:18:06.252 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+16:18:15.041 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+16:18:15.113 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+16:18:16.860 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+16:18:27.861 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+16:18:27.977 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+16:18:28.076 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+16:18:32.218 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+17:50:27.713 [main] INFO  org.aol.tests.BX_LF_TC_001 - **** Starting BX_LF_TC_001_Login_Test  ****
+17:50:27.727 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on login page
+17:50:27.782 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering email.
+17:50:33.511 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering password.
+17:50:33.750 [main] INFO  org.aol.tests.BX_LF_TC_001 - User clicked on login Button.
+17:50:36.927 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on Home.
+17:55:28.854 [main] INFO  org.aol.tests.BX_LF_TC_001 - **** Starting BX_LF_TC_001_Login_Test  ****
+17:55:28.868 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on login page
+17:55:28.920 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering email.
+17:55:32.866 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering password.
+17:55:33.117 [main] INFO  org.aol.tests.BX_LF_TC_001 - User clicked on login Button.
+17:55:34.765 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on Home.
+17:55:45.673 [main] INFO  org.aol.tests.BX_LF_TC_001 - Verifaction of visibility of home page
+17:55:45.744 [main] INFO  org.aol.tests.BX_LF_TC_001 - home page displayed
+10:47:49.660 [main] INFO  org.aol.tests.BX_LF_TC_001 - **** Starting BX_LF_TC_001_Login_Test  ****
+10:47:49.676 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on login page
+10:47:49.736 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering email.
+10:47:56.019 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering password.
+10:47:56.246 [main] INFO  org.aol.tests.BX_LF_TC_001 - User clicked on login Button.
+10:47:57.653 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on Home.
+10:48:07.773 [main] INFO  org.aol.tests.BX_LF_TC_001 - Verifaction of visibility of home page
+10:48:07.862 [main] INFO  org.aol.tests.BX_LF_TC_001 - home page displayed
+10:49:55.299 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Teaching_Field_Test  ****
+10:49:55.313 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on login page
+10:49:55.363 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering email.
+10:50:00.159 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering password.
+10:50:00.375 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on login Button.
+10:50:01.767 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Home.
+10:50:11.885 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on Course Link.
+10:50:12.089 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on New Course Link.
+10:50:12.292 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Basic Details Page.
+10:50:14.143 [main] INFO  org.aol.tests.BX_NC_TC_002 - Verification of Teaching This Course Field
+11:16:20.261 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Teaching_Field_Test  ****
+11:16:20.277 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on login page
+11:16:20.336 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering email.
+11:16:25.131 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering password.
+11:16:25.376 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on login Button.
+11:16:26.799 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Home.
+11:16:37.561 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on Course Link.
+11:16:37.825 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on New Course Link.
+11:16:38.066 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Basic Details Page.
+11:16:39.166 [main] INFO  org.aol.tests.BX_NC_TC_002 - Verification of Teaching This Course Field
+11:21:08.213 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Teaching_Field_Test  ****
+11:21:08.229 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on login page
+11:21:08.279 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering email.
+11:21:12.916 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering password.
+11:21:13.113 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on login Button.
+11:21:14.419 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Home.
+11:21:26.770 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on Course Link.
+11:21:27.071 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on New Course Link.
+11:21:27.451 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Basic Details Page.
+11:21:28.197 [main] INFO  org.aol.tests.BX_NC_TC_002 - Verification of Teaching This Course Field
+11:29:11.384 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Teaching_Field_Test  ****
+11:29:11.388 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on login page
+11:29:11.403 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering email.
+11:29:15.530 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering password.
+11:29:15.609 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on login Button.
+11:29:16.603 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Home.
+11:29:27.400 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on Course Link.
+11:29:27.479 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on New Course Link.
+11:29:27.553 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Basic Details Page.
+11:29:29.434 [main] INFO  org.aol.tests.BX_NC_TC_002 - Verification of Teaching This Course Field
+11:31:47.572 [main] INFO  org.aol.tests.BX_NC_TC_003 - **** Starting BX_NC_TC_003_Co-Teaching_Field_Test  ****
+11:31:47.575 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on login page
+11:31:47.594 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering email.
+11:31:53.373 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering password.
+11:31:53.462 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on login Button.
+11:31:54.485 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Home.
+11:32:04.960 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on Course Link.
+11:32:05.022 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on New Course Link.
+11:32:05.104 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Basic Details Page.
+11:32:06.092 [main] INFO  org.aol.tests.BX_NC_TC_003 - Verification of Co-Teaching This Course Field
+11:34:47.996 [main] INFO  org.aol.tests.BX_NC_TC_003 - **** Starting BX_NC_TC_003_Co-Teaching_Field_Test  ****
+11:34:48.001 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on login page
+11:34:48.018 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering email.
+11:34:53.280 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering password.
+11:34:53.369 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on login Button.
+11:34:54.435 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Home.
+11:35:04.285 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on Course Link.
+11:35:04.362 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on New Course Link.
+11:35:04.439 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Basic Details Page.
+11:35:05.389 [main] INFO  org.aol.tests.BX_NC_TC_003 - Verification of Co-Teaching This Course Field
+11:38:19.960 [main] INFO  org.aol.tests.BX_NC_TC_003 - **** Starting BX_NC_TC_003_Co-Teaching_Field_Test  ****
+11:38:19.963 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on login page
+11:38:19.976 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering email.
+11:38:23.669 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering password.
+11:38:23.732 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on login Button.
+11:38:24.730 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Home.
+11:38:33.987 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on Course Link.
+11:38:34.066 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on New Course Link.
+11:38:34.138 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Basic Details Page.
+11:38:35.089 [main] INFO  org.aol.tests.BX_NC_TC_003 - Verification of Co-Teaching This Course Field
+11:41:14.594 [main] INFO  org.aol.tests.BX_NC_TC_004 - **** Starting BX_NC_TC_004_Organizing_Field_Test  ****
+11:41:14.596 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on login page
+11:41:14.601 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering email.
+11:41:18.628 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering password.
+11:41:18.720 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on login Button.
+11:41:19.740 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Home.
+11:41:29.261 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on Course Link.
+11:41:29.339 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on New Course Link.
+11:41:29.409 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Basic Details Page.
+11:41:30.476 [main] INFO  org.aol.tests.BX_NC_TC_004 - Verification of Organizing This Course Field
+11:42:39.163 [main] INFO  org.aol.tests.BX_NC_TC_004 - **** Starting BX_NC_TC_004_Organizing_Field_Test  ****
+11:42:39.167 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on login page
+11:42:39.183 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering email.
+11:42:42.258 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering password.
+11:42:42.353 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on login Button.
+11:42:43.484 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Home.
+11:42:53.109 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on Course Link.
+11:42:53.186 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on New Course Link.
+11:42:53.253 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Basic Details Page.
+11:42:54.344 [main] INFO  org.aol.tests.BX_NC_TC_004 - Verification of Organizing This Course Field
+11:44:16.004 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+11:44:16.008 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+11:44:16.013 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+11:44:20.443 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+11:44:20.528 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+11:44:21.641 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+11:44:31.470 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+11:44:31.548 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+11:44:31.629 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+11:44:32.412 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+11:44:35.021 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+12:16:59.697 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+12:16:59.699 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+12:16:59.712 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+12:17:04.476 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+12:17:04.572 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+12:17:05.553 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+12:17:14.757 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+12:17:14.846 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+12:17:14.911 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+12:17:15.827 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+12:17:18.474 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+12:17:18.614 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+12:17:18.776 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Course Details Page.
+12:17:20.791 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Select Course Type
+16:07:44.737 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+16:07:44.758 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+16:07:44.837 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+16:07:49.458 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+16:07:49.679 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+16:07:51.063 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+16:08:00.746 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+16:08:01.057 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+16:08:01.395 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+16:08:02.450 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+16:08:04.275 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+16:08:05.906 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+16:08:06.414 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Course Details Page.
+16:08:07.466 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Select Course Type
+16:09:40.294 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+16:09:40.305 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+16:09:40.370 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+16:09:44.788 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+16:09:45.077 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+16:09:46.443 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+16:09:57.007 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+16:09:57.242 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+16:09:57.438 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+16:09:58.752 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+16:10:00.483 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+16:10:01.950 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+16:10:02.291 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Course Details Page.
+16:10:03.327 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Select Course Type
+16:12:38.345 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+16:12:38.345 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+16:12:38.405 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+16:12:43.211 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+16:12:43.431 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+16:12:44.741 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+16:12:55.519 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+16:12:55.771 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+16:12:56.112 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+16:12:57.042 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+16:12:58.967 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+16:13:00.450 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+16:13:00.900 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Course Details Page.
+16:13:01.935 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Select Course Type
+16:13:03.515 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+16:16:09.018 [main] INFO  org.aol.tests.BX_LF_TC_001 - **** Starting BX_LF_TC_001_Login_Test  ****
+16:16:09.033 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on login page
+16:16:09.085 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering email.
+16:16:13.753 [main] INFO  org.aol.tests.BX_LF_TC_001 - User entering password.
+16:16:13.972 [main] INFO  org.aol.tests.BX_LF_TC_001 - User clicked on login Button.
+16:16:15.763 [main] INFO  org.aol.tests.BX_LF_TC_001 - User is on Home.
+16:16:26.433 [main] INFO  org.aol.tests.BX_LF_TC_001 - Verifaction of visibility of home page
+16:16:26.530 [main] INFO  org.aol.tests.BX_LF_TC_001 - home page displayed
+16:16:54.176 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Teaching_Field_Test  ****
+16:16:54.176 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on login page
+16:16:54.176 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering email.
+16:16:58.516 [main] INFO  org.aol.tests.BX_NC_TC_002 - User entering password.
+16:16:58.737 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on login Button.
+16:17:00.534 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Home.
+16:17:11.020 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on Course Link.
+16:17:11.243 [main] INFO  org.aol.tests.BX_NC_TC_002 - User clicked on New Course Link.
+16:17:11.464 [main] INFO  org.aol.tests.BX_NC_TC_002 - User is on Basic Details Page.
+16:17:12.714 [main] INFO  org.aol.tests.BX_NC_TC_002 - Verification of Teaching This Course Field
+16:17:41.889 [main] INFO  org.aol.tests.BX_NC_TC_003 - **** Starting BX_NC_TC_003_Co-Teaching_Field_Test  ****
+16:17:41.889 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on login page
+16:17:41.893 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering email.
+16:17:45.704 [main] INFO  org.aol.tests.BX_NC_TC_003 - User entering password.
+16:17:45.918 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on login Button.
+16:17:47.280 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Home.
+16:17:57.960 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on Course Link.
+16:17:58.188 [main] INFO  org.aol.tests.BX_NC_TC_003 - User clicked on New Course Link.
+16:17:58.402 [main] INFO  org.aol.tests.BX_NC_TC_003 - User is on Basic Details Page.
+16:17:59.487 [main] INFO  org.aol.tests.BX_NC_TC_003 - Verification of Co-Teaching This Course Field
+16:18:28.509 [main] INFO  org.aol.tests.BX_NC_TC_004 - **** Starting BX_NC_TC_004_Organizing_Field_Test  ****
+16:18:28.509 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on login page
+16:18:28.511 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering email.
+16:18:32.396 [main] INFO  org.aol.tests.BX_NC_TC_004 - User entering password.
+16:18:32.601 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on login Button.
+16:18:34.025 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Home.
+16:18:44.542 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on Course Link.
+16:18:44.868 [main] INFO  org.aol.tests.BX_NC_TC_004 - User clicked on New Course Link.
+16:18:45.216 [main] INFO  org.aol.tests.BX_NC_TC_004 - User is on Basic Details Page.
+16:18:46.044 [main] INFO  org.aol.tests.BX_NC_TC_004 - Verification of Organizing This Course Field
+16:19:16.478 [main] INFO  org.aol.tests.BX_NC_TC_005 - **** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****
+16:19:16.478 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on login page
+16:19:16.478 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering email.
+16:19:21.175 [main] INFO  org.aol.tests.BX_NC_TC_005 - User entering password.
+16:19:21.404 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on login Button.
+16:19:22.912 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Home.
+16:19:33.429 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on Course Link.
+16:19:33.677 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on New Course Link.
+16:19:33.972 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Basic Details Page.
+16:19:34.970 [main] INFO  org.aol.tests.BX_NC_TC_005 - User clicked on CoTeaching This Course Radio Button
+16:19:36.771 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Selecting the orgnization
+16:19:38.612 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
+16:19:38.992 [main] INFO  org.aol.tests.BX_NC_TC_005 - User is on Course Details Page.
+16:19:40.037 [main] INFO  org.aol.tests.BX_NC_TC_005 - User Select Course Type
+16:19:41.578 [main] INFO  org.aol.tests.BX_NC_TC_005 - User click on the next button
