@@ -8,13 +8,13 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="org.aol.tests.BX_NC_TC_005">
+      <class name="org.aol.tests.BX_NC_TC_009">
         <methods>
-          <include name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching"/>
+          <include name="verifyCourseNameIsARequiredField"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- org.aol.tests.BX_NC_TC_005 -->
+      </class> <!-- org.aol.tests.BX_NC_TC_009 -->
     </classes>
   </test> <!-- chrometest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -8,7 +8,6 @@ import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
 import org.aol.testbase.BaseClass;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -16,9 +15,9 @@ import org.testng.annotations.Test;
 public class BX_NC_TC_009 extends BaseClass
 {
 	@Test(groups = {"sanity", "regression", "master"})
-	public void verifyCourseNameIsARequiredField() throws InterruptedException 
+	public void verifyAddAssistantTeacherFieldIsDisplayed() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_009_Course_Name_DropDown_Test  ****");
+		logger.info("**** Starting BX_NC_TC_009_Add_Assistant_Teacher_Field_Test****");
 
 		logger.info("User is on login page");
 		LoginPage loginPage = new LoginPage(driver);
@@ -52,10 +51,10 @@ public class BX_NC_TC_009 extends BaseClass
 		logger.info("User Clicks on Teaching This Course ");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
 		
-		Thread.sleep(2000);
-		logger.info("User Should Select the Organization.");
-		Select selectOrgnization = new Select(basicDetailsPage.selectOrgnizationDropDown);
-		selectOrgnization.selectByVisibleText("Art of Living Foundation Canada");
+		Thread.sleep(1000);
+		logger.info("User Selecting the orgnization");
+		basicDetailsPage.clickOnSelectOrgnizationBtn();
+		basicDetailsPage.clickOnAOLFoundationCanada();
 		
 		logger.info("User Clicks on Next Button");
 		basicDetailsPage.clickOnNextBtn();
@@ -63,16 +62,11 @@ public class BX_NC_TC_009 extends BaseClass
 		logger.info("User is On Course Details Page");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
 		
-		Thread.sleep(2000);
-		logger.info("User Should Select Course Type");
-		Select selectCourseType = new Select(courseDetailsPage.selectCourseTypeDropDown);
-		selectCourseType.selectByVisibleText("Advanced Art of Meditation");
-		
 		Thread.sleep(1000);
-		logger.info("User Clicks on Next Button");
-		courseDetailsPage.clickOnNextBtn();
+		logger.info("User Select Course Type");
+		courseDetailsPage.clickOnCourseTypeDropdownBtn();
+		courseDetailsPage.clickOnArtOfLivingPart1();
 		
-		Thread.sleep(1000);
-		Assert.assertTrue(courseDetailsPage.isCourseNameIsRequiredFieldErrorMsgDisplayed());
+		Assert.assertTrue(courseDetailsPage.isAssistantTeacherFieldIsDisplayed());
 	}
 }
