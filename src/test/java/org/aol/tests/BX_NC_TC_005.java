@@ -68,7 +68,7 @@ public class BX_NC_TC_005 extends BaseClass
 		Thread.sleep(1000);
 		logger.info("User Select Course Type");
 		courseDetailsPage.clickOnCourseTypeDropdownBtn();
-		courseDetailsPage.clickOnArtOfLivingPart1();
+		courseDetailsPage.clickOnSahajSamadhiMeditation();
 		
 		Thread.sleep(1000);
 		scrollIntoView(basicDetailsPage.nextBtn);

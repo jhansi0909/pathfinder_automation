@@ -4,14 +4,16 @@ import java.time.Duration;
 
 import org.aol.pages.AccommodationPage;
 import org.aol.pages.BasicDetailsPage;
+import org.aol.pages.ContactInfoPage;
 import org.aol.pages.CourseDetailsPage;
 import org.aol.pages.FeesPage;
 import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
 import org.aol.pages.TimeAndVenuePage;
 import org.aol.testbase.BaseClass;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -19,9 +21,9 @@ import org.testng.annotations.Test;
 public class BX_NC_TC_033 extends BaseClass
 {
 	@Test(groups = {"sanity", "regression", "master"})
-	public void verifyAccomodationIsNotAllowedForNonResidentialCourse() throws InterruptedException 
+	public void verifyNextButtonOnAccommodationPage() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_033_Non_Residential_Course_Test****");
+		logger.info("**** Starting BX_NC_TC_033_Next_Button_Test****");
 
 		logger.info("User is on login page");
 		LoginPage loginPage = new LoginPage(driver);
@@ -55,10 +57,10 @@ public class BX_NC_TC_033 extends BaseClass
 		logger.info("User Clicks on Teaching This Course ");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
 
-		Thread.sleep(2000);
-		logger.info("User Should Select the Organization.");
-		Select selectOrgnization = new Select(basicDetailsPage.selectOrgnizationDropDown);
-		selectOrgnization.selectByVisibleText("Art of Living Foundation Canada");
+		Thread.sleep(1000);
+		logger.info("User Selecting the orgnization");
+		basicDetailsPage.clickOnSelectOrgnizationBtn();
+		basicDetailsPage.clickOnAOLFoundationCanada();
 
 		logger.info("User Clicks on Next Button");
 		basicDetailsPage.clickOnNextBtn();
@@ -66,83 +68,91 @@ public class BX_NC_TC_033 extends BaseClass
 		logger.info("User is On Course Details Page");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
 
-		logger.info("User Should Select Course Type");
-		Thread.sleep(2000);
-		Select selectCourseType = new Select(courseDetailsPage.selectCourseTypeDropDown);
-		selectCourseType.selectByVisibleText("Advanced Art of Meditation");
-		selectCourseType.selectByVisibleText("Online Happiness Program");
+		Thread.sleep(1000);
+		logger.info("User Select Course Type");
+		courseDetailsPage.clickOnCourseTypeDropdownBtn();
+		courseDetailsPage.clickOnSahajSamadhiMeditation();
 
-		logger.info("User Should Select Taught Language");
-		courseDetailsPage.selectTaughtLanguage("English");
+		logger.info("User Should Click on Add Assitant Teacher Button");
+		courseDetailsPage.clickOnAddAssistantTeacherBtn();
 
-		logger.info("User click Add Translation Language Button");
-		courseDetailsPage.clickOnAddTranslationLanguageBtn();
-
-		logger.info("User Should Select Translation Language");
-		courseDetailsPage.selectTaughtLanguage("French");
+		logger.info("User Select Assistant Teacher");
+		courseDetailsPage.enterAssistantTeacherName("A");
+		courseDetailsPage.selectAssistantTeacher("Venkat IE");
+		courseDetailsPage.clickOnEmptySpaceForEscape();
 
 		logger.info("User Should Enter Max Capcity");
 		courseDetailsPage.enterTheMaxCapcity("100");
 
+		logger.info("User Should Click On Private Radion Button");
+		courseDetailsPage.clickOnPrivateRadioBtn();
+
+		logger.info("User Should Click On Public Radion Button");
+		courseDetailsPage.clickOnPublicRadioBtn();
+
 		logger.info("User Should Click On Next Button");
 		courseDetailsPage.clickOnNextBtn();
-		
-		logger.info("User Should Enter Online URL");
+
+		logger.info("User Should Click on View All Button");
 		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
-		timeAndVenuePage.enterOnlineURL("https://www.google.com/");
-		
-		logger.info("User Should click on select state button");
-		timeAndVenuePage.clickOnSelectStateButtonOnlinePgm();
-		
-		Thread.sleep(1000);
-		logger.info("User Should select the state");
-		timeAndVenuePage.selectState("Alberta");
-		
-		logger.info("User Should click on select city button");
-		timeAndVenuePage.clickOnSelectCityButtonOnlinePgm();
-		
-		Thread.sleep(1000);
-		logger.info("User Should select the city");
-		timeAndVenuePage.selectCity("Camrose");
-		
-		Thread.sleep(1000);
-		logger.info("User Should click on select center button");
-		timeAndVenuePage.clickOnSelectLocalCenterButtonOnlinePgm();
-		
-		logger.info("User Should select the center");
-		timeAndVenuePage.selectCenter("Calgary");
-		
-		logger.info("User Should Click Time Zone and Select 24 hour Format");
-		timeAndVenuePage.clickOnSelectTimeZoneButtonOnlinePgm();
-		timeAndVenuePage.selectTimeZone("24 Hour Format");
+		timeAndVenuePage.clickOnViewAllButton();
+
+		logger.info("User Should Click on Sumeru Mandap CheckBox");
+		timeAndVenuePage.clickOnSumeruMandapCheckbox();
+
+		logger.info("User Should Click on Existing Venue Save Button");
+		timeAndVenuePage.clickOnExistingVenueSaveButton();
 
 		logger.info("User Should Select Date");
 		timeAndVenuePage.clickOnSelectDateButton();
 		timeAndVenuePage.clickOnNextMonthButton();
 		timeAndVenuePage.selectDate("15");
 		timeAndVenuePage.clickOnDateSaveButton();
-		
+
 		logger.info("User Should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
 		timeAndVenuePage.enterStartHour("09");
 		timeAndVenuePage.enterStartMinutes("30");
-		
+		timeAndVenuePage.selectAMOrPM("AM");
+
 		logger.info("User Should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
-		timeAndVenuePage.enterEndHour("18");
+		timeAndVenuePage.enterEndHour("06");
 		timeAndVenuePage.enterEndMinutes("30");
-		
-		logger.info("User Should click next button on Times and Venue Page.");
+		timeAndVenuePage.selectAMOrPM("PM");
+
+		logger.info("User Should add one more session.");
+		timeAndVenuePage.clickOnAddSessionButton();
+
+		logger.info("User Should click on Next Button");
 		timeAndVenuePage.clickOnNextBtn();
-		
-		Thread.sleep(1000);
-		logger.info("User Should click next button on Fees Page.");
+
+		logger.info("User Should click on next button of Fees Page.");
 		FeesPage feesPage = new FeesPage(driver);
+		Actions action = new Actions(driver);
+		action.sendKeys(Keys.PAGE_DOWN).perform();
 		feesPage.clickOnNextBtn();
+
 		
-		Thread.sleep(1000);
 		AccommodationPage accommodationPage = new AccommodationPage(driver);
-		Assert.assertTrue(accommodationPage.isNoResidentialCourseBtnIsSelected());
-		Assert.assertTrue(accommodationPage.isYesResidentialCourseBtnIsDisabled());
+		
+		logger.info("User Should Select Accommodation Type");
+		accommodationPage.clickOnAccomodationTypeDropdown();
+		accommodationPage.selectAccomodationType("Single accommodation");
+		
+		logger.info("User Should enter Fee Per Person");
+		Thread.sleep(1000);
+		accommodationPage.enterFeePerPerson("100");
+		
+		logger.info("User Should Enter Number Of Spot");
+		Thread.sleep(1000);
+		accommodationPage.enterNumberOfSpot("50");
+		
+		logger.info("Click on Next button.");
+		accommodationPage.clickOnNextBtn();
+		
+		logger.info("verification of ContactInfo Page Diplayed");
+		ContactInfoPage contactInfoPage = new ContactInfoPage(driver);
+		Assert.assertTrue(contactInfoPage.isContactNameFieldDisplayed());
 	}
 }

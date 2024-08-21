@@ -17,70 +17,70 @@ public class AccommodationPage extends BasePage
 
 	@FindBy(xpath="//div[text()='Accommodation Type']")
 	public WebElement accommodationTypeHeading;
-	
+
 	@FindBy(xpath="(//button[@role='radio'])[1]")
 	public WebElement yesresidensialCourseBtn;
-	
+
 	@FindBy(xpath="(//button[@role='radio'])[2]")
 	public WebElement noResidentialCourseBtn;
-	
+
 	@FindBy(xpath="(//input[@type='radio'])[2]")
 	public WebElement noResidentialCourseRadioCheck;
-	
-	@FindBy(xpath="(//select)[1]") 
-	public WebElement selectAccomodationTypeDropdown;
-	
-	@FindBy(xpath="(//select)[2]") 
-	public WebElement selectNewAccomodationTypeDropdown;
-	
-	@FindBys(@FindBy(xpath="//select"))
-	public List<WebElement> listOfAccomodationTypeDropdown;
-	
+
+	@FindBy(xpath="(//button[@role='combobox'])[1]") 
+	public WebElement accomodationTypeDropdown;
+
+	@FindBy(xpath="(//button[@role='combobox'])[2]") 
+	public WebElement newAccomodationTypeDropdown;
+
+	@FindBys(@FindBy(xpath="//div[@class='truncate']"))
+	public List<WebElement> listOfAccomodationType;
+
 	@FindBy(xpath="(//input[contains(@class,'flex')])[1]") 
 	public WebElement feePerPersonField;
-	
+
 	@FindBy(xpath="(//input[contains(@class,'flex')])[3]") 
 	public WebElement newFeePerPersonField;
-	
+
 	@FindBy(xpath="(//input[contains(@class,'flex')])[2]") 
 	public WebElement numberOfSpotField;
-	
+
 	@FindBy(xpath="(//input[contains(@class,'flex')])[4]") 
 	public WebElement newNumberOfSpotField;
-	
-	@FindBy(xpath="//span[text()='Accommodation type is required field.']") 
+
+	@FindBy(xpath="//div[text()='Accommodation type is required field']") 
 	public WebElement accommodationTypeIsRequiredFieldErrorMsg;
-	
-	@FindBy(xpath="//span[text()='Fee per person is a required field.']") 
+
+	@FindBy(xpath="//span[text()='Fee per person is a required field']") 
 	public WebElement feePerPersonIsRequiredFieldErrorMsg;
-	
-	@FindBy(xpath="//span[text()='Number of spots is a required field.']") 
+
+	@FindBy(xpath="//span[text()='Number of spots is a required field']") 
 	public WebElement numberOfSpotIsRequiredFieldErrorMsg;
-	
+
 	@FindBy(xpath="//div[text()='Add']") 
 	WebElement addAccomodationBtn;
-	
+
 	@FindBy(xpath="//button[text()='Delete']") 
 	WebElement deleteAccomodationBtn;
-	
+
 	@FindBy(xpath="//button[text()='No']") 
 	WebElement deleteAccomodationAsNoBtn;
-	
+
 	@FindBy(xpath="//button[text()='Yes']") 
 	WebElement deleteAccomodationAsYesBtn;
-	
+
 	@FindBy(xpath="//button[@id='51']")
 	public WebElement payOnlineBtn;
-	
+
 	@FindBy(xpath="//input[@value='51']")
 	public WebElement payOnlineRadioCheck;
-	
+
 	@FindBy(xpath="//button[@id='52']")
 	public WebElement payOfflineBtn;
-	
+
 	@FindBy(xpath="//input[@value='52']")
 	public WebElement payOffineRadioCheck;
-	
+
 	@FindBy(xpath="//button[text()='Previous']") 
 	WebElement previousBtn;
 
@@ -137,7 +137,7 @@ public class AccommodationPage extends BasePage
 	{
 		newNumberOfSpotField.sendKeys(numberOfSpot);
 	}
-	
+
 	public boolean isAccommodationTypeIsRequiredFieldErrorMsgDisplayed()
 	{
 		if(accommodationTypeIsRequiredFieldErrorMsg.isDisplayed())
@@ -212,10 +212,29 @@ public class AccommodationPage extends BasePage
 	}
 	public boolean isNewAccmmodationDeleted()
 	{
-		if(listOfAccomodationTypeDropdown.size()<=1)
+		if(listOfAccomodationType.size()<=1)
 		{
 			return true;
 		}
 		return false;
+	}
+	public void clickOnAccomodationTypeDropdown()
+	{
+		accomodationTypeDropdown.click();
+	}
+	public void clickOnNewAccomodationTypeDropdown()
+	{
+		newAccomodationTypeDropdown.click();
+	}
+	public void selectAccomodationType(String acc)
+	{
+		for (WebElement accomodation : listOfAccomodationType) 
+		{
+			if (accomodation.getText().equals(acc)) 
+			{
+				accomodation.click();
+				break;
+			}
+		}
 	}
 }

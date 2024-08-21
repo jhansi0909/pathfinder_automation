@@ -49,10 +49,10 @@ public class ReviewDetailsPage extends BasePage
 		{
 			editBox.click();
 			Thread.sleep(1000);
-			saveButton.click();
+			cancelButton.click();
 			Thread.sleep(1000);
 			JavascriptExecutor js = (JavascriptExecutor) driver;
-			js.executeScript("window.scrollBy(0,200)");
+			js.executeScript("window.scrollBy(0,150)");
 		}
 		if (reviewCourseDetailsTitle.isDisplayed()) 
 		{
@@ -72,6 +72,5 @@ public class ReviewDetailsPage extends BasePage
 	{
 		continueButton.click();
 	}
-	
 
 }

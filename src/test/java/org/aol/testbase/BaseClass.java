@@ -141,6 +141,13 @@ public class BaseClass
 		String num = RandomStringUtils.randomNumeric(3);
 		return (str + "@" + num);
 	}
+	
+	public String randomDate() 
+	{
+		int number = (int) (Math.random() * 30 + 1);
+		String date = String.valueOf(number);
+		return date;
+	}
 
 	public String randomGmail() {
 		String str = RandomStringUtils.randomAlphabetic(3);

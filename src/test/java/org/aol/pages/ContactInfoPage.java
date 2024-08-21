@@ -17,28 +17,28 @@ public class ContactInfoPage extends BasePage
 	@FindBy(xpath=" //span[text()='Contact Info']")
 	public WebElement contactInfoHeading;
 	
-	@FindBy(xpath="//input[@placeholder='Select contact name']")
+	@FindBy(xpath="//input[@placeholder='Enter contact name']")
 	public WebElement contactNameField;
 	
-	@FindBy(xpath="//input[@placeholder='Select contact email']")
+	@FindBy(xpath="//input[@placeholder='Enter contact email']")
 	public WebElement contactEmailField;
 	
-	@FindBy(xpath="//input[@placeholder='Select contact number']")
+	@FindBy(xpath="//input[@placeholder='Enter contact number']")
 	public WebElement contactNumberField;
 	
-	@FindBy(xpath="//textarea[@placeholder='Select course email']")
+	@FindBy(xpath="//textarea[@placeholder='Enter course email']")
 	public WebElement courseEmailField;
 	
-	@FindBy(xpath="//span[text()='Only Alaphabets are allowed']")
+	@FindBy(xpath="//span[text()='Only Alphabets are allowed']")
 	public WebElement onlyAlaphabetsAreAllowedErrorMsg;
 	
-	@FindBy(xpath="//span[text()='Please enter correct Email']")
+	@FindBy(xpath="//span[text()='Please enter valid email']")
 	public WebElement pleaseEnterCorrectEmailErrorMsg;
 	
 	@FindBy(xpath="//span[text()='Contact number must only contain numbers.']")
 	public WebElement contactNumberContainsOnlyNumbersErrorMsg;
 	
-	@FindBy(xpath="//span[text()='One of the Bcc email you entered is not in correct format']")
+	@FindBy(xpath="//span[text()='One of the Bcc emails you entered is not in correct format']")
 	public WebElement OneOfTheBCCEmailIsNotInCorrectFormatErrorMsg;
 	
 	@FindBy(xpath="//span[text()='Contact email is a required field.']")
@@ -56,7 +56,7 @@ public class ContactInfoPage extends BasePage
 	@FindBy(xpath="//button[text()='Yes']") 
 	WebElement deleteContactAsYesBtn;
 
-	@FindBys(@FindBy(xpath="//input[@placeholder='Select contact name']")) 
+	@FindBys(@FindBy(xpath="//input[@placeholder='Enter contact name']")) 
 	List<WebElement> listOfContactNames;
 
 	@FindBy(xpath="//button[text()='Previous']") 

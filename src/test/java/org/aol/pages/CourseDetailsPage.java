@@ -23,8 +23,11 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//button[contains(@class,'px-4 text-sm')]") 
 	public WebElement courseTypeDropDownBtn;
 
-	@FindBy(xpath="//div[@data-value='47']") 
-	public WebElement ArtOfLivingPart1;
+	@FindBy(xpath="//div[@data-value='25']") 
+	public WebElement sahajSamadhiMeditation;
+	
+	@FindBy(xpath="//div[@data-value='14']") 
+	public WebElement artOfLivingIntensiveOnline;
 
 	@FindBy(xpath="//span[text()='Course type is a required field']") 
 	public WebElement courseTypeIsRequiredErrorMsg;
@@ -38,7 +41,7 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//input[contains(@class,'undefined')]") 
 	WebElement teacherField;
 
-	@FindBy(xpath="//div[text()='Enter Teacher Name']") 
+	@FindBy(xpath="//input[@placeholder='Search']") 
 	WebElement assistantTeacherFiled;
 	
 	@FindBy(xpath="(//button[text()='Add'])[1]")
@@ -50,7 +53,7 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="(//button[text()='Add'])[1]") 
 	WebElement addAssistantTeacherBtn;
 
-	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfAssistantTeachers;
 
 	@FindBy(xpath="(//button[text()='Add'])[2]") 
@@ -71,16 +74,16 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//input[@placeholder='Enter no. of attendees']") 
 	WebElement maxCapacityField;
 	
-	@FindBy(xpath="//button[@id='31']")
+	@FindBy(xpath="//button[@id='PUBLIC']")
 	WebElement publicRadioBtn;
 	
-	@FindBy(xpath="//button[@id='32']")
+	@FindBy(xpath="//button[@id='PRIVATE']")
 	WebElement privateRadioBtn;
 
-	@FindBy(xpath="//input[@type='radio' and @value='31']") 
+	@FindBy(xpath="//input[@type='radio' and @value='PUBLIC']") 
 	WebElement publicRadioCheck;
 
-	@FindBy(xpath="//input[@type='radio' and @value='32']") 
+	@FindBy(xpath="//input[@type='radio' and @value='PRIVATE']") 
 	WebElement privateRadioCheck;
 
 	@FindBy(xpath="//button[text()='Next']") 
@@ -88,10 +91,13 @@ public class CourseDetailsPage extends BasePage
 
 	@FindBy(xpath="//button[text()='Previous']") 
 	WebElement previousBtn;
+	
+	@FindBy(xpath="//div[contains(@class,'flex-wrap')]") 
+	WebElement emptySpace;
 
 	@FindBy(xpath="//span[text()='At least 2 teachers are required for co-teaching']") 
 	WebElement atLeast2TeachersRequiredErrorMsg;
-
+	
 	/************************* Actions *************************/
 	
 	public void clickOnCourseTypeDropdownBtn()
@@ -99,9 +105,14 @@ public class CourseDetailsPage extends BasePage
 		courseTypeDropDownBtn.click();
 	}
 	
-	public void clickOnArtOfLivingPart1()
+	public void clickOnSahajSamadhiMeditation()
 	{
-		ArtOfLivingPart1.click();
+		sahajSamadhiMeditation.click();
+	}
+	
+	public void clickOnArtOfLivingIntensiveOnline()
+	{
+		artOfLivingIntensiveOnline.click();
 	}
 	
 	public void clickOnTeacherAddBtn()
@@ -122,6 +133,10 @@ public class CourseDetailsPage extends BasePage
 	public void clickOnAddAssistantTeacherBtn()
 	{
 		addAssistantTeacherBtn.click();
+	}
+	public void enterAssistantTeacherName(String name)
+	{
+		assistantTeacherFiled.sendKeys(name);
 	}
 	public void clickOnAddTaughtLanguageBtn()
 	{
@@ -154,6 +169,10 @@ public class CourseDetailsPage extends BasePage
 	public void clickOnNextBtn()
 	{
 		nextBtn.click();
+	}
+	public void clickOnEmptySpaceForEscape()
+	{
+		emptySpace.click();
 	}
 	public void selectAssistantTeacher(String teacher)
 	{
@@ -280,4 +299,5 @@ public class CourseDetailsPage extends BasePage
 		}
 		return false;
 	}
+	
 }

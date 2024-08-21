@@ -6,9 +6,9 @@ import org.aol.pages.BasicDetailsPage;
 import org.aol.pages.CourseDetailsPage;
 import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
+import org.aol.pages.TimeAndVenuePage;
 import org.aol.testbase.BaseClass;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -16,9 +16,9 @@ import org.testng.annotations.Test;
 public class BX_NC_TC_016 extends BaseClass
 {
 	@Test(groups = {"sanity", "regression", "master"})
-	public void verifyPrivateProgramVisibilty() throws InterruptedException 
+	public void verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_017_Previous_Button_Test ****");
+		logger.info("**** Starting BX_NC_TC_016_Existing_Venue_Selection_Test****");
 
 		logger.info("User is on login page");
 		LoginPage loginPage = new LoginPage(driver);
@@ -52,10 +52,10 @@ public class BX_NC_TC_016 extends BaseClass
 		logger.info("User Clicks on Teaching This Course ");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
 
-		Thread.sleep(2000);
-		logger.info("User Should Select the Organization.");
-		Select selectOrgnization = new Select(basicDetailsPage.selectOrgnizationDropDown);
-		selectOrgnization.selectByVisibleText("Art of Living Foundation Canada");
+		Thread.sleep(1000);
+		logger.info("User Selecting the orgnization");
+		basicDetailsPage.clickOnSelectOrgnizationBtn();
+		basicDetailsPage.clickOnAOLFoundationCanada();
 
 		logger.info("User Clicks on Next Button");
 		basicDetailsPage.clickOnNextBtn();
@@ -63,41 +63,42 @@ public class BX_NC_TC_016 extends BaseClass
 		logger.info("User is On Course Details Page");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
 
-		Thread.sleep(2000);
-		logger.info("User Should Select Course Type");
-		Select selectCourseType = new Select(courseDetailsPage.selectCourseTypeDropDown);
-		selectCourseType.selectByVisibleText("Advanced Art of Meditation");
+		Thread.sleep(1000);
+		logger.info("User Select Course Type");
+		courseDetailsPage.clickOnCourseTypeDropdownBtn();
+		courseDetailsPage.clickOnSahajSamadhiMeditation();
 
-		Thread.sleep(2000);
-		logger.info("User Select Course Name");
-		Select selectCourseName = new Select(courseDetailsPage.selectCourseNameDropDown);
-		selectCourseName.selectByVisibleText("Art of meditation");
-		
 		logger.info("User Should Click on Add Assitant Teacher Button");
 		courseDetailsPage.clickOnAddAssistantTeacherBtn();
 		
 		logger.info("User Select Assistant Teacher");
-		courseDetailsPage.selectAssistantTeacher("Kalyan teacher");
-
-		logger.info("User click Add Taught Language Button");
-		courseDetailsPage.clickOnAddTaughtLanguageBtn();
-
-		logger.info("User Should Select Taught Language");
-		courseDetailsPage.selectTaughtLanguage("English");
-
-		logger.info("User click Add Translation Language Button");
-		courseDetailsPage.clickOnAddTranslationLanguageBtn();
-
-		logger.info("User Should Select Translation Language");
-		courseDetailsPage.selectTaughtLanguage("French");
-
+		courseDetailsPage.enterAssistantTeacherName("A");
+		courseDetailsPage.selectAssistantTeacher("Venkat IE");
+		courseDetailsPage.clickOnEmptySpaceForEscape();
+		
 		logger.info("User Should Enter Max Capcity");
 		courseDetailsPage.enterTheMaxCapcity("100");
-
+		
 		logger.info("User Should Click On Private Radion Button");
 		courseDetailsPage.clickOnPrivateRadioBtn();
 		
-		logger.info("Verification Private Radio Btn");
-		Assert.assertTrue(courseDetailsPage.isPrivateRadioBtnSelected());
+		logger.info("User Should Click On Public Radion Button");
+		courseDetailsPage.clickOnPublicRadioBtn();
+		
+		logger.info("User Should Click On Next Button");
+		courseDetailsPage.clickOnNextBtn();
+
+		logger.info("User Should Click on View All Button");
+		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
+		timeAndVenuePage.clickOnViewAllButton();
+		
+		logger.info("User Should Click on Sumeru Mandap CheckBox");
+		timeAndVenuePage.clickOnSumeruMandapCheckbox();
+		
+		logger.info("User Should Click on Existing Venue Save Button");
+		timeAndVenuePage.clickOnExistingVenueSaveButton();
+		
+		logger.info("Verification of selection of existing venue.");
+		Assert.assertTrue(timeAndVenuePage.isExstingVenueSelected());
 	}
 }
