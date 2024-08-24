@@ -51,6 +51,10 @@
 			<class name="org.aol.tests.BX_NC_TC_040" />
 			<class name="org.aol.tests.BX_NC_TC_041" />
 			<class name="org.aol.tests.RX_PR_TC_051" />
+			<class name="org.aol.tests.BX_FC_TC_201" />
+			<class name="org.aol.tests.BX_FC_TC_202" />
+			<class name="org.aol.tests.BX_FC_TC_203" />
+			<class name="org.aol.tests.BX_FC_TC_204" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">

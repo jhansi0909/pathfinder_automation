@@ -55,6 +55,9 @@ public class CourseDetailsPage extends BasePage
 
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfAssistantTeachers;
+	
+	@FindBys(@FindBy(xpath="//abbr[contains(@class,'text-3')]")) 
+	List<WebElement> listOfSelectedAssistantTeachers;
 
 	@FindBy(xpath="(//button[text()='Add'])[2]") 
 	WebElement addTaughtLanguageBtn;
@@ -253,6 +256,15 @@ public class CourseDetailsPage extends BasePage
 	public boolean isAssistantTeacherFieldIsDisplayed() 
 	{
 		if(addAssistantTeacherBtn.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	
+	public boolean isAssistantTeacherSelected() 
+	{
+		if(listOfSelectedAssistantTeachers.size()>0) 
 		{
 			return true;
 		}

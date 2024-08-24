@@ -12,32 +12,30 @@ import org.testng.annotations.Test;
 
 public class BX_LF_TC_001 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression", "master"})
+	@Test(groups = {"sanity", "regression"})
 	public void verifyLoginWithValidCredentials()
 	{
 		logger.info("**** Starting BX_LF_TC_001_Login_Test  ****");
 
-		logger.info("User is on login page");
+		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
-		logger.info("User entering email.");
+		logger.info("User should enter email id in email field.");
 		loginPage.enterEmail(properties.getProperty("teacherEmail"));
 
-		logger.info("User entering password.");
+		logger.info("User should enter password in password field.");
 		loginPage.enterPassword(properties.getProperty("teacherPass"));
 
-		logger.info("User clicked on login Button.");
+		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
 
-		logger.info("User is on Home.");
+		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
 		logger.info("Verifaction of visibility of home page");
-		boolean status = homePage.isHomePageDisplayed();
-		logger.info("home page displayed");
-		Assert.assertTrue(status);
+		Assert.assertTrue(homePage.isHomePageDisplayed());
 	}
 }

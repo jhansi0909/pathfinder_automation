@@ -14,75 +14,75 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_013 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression", "master"})
+	@Test(groups = {"regression"})
 	public void verifyPrivateProgramVisibilty() throws InterruptedException 
 	{
 		logger.info("**** Starting BX_NC_TC_013_Private_Visibility_Test****");
 
-		logger.info("User is on login page");
+		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
-		logger.info("User entering email.");
+		logger.info("User should enter email id in email field.");
 		loginPage.enterEmail(properties.getProperty("teacherEmail"));
 
-		logger.info("User entering password.");
+		logger.info("User should enter password in password field.");
 		loginPage.enterPassword(properties.getProperty("teacherPass"));
 
-		logger.info("User clicked on login Button.");
+		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
 
-		logger.info("User is on Home.");
+		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
-		logger.info("User clicked on Course Link.");
+		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on New Course Link.");
+		logger.info("User should click on new course link.");
 		homePage.clickOnNewCourseLink();
-
-		logger.info("User is on Basic Details Page.");
+		
+		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
-
-		logger.info("User Clicks on Teaching This Course ");
+		
+		logger.info("User should click on teaching this course radio button.");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
-
-		Thread.sleep(1000);
-		logger.info("User Selecting the orgnization");
+		
+		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
 		basicDetailsPage.clickOnAOLFoundationCanada();
-
-		logger.info("User Clicks on Next Button");
+		
+		logger.info("User should scroll down to next button.");
+		scrollIntoView(basicDetailsPage.nextBtn);
+		
+		logger.info("User should click on the next button.");
 		basicDetailsPage.clickOnNextBtn();
 
-		logger.info("User is On Course Details Page");
+		logger.info("User should be on Course Details Page.");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-
-		Thread.sleep(1000);
-		logger.info("User Select Course Type");
+		
+		logger.info("User should select course type.");
 		courseDetailsPage.clickOnCourseTypeDropdownBtn();
 		courseDetailsPage.clickOnSahajSamadhiMeditation();
 
-		logger.info("User Should Click on Add Assitant Teacher Button");
+		logger.info("User should click on add assitant teacher button.");
 		courseDetailsPage.clickOnAddAssistantTeacherBtn();
 		
-		logger.info("User Select Assistant Teacher");
+		logger.info("User should select Assistant Teacher");
 		courseDetailsPage.enterAssistantTeacherName("A");
 		courseDetailsPage.selectAssistantTeacher("Venkat IE");
 		courseDetailsPage.clickOnEmptySpaceForEscape();
 		
-		logger.info("User Should Enter Max Capcity");
-		courseDetailsPage.enterTheMaxCapcity("100");
+		logger.info("User should enter max Capcity.");
+		courseDetailsPage.enterTheMaxCapcity(randomNumber(2));
 		
-		
-		logger.info("User Should Click On Private Radion Button");
+		logger.info("User should click on Private radio button.");
 		courseDetailsPage.clickOnPrivateRadioBtn();
 		
-		logger.info("Verification Private Radio Btn");
+		logger.info("Verification of Private radio button.");
 		Assert.assertTrue(courseDetailsPage.isPrivateRadioBtnSelected());
 	}
 }

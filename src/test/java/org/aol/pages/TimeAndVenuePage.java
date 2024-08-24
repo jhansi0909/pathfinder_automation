@@ -99,6 +99,12 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//button[contains(@class,'gap-2')]")
 	WebElement selectDateButton;
+	
+	@FindBy(xpath="//div[@class='text-[20px] capitalize']")
+	WebElement month;
+	
+	@FindBy(xpath="//div[@class='text-[12px] text-[#999999]']")
+	WebElement year;
 
 	@FindBy(xpath="//button[@name='next-month']")
 	WebElement nextMonthButton;
@@ -312,6 +318,17 @@ public class TimeAndVenuePage extends BasePage
 	{
 		nextMonthButton.click();
 	}
+	
+	public void selectMonthAndYear(int number)
+	{
+		int n = 0;
+		while (n<=number) 
+		{
+			clickOnNextMonthButton();
+			n++;
+		}
+	}
+	
 
 	public void selectDate(String dateToSelect)
 	{

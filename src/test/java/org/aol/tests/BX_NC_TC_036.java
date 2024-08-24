@@ -20,152 +20,156 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_036 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression", "master"})
+	@Test(groups = {"regression"})
 	public void verifyAddContactOnContactInfoPage() throws InterruptedException 
 	{
 		logger.info("**** Starting BX_NC_TC_036_Add_Contact_Test****");
 
-		logger.info("User is on login page");
+		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
-		logger.info("User entering email.");
+		logger.info("User should enter email id in email field.");
 		loginPage.enterEmail(properties.getProperty("teacherEmail"));
 
-		logger.info("User entering password.");
+		logger.info("User should enter password in password field.");
 		loginPage.enterPassword(properties.getProperty("teacherPass"));
 
-		logger.info("User clicked on login Button.");
+		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
 
-		logger.info("User is on Home.");
+		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
-		logger.info("User clicked on Course Link.");
+		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on New Course Link.");
+		logger.info("User should click on new course link.");
 		homePage.clickOnNewCourseLink();
-
-		logger.info("User is on Basic Details Page.");
+		
+		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
-
-		logger.info("User Clicks on Teaching This Course ");
+		
+		logger.info("User should click on teaching this course radio button.");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
-
-		Thread.sleep(1000);
-		logger.info("User Selecting the orgnization");
+		
+		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
 		basicDetailsPage.clickOnAOLFoundationCanada();
-
-		logger.info("User Clicks on Next Button");
+		
+		logger.info("User should scroll down to next button.");
+		scrollIntoView(basicDetailsPage.nextBtn);
+		
+		logger.info("User should click on the next button.");
 		basicDetailsPage.clickOnNextBtn();
 
-		logger.info("User is On Course Details Page");
+		logger.info("User should be on Course Details Page.");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-
-		Thread.sleep(1000);
-		logger.info("User Select Course Type");
+		
+		logger.info("User should select course type.");
 		courseDetailsPage.clickOnCourseTypeDropdownBtn();
 		courseDetailsPage.clickOnSahajSamadhiMeditation();
 
-		logger.info("User Should Click on Add Assitant Teacher Button");
+		logger.info("User should click on add assitant teacher button.");
 		courseDetailsPage.clickOnAddAssistantTeacherBtn();
-
-		logger.info("User Select Assistant Teacher");
+		
+		logger.info("User should select Assistant Teacher");
 		courseDetailsPage.enterAssistantTeacherName("A");
 		courseDetailsPage.selectAssistantTeacher("Venkat IE");
 		courseDetailsPage.clickOnEmptySpaceForEscape();
-
-		logger.info("User Should Enter Max Capcity");
-		courseDetailsPage.enterTheMaxCapcity("100");
-
-		logger.info("User Should Click On Private Radion Button");
+		
+		logger.info("User should enter max Capcity.");
+		courseDetailsPage.enterTheMaxCapcity(randomNumber(2));
+		
+		logger.info("User should click on Private radio button.");
 		courseDetailsPage.clickOnPrivateRadioBtn();
-
-		logger.info("User Should Click On Public Radion Button");
+		
+		logger.info("User should click on Public radion button.");
 		courseDetailsPage.clickOnPublicRadioBtn();
-
-		logger.info("User Should Click On Next Button");
+		
+		logger.info("User should click on Next button.");
 		courseDetailsPage.clickOnNextBtn();
 
-		logger.info("User Should Click on View All Button");
+		logger.info("User should click on View All button.");
 		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
 		timeAndVenuePage.clickOnViewAllButton();
-
-		logger.info("User Should Click on Sumeru Mandap CheckBox");
+		
+		logger.info("User should click on Sumeru Mandap checkBox.");
 		timeAndVenuePage.clickOnSumeruMandapCheckbox();
-
-		logger.info("User Should Click on Existing Venue Save Button");
+		
+		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();
 
-		logger.info("User Should Select Date");
+		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
-		timeAndVenuePage.clickOnNextMonthButton();
-		timeAndVenuePage.selectDate("15");
+		timeAndVenuePage.selectMonthAndYear(randomNumber());
+		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
-
-		logger.info("User Should enter Start Time.");
+		
+		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
-		timeAndVenuePage.enterStartHour("09");
-		timeAndVenuePage.enterStartMinutes("30");
+		timeAndVenuePage.enterStartHour(randomHour());
+		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
-
-		logger.info("User Should enter End Time.");
+		
+		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
-		timeAndVenuePage.enterEndHour("06");
-		timeAndVenuePage.enterEndMinutes("30");
+		timeAndVenuePage.enterEndHour(randomHour());
+		timeAndVenuePage.enterEndMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("PM");
-
-		logger.info("User Should add one more session.");
+		
+		logger.info("User should add one more session.");
 		timeAndVenuePage.clickOnAddSessionButton();
-
-		logger.info("User Should click on Next Button");
+		
+		logger.info("User should click on next button.");
 		timeAndVenuePage.clickOnNextBtn();
-
-		logger.info("User Should click on next button of Fees Page.");
+		
+		logger.info("User should be on fees page.");
 		FeesPage feesPage = new FeesPage(driver);
 		Actions action = new Actions(driver);
 		action.sendKeys(Keys.PAGE_DOWN).perform();
-		feesPage.clickOnNextBtn();
-
 		
+		logger.info("User should click on next button.");
+		feesPage.clickOnNextBtn();
+		
+		logger.info("User should be on accommodation page.");
 		AccommodationPage accommodationPage = new AccommodationPage(driver);
 		
-		logger.info("User Should Select Accommodation Type");
+		logger.info("User should select Accommodation Type.");
 		accommodationPage.clickOnAccomodationTypeDropdown();
 		accommodationPage.selectAccomodationType("Single accommodation");
 		
-		logger.info("User Should enter Fee Per Person");
 		Thread.sleep(1000);
-		accommodationPage.enterFeePerPerson("100");
+		logger.info("User should enter Fee Per Person");
+		accommodationPage.enterFeePerPerson(randomNumber(3));
 		
-		logger.info("User Should Enter Number Of Spot");
+		logger.info("User should enter Number Of Spot.");
 		Thread.sleep(1000);
-		accommodationPage.enterNumberOfSpot("50");
+		accommodationPage.enterNumberOfSpot(randomNumber(2));
 		
-		logger.info("Click on Next button.");
+		logger.info("User should click on next button.");
 		accommodationPage.clickOnNextBtn();
 		
+		logger.info("User should be on contact info page.");
 		ContactInfoPage contactInfoPage = new ContactInfoPage(driver);
 		
-		logger.info("User Should Enter Contact Name");
-		contactInfoPage.enterContactName("Rahul Patil");
+		logger.info("User should enter contact name.");
+		contactInfoPage.enterContactName(randomString());
 		
-		logger.info("User Should Enter Contact Email");
-		contactInfoPage.enterContactEmail("Rahul@gmail.com");
+		logger.info("User should enter contact email.");
+		contactInfoPage.enterContactEmail(randomGmail());
 		
-		logger.info("User Should Enter Contact Number");
-		contactInfoPage.enterContactNumber("9522242628");
+		logger.info("User should enter contact number.");
+		contactInfoPage.enterContactNumber(randomNumber(10));
 		
-		logger.info("User Should Click On Add Contact Button");
+		logger.info("User should click on add contact button.");
 		contactInfoPage.clickOnAddContactButton();
 		
-		logger.info("verification of Add Contact.");
+		logger.info("Verification of Add Contact.");
 		Assert.assertTrue(contactInfoPage.isNewContactAdded());
 	}
 }

@@ -1,22 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="41" passed="31" failed="10" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-07-17T15:41:29 IST" name="Suite" finished-at="2024-07-17T15:42:09 IST" duration-ms="40188">
+  <suite started-at="2024-08-21T16:20:27 IST" name="Suite" finished-at="2024-08-21T16:57:38 IST" duration-ms="2230170">
     <groups>
       <group name="regression">
-        <method signature="RX_PR_TC_101.verifyCompleteYourInformarmationPageIsDisplayed()[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" name="verifyCompleteYourInformarmationPageIsDisplayed" class="org.aol.tests.RX_PR_TC_101"/>
+        <method signature="BX_LF_TC_001.verifyLoginWithValidCredentials()[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" name="verifyLoginWithValidCredentials" class="org.aol.tests.BX_LF_TC_001"/>
+        <method signature="BX_NC_TC_002.verifyTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" name="verifyTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_002"/>
+        <method signature="BX_NC_TC_003.verifyCoTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" name="verifyCoTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_003"/>
+        <method signature="BX_NC_TC_004.verifyOrganizingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" name="verifyOrganizingThisCourseField" class="org.aol.tests.BX_NC_TC_004"/>
+        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_NC_TC_006.verifyNextButtonForBasicDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" name="verifyNextButtonForBasicDetailsPage" class="org.aol.tests.BX_NC_TC_006"/>
+        <method signature="BX_NC_TC_007.verifyCourseTypeIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" name="verifyCourseTypeIsARequiredField" class="org.aol.tests.BX_NC_TC_007"/>
+        <method signature="BX_NC_TC_008.verifyIsTeacherFieldIsADisabled()[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" name="verifyIsTeacherFieldIsADisabled" class="org.aol.tests.BX_NC_TC_008"/>
+        <method signature="BX_NC_TC_009.verifyAddAssistantTeacherFieldIsDisplayed()[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" name="verifyAddAssistantTeacherFieldIsDisplayed" class="org.aol.tests.BX_NC_TC_009"/>
+        <method signature="BX_NC_TC_010.verifyAssitantTeacherField()[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" name="verifyAssitantTeacherField" class="org.aol.tests.BX_NC_TC_010"/>
+        <method signature="BX_NC_TC_011.verifyMaxCapacityField()[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" name="verifyMaxCapacityField" class="org.aol.tests.BX_NC_TC_011"/>
+        <method signature="BX_NC_TC_012.verifyPublicProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" name="verifyPublicProgramVisibilty" class="org.aol.tests.BX_NC_TC_012"/>
+        <method signature="BX_NC_TC_013.verifyPrivateProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" name="verifyPrivateProgramVisibilty" class="org.aol.tests.BX_NC_TC_013"/>
+        <method signature="BX_NC_TC_014.verifyPreviousButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" name="verifyPreviousButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_014"/>
+        <method signature="BX_NC_TC_015.verifyNextButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" name="verifyNextButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_015"/>
+        <method signature="BX_NC_TC_016.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_016"/>
+        <method signature="BX_NC_TC_017.verifyCretaionOfNewVenueOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" name="verifyCretaionOfNewVenueOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_017"/>
+        <method signature="BX_NC_TC_018.verifyVenueIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" name="verifyVenueIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_018"/>
+        <method signature="BX_NC_TC_019.verifyFeesPageDisplayedForExtingVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" name="verifyFeesPageDisplayedForExtingVenue" class="org.aol.tests.BX_NC_TC_019"/>
+        <method signature="BX_NC_TC_020.verifyFeesPageDisplayedForNewVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" name="verifyFeesPageDisplayedForNewVenue" class="org.aol.tests.BX_NC_TC_020"/>
+        <method signature="BX_NC_TC_021.verifyTheFunctionalityOfAddSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" name="verifyTheFunctionalityOfAddSessionButton" class="org.aol.tests.BX_NC_TC_021"/>
+        <method signature="BX_NC_TC_022.verifyTheFunctionalityOfDeleteSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" name="verifyTheFunctionalityOfDeleteSessionButton" class="org.aol.tests.BX_NC_TC_022"/>
+        <method signature="BX_NC_TC_023.verifyPreviousButtonOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" name="verifyPreviousButtonOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_023"/>
+        <method signature="BX_NC_TC_024.verifyPreviousButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" name="verifyPreviousButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_024"/>
+        <method signature="BX_NC_TC_025.verifyNextButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" name="verifyNextButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_025"/>
+        <method signature="BX_NC_TC_026.verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" class="org.aol.tests.BX_NC_TC_026"/>
+        <method signature="BX_NC_TC_027.verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_027"/>
+        <method signature="BX_NC_TC_028.verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" name="verifyFeePerPersonIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_028"/>
+        <method signature="BX_NC_TC_029.verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_029"/>
+        <method signature="BX_NC_TC_030.verifyAddAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" name="verifyAddAccommodationButton" class="org.aol.tests.BX_NC_TC_030"/>
+        <method signature="BX_NC_TC_031.verifyDeleteAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" name="verifyDeleteAccommodationButton" class="org.aol.tests.BX_NC_TC_031"/>
+        <method signature="BX_NC_TC_032.verifyPreviousButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" name="verifyPreviousButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_032"/>
+        <method signature="BX_NC_TC_033.verifyNextButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" name="verifyNextButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_033"/>
+        <method signature="BX_NC_TC_034.verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" name="verifyAllRequiredErrorMessagesOnContactInfoPage" class="org.aol.tests.BX_NC_TC_034"/>
+        <method signature="BX_NC_TC_035.verifyEmailIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" name="verifyEmailIsARequiredField" class="org.aol.tests.BX_NC_TC_035"/>
+        <method signature="BX_NC_TC_036.verifyAddContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" name="verifyAddContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_036"/>
+        <method signature="BX_NC_TC_037.verifyDeleteContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" name="verifyDeleteContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_037"/>
+        <method signature="BX_NC_TC_038.verifyPrevoiusButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" name="verifyPrevoiusButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_038"/>
+        <method signature="BX_NC_TC_039.verifyReviewDetailsButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" name="verifyReviewDetailsButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_039"/>
+        <method signature="BX_NC_TC_040.verifyEditBoxesOnReviewDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" name="verifyEditBoxesOnReviewDetailsPage" class="org.aol.tests.BX_NC_TC_040"/>
+        <method signature="BX_NC_TC_041.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" name="verifyCreationOfNewCourse" class="org.aol.tests.BX_NC_TC_041"/>
       </group> <!-- regression -->
       <group name="sanity">
-        <method signature="RX_PR_TC_101.verifyCompleteYourInformarmationPageIsDisplayed()[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" name="verifyCompleteYourInformarmationPageIsDisplayed" class="org.aol.tests.RX_PR_TC_101"/>
+        <method signature="BX_LF_TC_001.verifyLoginWithValidCredentials()[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" name="verifyLoginWithValidCredentials" class="org.aol.tests.BX_LF_TC_001"/>
+        <method signature="BX_NC_TC_002.verifyTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" name="verifyTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_002"/>
+        <method signature="BX_NC_TC_003.verifyCoTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" name="verifyCoTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_003"/>
+        <method signature="BX_NC_TC_004.verifyOrganizingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" name="verifyOrganizingThisCourseField" class="org.aol.tests.BX_NC_TC_004"/>
+        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_NC_TC_006.verifyNextButtonForBasicDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" name="verifyNextButtonForBasicDetailsPage" class="org.aol.tests.BX_NC_TC_006"/>
+        <method signature="BX_NC_TC_007.verifyCourseTypeIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" name="verifyCourseTypeIsARequiredField" class="org.aol.tests.BX_NC_TC_007"/>
+        <method signature="BX_NC_TC_008.verifyIsTeacherFieldIsADisabled()[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" name="verifyIsTeacherFieldIsADisabled" class="org.aol.tests.BX_NC_TC_008"/>
+        <method signature="BX_NC_TC_009.verifyAddAssistantTeacherFieldIsDisplayed()[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" name="verifyAddAssistantTeacherFieldIsDisplayed" class="org.aol.tests.BX_NC_TC_009"/>
+        <method signature="BX_NC_TC_010.verifyAssitantTeacherField()[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" name="verifyAssitantTeacherField" class="org.aol.tests.BX_NC_TC_010"/>
+        <method signature="BX_NC_TC_011.verifyMaxCapacityField()[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" name="verifyMaxCapacityField" class="org.aol.tests.BX_NC_TC_011"/>
+        <method signature="BX_NC_TC_012.verifyPublicProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" name="verifyPublicProgramVisibilty" class="org.aol.tests.BX_NC_TC_012"/>
+        <method signature="BX_NC_TC_013.verifyPrivateProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" name="verifyPrivateProgramVisibilty" class="org.aol.tests.BX_NC_TC_013"/>
+        <method signature="BX_NC_TC_014.verifyPreviousButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" name="verifyPreviousButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_014"/>
+        <method signature="BX_NC_TC_015.verifyNextButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" name="verifyNextButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_015"/>
+        <method signature="BX_NC_TC_016.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_016"/>
+        <method signature="BX_NC_TC_017.verifyCretaionOfNewVenueOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" name="verifyCretaionOfNewVenueOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_017"/>
+        <method signature="BX_NC_TC_018.verifyVenueIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" name="verifyVenueIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_018"/>
+        <method signature="BX_NC_TC_019.verifyFeesPageDisplayedForExtingVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" name="verifyFeesPageDisplayedForExtingVenue" class="org.aol.tests.BX_NC_TC_019"/>
+        <method signature="BX_NC_TC_020.verifyFeesPageDisplayedForNewVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" name="verifyFeesPageDisplayedForNewVenue" class="org.aol.tests.BX_NC_TC_020"/>
+        <method signature="BX_NC_TC_021.verifyTheFunctionalityOfAddSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" name="verifyTheFunctionalityOfAddSessionButton" class="org.aol.tests.BX_NC_TC_021"/>
+        <method signature="BX_NC_TC_022.verifyTheFunctionalityOfDeleteSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" name="verifyTheFunctionalityOfDeleteSessionButton" class="org.aol.tests.BX_NC_TC_022"/>
+        <method signature="BX_NC_TC_023.verifyPreviousButtonOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" name="verifyPreviousButtonOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_023"/>
+        <method signature="BX_NC_TC_024.verifyPreviousButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" name="verifyPreviousButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_024"/>
+        <method signature="BX_NC_TC_025.verifyNextButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" name="verifyNextButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_025"/>
+        <method signature="BX_NC_TC_026.verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" class="org.aol.tests.BX_NC_TC_026"/>
+        <method signature="BX_NC_TC_027.verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_027"/>
+        <method signature="BX_NC_TC_028.verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" name="verifyFeePerPersonIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_028"/>
+        <method signature="BX_NC_TC_029.verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_029"/>
+        <method signature="BX_NC_TC_030.verifyAddAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" name="verifyAddAccommodationButton" class="org.aol.tests.BX_NC_TC_030"/>
+        <method signature="BX_NC_TC_031.verifyDeleteAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" name="verifyDeleteAccommodationButton" class="org.aol.tests.BX_NC_TC_031"/>
+        <method signature="BX_NC_TC_032.verifyPreviousButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" name="verifyPreviousButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_032"/>
+        <method signature="BX_NC_TC_033.verifyNextButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" name="verifyNextButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_033"/>
+        <method signature="BX_NC_TC_034.verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" name="verifyAllRequiredErrorMessagesOnContactInfoPage" class="org.aol.tests.BX_NC_TC_034"/>
+        <method signature="BX_NC_TC_035.verifyEmailIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" name="verifyEmailIsARequiredField" class="org.aol.tests.BX_NC_TC_035"/>
+        <method signature="BX_NC_TC_036.verifyAddContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" name="verifyAddContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_036"/>
+        <method signature="BX_NC_TC_037.verifyDeleteContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" name="verifyDeleteContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_037"/>
+        <method signature="BX_NC_TC_038.verifyPrevoiusButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" name="verifyPrevoiusButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_038"/>
+        <method signature="BX_NC_TC_039.verifyReviewDetailsButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" name="verifyReviewDetailsButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_039"/>
+        <method signature="BX_NC_TC_040.verifyEditBoxesOnReviewDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" name="verifyEditBoxesOnReviewDetailsPage" class="org.aol.tests.BX_NC_TC_040"/>
+        <method signature="BX_NC_TC_041.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" name="verifyCreationOfNewCourse" class="org.aol.tests.BX_NC_TC_041"/>
       </group> <!-- sanity -->
       <group name="master">
-        <method signature="RX_PR_TC_101.verifyCompleteYourInformarmationPageIsDisplayed()[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" name="verifyCompleteYourInformarmationPageIsDisplayed" class="org.aol.tests.RX_PR_TC_101"/>
+        <method signature="BX_LF_TC_001.verifyLoginWithValidCredentials()[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" name="verifyLoginWithValidCredentials" class="org.aol.tests.BX_LF_TC_001"/>
+        <method signature="BX_NC_TC_002.verifyTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" name="verifyTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_002"/>
+        <method signature="BX_NC_TC_003.verifyCoTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" name="verifyCoTeachingThisCourseField" class="org.aol.tests.BX_NC_TC_003"/>
+        <method signature="BX_NC_TC_004.verifyOrganizingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" name="verifyOrganizingThisCourseField" class="org.aol.tests.BX_NC_TC_004"/>
+        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_NC_TC_006.verifyNextButtonForBasicDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" name="verifyNextButtonForBasicDetailsPage" class="org.aol.tests.BX_NC_TC_006"/>
+        <method signature="BX_NC_TC_007.verifyCourseTypeIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" name="verifyCourseTypeIsARequiredField" class="org.aol.tests.BX_NC_TC_007"/>
+        <method signature="BX_NC_TC_008.verifyIsTeacherFieldIsADisabled()[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" name="verifyIsTeacherFieldIsADisabled" class="org.aol.tests.BX_NC_TC_008"/>
+        <method signature="BX_NC_TC_009.verifyAddAssistantTeacherFieldIsDisplayed()[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" name="verifyAddAssistantTeacherFieldIsDisplayed" class="org.aol.tests.BX_NC_TC_009"/>
+        <method signature="BX_NC_TC_010.verifyAssitantTeacherField()[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" name="verifyAssitantTeacherField" class="org.aol.tests.BX_NC_TC_010"/>
+        <method signature="BX_NC_TC_011.verifyMaxCapacityField()[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" name="verifyMaxCapacityField" class="org.aol.tests.BX_NC_TC_011"/>
+        <method signature="BX_NC_TC_012.verifyPublicProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" name="verifyPublicProgramVisibilty" class="org.aol.tests.BX_NC_TC_012"/>
+        <method signature="BX_NC_TC_013.verifyPrivateProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" name="verifyPrivateProgramVisibilty" class="org.aol.tests.BX_NC_TC_013"/>
+        <method signature="BX_NC_TC_014.verifyPreviousButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" name="verifyPreviousButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_014"/>
+        <method signature="BX_NC_TC_015.verifyNextButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" name="verifyNextButtonOnCourseDetailsPage" class="org.aol.tests.BX_NC_TC_015"/>
+        <method signature="BX_NC_TC_016.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_016"/>
+        <method signature="BX_NC_TC_017.verifyCretaionOfNewVenueOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" name="verifyCretaionOfNewVenueOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_017"/>
+        <method signature="BX_NC_TC_018.verifyVenueIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" name="verifyVenueIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_018"/>
+        <method signature="BX_NC_TC_019.verifyFeesPageDisplayedForExtingVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" name="verifyFeesPageDisplayedForExtingVenue" class="org.aol.tests.BX_NC_TC_019"/>
+        <method signature="BX_NC_TC_020.verifyFeesPageDisplayedForNewVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" name="verifyFeesPageDisplayedForNewVenue" class="org.aol.tests.BX_NC_TC_020"/>
+        <method signature="BX_NC_TC_021.verifyTheFunctionalityOfAddSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" name="verifyTheFunctionalityOfAddSessionButton" class="org.aol.tests.BX_NC_TC_021"/>
+        <method signature="BX_NC_TC_022.verifyTheFunctionalityOfDeleteSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" name="verifyTheFunctionalityOfDeleteSessionButton" class="org.aol.tests.BX_NC_TC_022"/>
+        <method signature="BX_NC_TC_023.verifyPreviousButtonOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" name="verifyPreviousButtonOnTimesAndVenuePage" class="org.aol.tests.BX_NC_TC_023"/>
+        <method signature="BX_NC_TC_024.verifyPreviousButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" name="verifyPreviousButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_024"/>
+        <method signature="BX_NC_TC_025.verifyNextButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" name="verifyNextButtonOnFeesPage" class="org.aol.tests.BX_NC_TC_025"/>
+        <method signature="BX_NC_TC_026.verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" class="org.aol.tests.BX_NC_TC_026"/>
+        <method signature="BX_NC_TC_027.verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_027"/>
+        <method signature="BX_NC_TC_028.verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" name="verifyFeePerPersonIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_028"/>
+        <method signature="BX_NC_TC_029.verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" class="org.aol.tests.BX_NC_TC_029"/>
+        <method signature="BX_NC_TC_030.verifyAddAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" name="verifyAddAccommodationButton" class="org.aol.tests.BX_NC_TC_030"/>
+        <method signature="BX_NC_TC_031.verifyDeleteAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" name="verifyDeleteAccommodationButton" class="org.aol.tests.BX_NC_TC_031"/>
+        <method signature="BX_NC_TC_032.verifyPreviousButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" name="verifyPreviousButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_032"/>
+        <method signature="BX_NC_TC_033.verifyNextButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" name="verifyNextButtonOnAccommodationPage" class="org.aol.tests.BX_NC_TC_033"/>
+        <method signature="BX_NC_TC_034.verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" name="verifyAllRequiredErrorMessagesOnContactInfoPage" class="org.aol.tests.BX_NC_TC_034"/>
+        <method signature="BX_NC_TC_035.verifyEmailIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" name="verifyEmailIsARequiredField" class="org.aol.tests.BX_NC_TC_035"/>
+        <method signature="BX_NC_TC_036.verifyAddContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" name="verifyAddContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_036"/>
+        <method signature="BX_NC_TC_037.verifyDeleteContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" name="verifyDeleteContactOnContactInfoPage" class="org.aol.tests.BX_NC_TC_037"/>
+        <method signature="BX_NC_TC_038.verifyPrevoiusButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" name="verifyPrevoiusButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_038"/>
+        <method signature="BX_NC_TC_039.verifyReviewDetailsButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" name="verifyReviewDetailsButtonOnContactInfoPage" class="org.aol.tests.BX_NC_TC_039"/>
+        <method signature="BX_NC_TC_040.verifyEditBoxesOnReviewDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" name="verifyEditBoxesOnReviewDetailsPage" class="org.aol.tests.BX_NC_TC_040"/>
+        <method signature="BX_NC_TC_041.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" name="verifyCreationOfNewCourse" class="org.aol.tests.BX_NC_TC_041"/>
       </group> <!-- master -->
     </groups>
-    <test started-at="2024-07-17T15:41:29 IST" name="chrometest" finished-at="2024-07-17T15:42:09 IST" duration-ms="40188">
-      <class name="org.aol.tests.RX_PR_TC_101">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" started-at="2024-07-17T15:41:29 IST" name="setup" finished-at="2024-07-17T15:41:41 IST" duration-ms="11525" status="PASS">
+    <test started-at="2024-08-21T16:20:27 IST" name="chrometest" finished-at="2024-08-21T16:57:38 IST" duration-ms="2230170">
+      <class name="org.aol.tests.BX_NC_TC_008">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" started-at="2024-08-21T16:25:43 IST" name="setup" finished-at="2024-08-21T16:26:03 IST" duration-ms="19812" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -32,29 +152,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyCompleteYourInformarmationPageIsDisplayed()[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" started-at="2024-07-17T15:41:41 IST" name="verifyCompleteYourInformarmationPageIsDisplayed" finished-at="2024-07-17T15:42:08 IST" duration-ms="27251" status="FAIL">
+        <test-method signature="verifyIsTeacherFieldIsADisabled()[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" started-at="2024-08-21T16:26:03 IST" name="verifyIsTeacherFieldIsADisabled" finished-at="2024-08-21T16:26:25 IST" duration-ms="22098" status="FAIL">
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='46']"}
-  (Session info: chrome=126.0.6478.127)
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.18.1', revision: 'b1d3319b48'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c45def76225f3b60d01604a81e924c4d, findElement {using=xpath, value=//button[@id='46']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 126.0.6478.127, chrome: {chromedriverVersion: 126.0.6478.182 (5b5d8292ddf..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54855}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54855/devtoo..., se:cdpVersion: 126.0.6478.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c45def76225f3b60d01604a81e924c4d]]>
+Command: [1f5bac7a2e8cbeaca73773e8f1fc74bf, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59084}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59084/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f5bac7a2e8cbeaca73773e8f1fc74bf]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='46']"}
-  (Session info: chrome=126.0.6478.127)
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.18.1', revision: 'b1d3319b48'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c45def76225f3b60d01604a81e924c4d, findElement {using=xpath, value=//button[@id='46']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 126.0.6478.127, chrome: {chromedriverVersion: 126.0.6478.182 (5b5d8292ddf..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54855}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54855/devtoo..., se:cdpVersion: 126.0.6478.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c45def76225f3b60d01604a81e924c4d
+Command: [1f5bac7a2e8cbeaca73773e8f1fc74bf, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59084}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59084/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f5bac7a2e8cbeaca73773e8f1fc74bf
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -73,9 +193,9 @@ at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:3
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
 at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy27.click(Unknown Source)
-at org.aol.pages.BasicDetailsPage.clickOnTeachingThisCourseRadioBtn(BasicDetailsPage.java:53)
-at org.aol.tests.RX_PR_TC_101.verifyCompleteYourInformarmationPageIsDisplayed(RX_PR_TC_101.java:62)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+at org.aol.tests.BX_NC_TC_008.verifyIsTeacherFieldIsADisabled(BX_NC_TC_008.java:26)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -113,12 +233,1753 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
           </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyCompleteYourInformarmationPageIsDisplayed -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.RX_PR_TC_101@3e27aa33]" started-at="2024-07-17T15:42:08 IST" name="tearDown" finished-at="2024-07-17T15:42:09 IST" duration-ms="1097" status="PASS">
+        </test-method> <!-- verifyIsTeacherFieldIsADisabled -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_008@413d1baf]" started-at="2024-08-21T16:26:25 IST" name="tearDown" finished-at="2024-08-21T16:26:29 IST" duration-ms="3633" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.RX_PR_TC_101 -->
+      </class> <!-- org.aol.tests.BX_NC_TC_008 -->
+      <class name="org.aol.tests.BX_NC_TC_009">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" started-at="2024-08-21T16:26:29 IST" name="setup" finished-at="2024-08-21T16:26:52 IST" duration-ms="23356" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddAssistantTeacherFieldIsDisplayed()[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" started-at="2024-08-21T16:26:52 IST" name="verifyAddAssistantTeacherFieldIsDisplayed" finished-at="2024-08-21T16:27:15 IST" duration-ms="22866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddAssistantTeacherFieldIsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_009@16eb3ea3]" started-at="2024-08-21T16:27:15 IST" name="tearDown" finished-at="2024-08-21T16:27:19 IST" duration-ms="3819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_009 -->
+      <class name="org.aol.tests.BX_NC_TC_028">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" started-at="2024-08-21T16:43:45 IST" name="setup" finished-at="2024-08-21T16:44:04 IST" duration-ms="18981" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" started-at="2024-08-21T16:44:04 IST" name="verifyFeePerPersonIsRequiredFieldErrorMsg" finished-at="2024-08-21T16:44:34 IST" duration-ms="30064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFeePerPersonIsRequiredFieldErrorMsg -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_028@7ce69770]" started-at="2024-08-21T16:44:34 IST" name="tearDown" finished-at="2024-08-21T16:44:38 IST" duration-ms="4045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_028 -->
+      <class name="org.aol.tests.BX_NC_TC_006">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" started-at="2024-08-21T16:24:12 IST" name="setup" finished-at="2024-08-21T16:24:32 IST" duration-ms="20358" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNextButtonForBasicDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" started-at="2024-08-21T16:24:32 IST" name="verifyNextButtonForBasicDetailsPage" finished-at="2024-08-21T16:24:52 IST" duration-ms="19066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNextButtonForBasicDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_006@645aa696]" started-at="2024-08-21T16:24:52 IST" name="tearDown" finished-at="2024-08-21T16:24:55 IST" duration-ms="3743" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_006 -->
+      <class name="org.aol.tests.BX_NC_TC_029">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" started-at="2024-08-21T16:44:38 IST" name="setup" finished-at="2024-08-21T16:45:00 IST" duration-ms="21770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" started-at="2024-08-21T16:45:00 IST" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" finished-at="2024-08-21T16:45:32 IST" duration-ms="32002" status="FAIL">
+          <exception class="org.openqa.selenium.ElementNotInteractableException">
+            <message>
+              <![CDATA[element not interactable
+  (Session info: chrome=127.0.6533.120)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [93f11145c1f8a33481c252dda16f6336, sendKeysToElement {value=[Ljava.lang.CharSequence;@71d3776, id=f.46D3391B59853C618CFC8FA005AC740E.d.4A3B45DE6B3CF61C59DE9EC7812DF5C2.e.194}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61169}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61169/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (93f11145c1f8a33481c252dda16f6336)] -> xpath: (//input[contains(@class,'flex')])[1]]
+Session ID: 93f11145c1f8a33481c252dda16f6336]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=127.0.6533.120)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [93f11145c1f8a33481c252dda16f6336, sendKeysToElement {value=[Ljava.lang.CharSequence;@71d3776, id=f.46D3391B59853C618CFC8FA005AC740E.d.4A3B45DE6B3CF61C59DE9EC7812DF5C2.e.194}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61169}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61169/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (93f11145c1f8a33481c252dda16f6336)] -> xpath: (//input[contains(@class,'flex')])[1]]
+Session ID: 93f11145c1f8a33481c252dda16f6336
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+at jdk.internal.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.AccommodationPage.enterFeePerPerson(AccommodationPage.java:126)
+at org.aol.tests.BX_NC_TC_029.verifyNumberOfSpotIsRequiredFieldErrorMsg(BX_NC_TC_029.java:143)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementNotInteractableException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNumberOfSpotIsRequiredFieldErrorMsg -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_029@1750fbeb]" started-at="2024-08-21T16:45:32 IST" name="tearDown" finished-at="2024-08-21T16:45:34 IST" duration-ms="2524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_029 -->
+      <class name="org.aol.tests.BX_NC_TC_007">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" started-at="2024-08-21T16:24:55 IST" name="setup" finished-at="2024-08-21T16:25:17 IST" duration-ms="21704" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCourseTypeIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" started-at="2024-08-21T16:25:17 IST" name="verifyCourseTypeIsARequiredField" finished-at="2024-08-21T16:25:39 IST" duration-ms="22280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCourseTypeIsARequiredField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_007@6caf0677]" started-at="2024-08-21T16:25:39 IST" name="tearDown" finished-at="2024-08-21T16:25:43 IST" duration-ms="3950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_007 -->
+      <class name="org.aol.tests.BX_NC_TC_026">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" started-at="2024-08-21T16:41:21 IST" name="setup" finished-at="2024-08-21T16:41:36 IST" duration-ms="15048" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" started-at="2024-08-21T16:41:36 IST" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" finished-at="2024-08-21T16:42:50 IST" duration-ms="74871" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"(//input[@type='radio'])[2]"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [61ab65d44325b4f90dda1dff0948de6f, findElement {value=(//input[@type='radio'])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60796}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60796/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 61ab65d44325b4f90dda1dff0948de6f]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//input[@type='radio'])[2]"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [61ab65d44325b4f90dda1dff0948de6f, findElement {value=(//input[@type='radio'])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60796}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60796/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 61ab65d44325b4f90dda1dff0948de6f
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.isSelected(Unknown Source)
+at org.aol.pages.AccommodationPage.isNoResidentialCourseBtnIsSelected(AccommodationPage.java:110)
+at org.aol.tests.BX_NC_TC_026.verifyAccomodationIsNotAllowedForNonResidentialCourse(BX_NC_TC_026.java:135)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccomodationIsNotAllowedForNonResidentialCourse -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_026@1caa0244]" started-at="2024-08-21T16:42:51 IST" name="tearDown" finished-at="2024-08-21T16:42:53 IST" duration-ms="2635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_026 -->
+      <class name="org.aol.tests.BX_NC_TC_004">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" started-at="2024-08-21T16:22:49 IST" name="setup" finished-at="2024-08-21T16:23:10 IST" duration-ms="21058" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyOrganizingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" started-at="2024-08-21T16:23:10 IST" name="verifyOrganizingThisCourseField" finished-at="2024-08-21T16:23:28 IST" duration-ms="18442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOrganizingThisCourseField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_004@cc43f62]" started-at="2024-08-21T16:23:28 IST" name="tearDown" finished-at="2024-08-21T16:23:32 IST" duration-ms="3923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_004 -->
+      <class name="org.aol.tests.BX_NC_TC_027">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" started-at="2024-08-21T16:42:53 IST" name="setup" finished-at="2024-08-21T16:43:13 IST" duration-ms="19628" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" started-at="2024-08-21T16:43:13 IST" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" finished-at="2024-08-21T16:43:41 IST" duration-ms="28069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccomodationTypeIsRequiredFieldErrorMsg -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_027@7ce026d3]" started-at="2024-08-21T16:43:41 IST" name="tearDown" finished-at="2024-08-21T16:43:45 IST" duration-ms="3954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_027 -->
+      <class name="org.aol.tests.BX_NC_TC_005">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" started-at="2024-08-21T16:23:32 IST" name="setup" finished-at="2024-08-21T16:23:49 IST" duration-ms="17083" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" started-at="2024-08-21T16:23:49 IST" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" finished-at="2024-08-21T16:24:10 IST" duration-ms="20505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_005@5b218417]" started-at="2024-08-21T16:24:10 IST" name="tearDown" finished-at="2024-08-21T16:24:12 IST" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_005 -->
+      <class name="org.aol.tests.BX_NC_TC_024">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" started-at="2024-08-21T16:39:46 IST" name="setup" finished-at="2024-08-21T16:40:03 IST" duration-ms="16959" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPreviousButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" started-at="2024-08-21T16:40:03 IST" name="verifyPreviousButtonOnFeesPage" finished-at="2024-08-21T16:40:25 IST" duration-ms="22316" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ae5aca73c794709e23b395c777ad4ec1, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60612}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60612/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae5aca73c794709e23b395c777ad4ec1]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ae5aca73c794709e23b395c777ad4ec1, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60612}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60612/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae5aca73c794709e23b395c777ad4ec1
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+at org.aol.tests.BX_NC_TC_024.verifyPreviousButtonOnFeesPage(BX_NC_TC_024.java:30)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPreviousButtonOnFeesPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_024@14028087]" started-at="2024-08-21T16:40:26 IST" name="tearDown" finished-at="2024-08-21T16:40:28 IST" duration-ms="2094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_024 -->
+      <class name="org.aol.tests.BX_NC_TC_002">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" started-at="2024-08-21T16:21:15 IST" name="setup" finished-at="2024-08-21T16:21:35 IST" duration-ms="19531" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" started-at="2024-08-21T16:21:35 IST" name="verifyTeachingThisCourseField" finished-at="2024-08-21T16:21:54 IST" duration-ms="19433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTeachingThisCourseField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_002@5e2c3d18]" started-at="2024-08-21T16:21:54 IST" name="tearDown" finished-at="2024-08-21T16:21:56 IST" duration-ms="2156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_002 -->
+      <class name="org.aol.tests.BX_NC_TC_025">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" started-at="2024-08-21T16:40:28 IST" name="setup" finished-at="2024-08-21T16:40:47 IST" duration-ms="19108" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNextButtonOnFeesPage()[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" started-at="2024-08-21T16:40:47 IST" name="verifyNextButtonOnFeesPage" finished-at="2024-08-21T16:41:18 IST" duration-ms="31465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNextButtonOnFeesPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_025@cecf639]" started-at="2024-08-21T16:41:18 IST" name="tearDown" finished-at="2024-08-21T16:41:21 IST" duration-ms="2375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_025 -->
+      <class name="org.aol.tests.BX_NC_TC_003">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" started-at="2024-08-21T16:21:56 IST" name="setup" finished-at="2024-08-21T16:22:23 IST" duration-ms="26681" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCoTeachingThisCourseField()[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" started-at="2024-08-21T16:22:23 IST" name="verifyCoTeachingThisCourseField" finished-at="2024-08-21T16:22:45 IST" duration-ms="21763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCoTeachingThisCourseField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_003@2cb4893b]" started-at="2024-08-21T16:22:45 IST" name="tearDown" finished-at="2024-08-21T16:22:49 IST" duration-ms="3864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_003 -->
+      <class name="org.aol.tests.BX_NC_TC_022">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" started-at="2024-08-21T16:38:07 IST" name="setup" finished-at="2024-08-21T16:38:21 IST" duration-ms="14351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTheFunctionalityOfDeleteSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" started-at="2024-08-21T16:38:21 IST" name="verifyTheFunctionalityOfDeleteSessionButton" finished-at="2024-08-21T16:38:53 IST" duration-ms="32193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheFunctionalityOfDeleteSessionButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_022@710c2b53]" started-at="2024-08-21T16:38:53 IST" name="tearDown" finished-at="2024-08-21T16:38:56 IST" duration-ms="2327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_022 -->
+      <class name="org.aol.tests.BX_NC_TC_023">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" started-at="2024-08-21T16:38:56 IST" name="setup" finished-at="2024-08-21T16:39:16 IST" duration-ms="20033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPreviousButtonOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" started-at="2024-08-21T16:39:16 IST" name="verifyPreviousButtonOnTimesAndVenuePage" finished-at="2024-08-21T16:39:42 IST" duration-ms="26622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPreviousButtonOnTimesAndVenuePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_023@5386659f]" started-at="2024-08-21T16:39:42 IST" name="tearDown" finished-at="2024-08-21T16:39:46 IST" duration-ms="3826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_023 -->
+      <class name="org.aol.tests.BX_NC_TC_020">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" started-at="2024-08-21T16:36:18 IST" name="setup" finished-at="2024-08-21T16:36:34 IST" duration-ms="16596" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFeesPageDisplayedForNewVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" started-at="2024-08-21T16:36:34 IST" name="verifyFeesPageDisplayedForNewVenue" finished-at="2024-08-21T16:37:11 IST" duration-ms="36698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFeesPageDisplayedForNewVenue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_020@6fa51cd4]" started-at="2024-08-21T16:37:11 IST" name="tearDown" finished-at="2024-08-21T16:37:15 IST" duration-ms="4192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_020 -->
+      <class name="org.aol.tests.BX_NC_TC_021">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" started-at="2024-08-21T16:37:15 IST" name="setup" finished-at="2024-08-21T16:37:30 IST" duration-ms="14852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTheFunctionalityOfAddSessionButton()[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" started-at="2024-08-21T16:37:30 IST" name="verifyTheFunctionalityOfAddSessionButton" finished-at="2024-08-21T16:38:03 IST" duration-ms="32632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheFunctionalityOfAddSessionButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_021@2767e23c]" started-at="2024-08-21T16:38:03 IST" name="tearDown" finished-at="2024-08-21T16:38:07 IST" duration-ms="3904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_021 -->
+      <class name="org.aol.tests.BX_NC_TC_040">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" started-at="2024-08-21T16:55:06 IST" name="setup" finished-at="2024-08-21T16:55:21 IST" duration-ms="14524" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyEditBoxesOnReviewDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" started-at="2024-08-21T16:55:21 IST" name="verifyEditBoxesOnReviewDetailsPage" finished-at="2024-08-21T16:56:17 IST" duration-ms="55862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEditBoxesOnReviewDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_040@183ec003]" started-at="2024-08-21T16:56:17 IST" name="tearDown" finished-at="2024-08-21T16:56:19 IST" duration-ms="2236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_040 -->
+      <class name="org.aol.tests.BX_NC_TC_041">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" started-at="2024-08-21T16:56:19 IST" name="setup" finished-at="2024-08-21T16:56:36 IST" duration-ms="17454" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" started-at="2024-08-21T16:56:36 IST" name="verifyCreationOfNewCourse" finished-at="2024-08-21T16:57:35 IST" duration-ms="58838" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Congratulations!']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a881b7ea51eef2e3c62ca80eeaf2547c, findElement {value=//p[text()='Congratulations!'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62772}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62772/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a881b7ea51eef2e3c62ca80eeaf2547c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Congratulations!']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a881b7ea51eef2e3c62ca80eeaf2547c, findElement {value=//p[text()='Congratulations!'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62772}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62772/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a881b7ea51eef2e3c62ca80eeaf2547c
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.isDisplayed(Unknown Source)
+at org.aol.pages.CongratulationsPage.isCongratulationsPageDiplayed(CongratulationsPage.java:27)
+at org.aol.tests.BX_NC_TC_041.verifyCreationOfNewCourse(BX_NC_TC_041.java:184)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreationOfNewCourse -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_041@7d9d0818]" started-at="2024-08-21T16:57:35 IST" name="tearDown" finished-at="2024-08-21T16:57:38 IST" duration-ms="2298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_041 -->
+      <class name="org.aol.tests.BX_LF_TC_001">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" started-at="2024-08-21T16:20:28 IST" name="setup" finished-at="2024-08-21T16:20:54 IST" duration-ms="25767" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentials()[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" started-at="2024-08-21T16:20:54 IST" name="verifyLoginWithValidCredentials" finished-at="2024-08-21T16:21:11 IST" duration-ms="16492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_LF_TC_001@5afa3c9]" started-at="2024-08-21T16:21:11 IST" name="tearDown" finished-at="2024-08-21T16:21:15 IST" duration-ms="4615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_LF_TC_001 -->
+      <class name="org.aol.tests.BX_NC_TC_019">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" started-at="2024-08-21T16:35:25 IST" name="setup" finished-at="2024-08-21T16:35:44 IST" duration-ms="19033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFeesPageDisplayedForExtingVenue()[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" started-at="2024-08-21T16:35:44 IST" name="verifyFeesPageDisplayedForExtingVenue" finished-at="2024-08-21T16:36:16 IST" duration-ms="31307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFeesPageDisplayedForExtingVenue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_019@402c4085]" started-at="2024-08-21T16:36:16 IST" name="tearDown" finished-at="2024-08-21T16:36:18 IST" duration-ms="2339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_019 -->
+      <class name="org.aol.tests.BX_NC_TC_017">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" started-at="2024-08-21T16:33:11 IST" name="setup" finished-at="2024-08-21T16:33:25 IST" duration-ms="14220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCretaionOfNewVenueOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" started-at="2024-08-21T16:33:25 IST" name="verifyCretaionOfNewVenueOnTimesAndVenuePage" finished-at="2024-08-21T16:34:39 IST" duration-ms="73507" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[text()='Cranbrook']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [184acbc08515498e05c9ba00033b1256, findElement {value=//div[text()='Cranbrook'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59810}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59810/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 184acbc08515498e05c9ba00033b1256]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[text()='Cranbrook']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [184acbc08515498e05c9ba00033b1256, findElement {value=//div[text()='Cranbrook'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59810}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59810/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 184acbc08515498e05c9ba00033b1256
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.isDisplayed(Unknown Source)
+at org.aol.pages.TimeAndVenuePage.isNewVenueCreated(TimeAndVenuePage.java:265)
+at org.aol.tests.BX_NC_TC_017.verifyCretaionOfNewVenueOnTimesAndVenuePage(BX_NC_TC_017.java:129)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCretaionOfNewVenueOnTimesAndVenuePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_017@4681c175]" started-at="2024-08-21T16:34:39 IST" name="tearDown" finished-at="2024-08-21T16:34:41 IST" duration-ms="2318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_017 -->
+      <class name="org.aol.tests.BX_NC_TC_039">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" started-at="2024-08-21T16:54:10 IST" name="setup" finished-at="2024-08-21T16:54:27 IST" duration-ms="16854" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyReviewDetailsButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" started-at="2024-08-21T16:54:27 IST" name="verifyReviewDetailsButtonOnContactInfoPage" finished-at="2024-08-21T16:55:04 IST" duration-ms="36876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyReviewDetailsButtonOnContactInfoPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_039@7c137fd5]" started-at="2024-08-21T16:55:04 IST" name="tearDown" finished-at="2024-08-21T16:55:06 IST" duration-ms="2508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_039 -->
+      <class name="org.aol.tests.BX_NC_TC_018">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" started-at="2024-08-21T16:34:41 IST" name="setup" finished-at="2024-08-21T16:34:58 IST" duration-ms="16441" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyVenueIsRequiredFieldErrorMsg()[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" started-at="2024-08-21T16:34:58 IST" name="verifyVenueIsRequiredFieldErrorMsg" finished-at="2024-08-21T16:35:21 IST" duration-ms="23571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyVenueIsRequiredFieldErrorMsg -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_018@57a78e3]" started-at="2024-08-21T16:35:21 IST" name="tearDown" finished-at="2024-08-21T16:35:25 IST" duration-ms="3839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_018 -->
+      <class name="org.aol.tests.BX_NC_TC_015">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" started-at="2024-08-21T16:31:42 IST" name="setup" finished-at="2024-08-21T16:31:57 IST" duration-ms="14761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNextButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" started-at="2024-08-21T16:31:57 IST" name="verifyNextButtonOnCourseDetailsPage" finished-at="2024-08-21T16:32:17 IST" duration-ms="20036" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2ffdb2bf3cccbc177fbda198da62fe49, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59649}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59649/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2ffdb2bf3cccbc177fbda198da62fe49]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2ffdb2bf3cccbc177fbda198da62fe49, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59649}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59649/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2ffdb2bf3cccbc177fbda198da62fe49
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+at org.aol.tests.BX_NC_TC_015.verifyNextButtonOnCourseDetailsPage(BX_NC_TC_015.java:27)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNextButtonOnCourseDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_015@48bb62]" started-at="2024-08-21T16:32:17 IST" name="tearDown" finished-at="2024-08-21T16:32:21 IST" duration-ms="3603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_015 -->
+      <class name="org.aol.tests.BX_NC_TC_037">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" started-at="2024-08-21T16:52:06 IST" name="setup" finished-at="2024-08-21T16:52:29 IST" duration-ms="23238" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDeleteContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" started-at="2024-08-21T16:52:29 IST" name="verifyDeleteContactOnContactInfoPage" finished-at="2024-08-21T16:53:11 IST" duration-ms="42102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteContactOnContactInfoPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_037@31ea9581]" started-at="2024-08-21T16:53:11 IST" name="tearDown" finished-at="2024-08-21T16:53:14 IST" duration-ms="2478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_037 -->
+      <class name="org.aol.tests.BX_NC_TC_038">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" started-at="2024-08-21T16:53:14 IST" name="setup" finished-at="2024-08-21T16:53:31 IST" duration-ms="17473" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPrevoiusButtonOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" started-at="2024-08-21T16:53:31 IST" name="verifyPrevoiusButtonOnContactInfoPage" finished-at="2024-08-21T16:54:08 IST" duration-ms="36732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPrevoiusButtonOnContactInfoPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_038@231f98ef]" started-at="2024-08-21T16:54:08 IST" name="tearDown" finished-at="2024-08-21T16:54:10 IST" duration-ms="2187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_038 -->
+      <class name="org.aol.tests.BX_NC_TC_016">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" started-at="2024-08-21T16:32:21 IST" name="setup" finished-at="2024-08-21T16:32:41 IST" duration-ms="20915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" started-at="2024-08-21T16:32:41 IST" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" finished-at="2024-08-21T16:33:07 IST" duration-ms="25776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_016@353352b6]" started-at="2024-08-21T16:33:07 IST" name="tearDown" finished-at="2024-08-21T16:33:11 IST" duration-ms="3884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_016 -->
+      <class name="org.aol.tests.BX_NC_TC_013">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" started-at="2024-08-21T16:29:51 IST" name="setup" finished-at="2024-08-21T16:30:15 IST" duration-ms="23907" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPrivateProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" started-at="2024-08-21T16:30:15 IST" name="verifyPrivateProgramVisibilty" finished-at="2024-08-21T16:31:01 IST" duration-ms="46195" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //p[text()='Home']' (tried for 20 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //p[text()='Home']' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at org.aol.tests.BX_NC_TC_013.verifyPrivateProgramVisibilty(BX_NC_TC_013.java:38)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Home']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e68c78daca04e600c9d52efa1d092710, findElement {value=//p[text()='Home'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59509}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59509/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e68c78daca04e600c9d52efa1d092710
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPrivateProgramVisibilty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_013@5524cca1]" started-at="2024-08-21T16:31:01 IST" name="tearDown" finished-at="2024-08-21T16:31:04 IST" duration-ms="2321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_013 -->
+      <class name="org.aol.tests.BX_NC_TC_035">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" started-at="2024-08-21T16:50:14 IST" name="setup" finished-at="2024-08-21T16:50:29 IST" duration-ms="14898" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyEmailIsARequiredField()[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" started-at="2024-08-21T16:50:29 IST" name="verifyEmailIsARequiredField" finished-at="2024-08-21T16:51:06 IST" duration-ms="36784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailIsARequiredField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_035@5890e879]" started-at="2024-08-21T16:51:06 IST" name="tearDown" finished-at="2024-08-21T16:51:08 IST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_035 -->
+      <class name="org.aol.tests.BX_NC_TC_014">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" started-at="2024-08-21T16:31:04 IST" name="setup" finished-at="2024-08-21T16:31:18 IST" duration-ms="14682" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPreviousButtonOnCourseDetailsPage()[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" started-at="2024-08-21T16:31:18 IST" name="verifyPreviousButtonOnCourseDetailsPage" finished-at="2024-08-21T16:31:38 IST" duration-ms="20072" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6359a21b6a24d04da7c925b9914e9c38, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59595}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59595/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6359a21b6a24d04da7c925b9914e9c38]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6359a21b6a24d04da7c925b9914e9c38, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59595}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59595/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6359a21b6a24d04da7c925b9914e9c38
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+at org.aol.tests.BX_NC_TC_014.verifyPreviousButtonOnCourseDetailsPage(BX_NC_TC_014.java:26)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPreviousButtonOnCourseDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_014@5032714f]" started-at="2024-08-21T16:31:38 IST" name="tearDown" finished-at="2024-08-21T16:31:42 IST" duration-ms="3521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_014 -->
+      <class name="org.aol.tests.BX_NC_TC_036">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" started-at="2024-08-21T16:51:08 IST" name="setup" finished-at="2024-08-21T16:51:23 IST" duration-ms="14724" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddContactOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" started-at="2024-08-21T16:51:23 IST" name="verifyAddContactOnContactInfoPage" finished-at="2024-08-21T16:52:03 IST" duration-ms="40645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddContactOnContactInfoPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_036@6440112d]" started-at="2024-08-21T16:52:03 IST" name="tearDown" finished-at="2024-08-21T16:52:06 IST" duration-ms="2371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_036 -->
+      <class name="org.aol.tests.BX_NC_TC_033">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" started-at="2024-08-21T16:48:29 IST" name="setup" finished-at="2024-08-21T16:48:45 IST" duration-ms="15470" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNextButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" started-at="2024-08-21T16:48:45 IST" name="verifyNextButtonOnAccommodationPage" finished-at="2024-08-21T16:49:07 IST" duration-ms="22662" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [80000edf127c5cf171bc94eaae9ebcda, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61685}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61685/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 80000edf127c5cf171bc94eaae9ebcda]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=127.0.6533.120)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [80000edf127c5cf171bc94eaae9ebcda, findElement {value=//input[@name='username'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 127.0.6533.120, chrome: {chromedriverVersion: 127.0.6533.119 (bdef6783a05..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61685}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61685/devtoo..., se:cdpVersion: 127.0.6533.120, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 80000edf127c5cf171bc94eaae9ebcda
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.sendKeys(Unknown Source)
+at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+at org.aol.tests.BX_NC_TC_033.verifyNextButtonOnAccommodationPage(BX_NC_TC_033.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNextButtonOnAccommodationPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_033@7e057f43]" started-at="2024-08-21T16:49:07 IST" name="tearDown" finished-at="2024-08-21T16:49:11 IST" duration-ms="3666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_033 -->
+      <class name="org.aol.tests.BX_NC_TC_011">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" started-at="2024-08-21T16:28:07 IST" name="setup" finished-at="2024-08-21T16:28:30 IST" duration-ms="23043" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyMaxCapacityField()[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" started-at="2024-08-21T16:28:30 IST" name="verifyMaxCapacityField" finished-at="2024-08-21T16:29:04 IST" duration-ms="34585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMaxCapacityField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_011@33bc72d1]" started-at="2024-08-21T16:29:04 IST" name="tearDown" finished-at="2024-08-21T16:29:06 IST" duration-ms="2192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_011 -->
+      <class name="org.aol.tests.BX_NC_TC_034">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" started-at="2024-08-21T16:49:11 IST" name="setup" finished-at="2024-08-21T16:49:32 IST" duration-ms="21049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" started-at="2024-08-21T16:49:32 IST" name="verifyAllRequiredErrorMessagesOnContactInfoPage" finished-at="2024-08-21T16:50:12 IST" duration-ms="39678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllRequiredErrorMessagesOnContactInfoPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_034@6c284af]" started-at="2024-08-21T16:50:12 IST" name="tearDown" finished-at="2024-08-21T16:50:14 IST" duration-ms="2276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_034 -->
+      <class name="org.aol.tests.BX_NC_TC_012">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" started-at="2024-08-21T16:29:07 IST" name="setup" finished-at="2024-08-21T16:29:27 IST" duration-ms="20208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPublicProgramVisibilty()[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" started-at="2024-08-21T16:29:27 IST" name="verifyPublicProgramVisibilty" finished-at="2024-08-21T16:29:49 IST" duration-ms="22040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPublicProgramVisibilty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_012@1a75e76a]" started-at="2024-08-21T16:29:49 IST" name="tearDown" finished-at="2024-08-21T16:29:51 IST" duration-ms="2260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_012 -->
+      <class name="org.aol.tests.BX_NC_TC_031">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" started-at="2024-08-21T16:46:37 IST" name="setup" finished-at="2024-08-21T16:46:53 IST" duration-ms="15872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDeleteAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" started-at="2024-08-21T16:46:53 IST" name="verifyDeleteAccommodationButton" finished-at="2024-08-21T16:47:30 IST" duration-ms="37660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteAccommodationButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_031@268f106e]" started-at="2024-08-21T16:47:30 IST" name="tearDown" finished-at="2024-08-21T16:47:33 IST" duration-ms="2365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_031 -->
+      <class name="org.aol.tests.BX_NC_TC_032">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" started-at="2024-08-21T16:47:33 IST" name="setup" finished-at="2024-08-21T16:47:52 IST" duration-ms="19455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPreviousButtonOnAccommodationPage()[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" started-at="2024-08-21T16:47:52 IST" name="verifyPreviousButtonOnAccommodationPage" finished-at="2024-08-21T16:48:27 IST" duration-ms="34620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPreviousButtonOnAccommodationPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_032@6e9a5ed8]" started-at="2024-08-21T16:48:27 IST" name="tearDown" finished-at="2024-08-21T16:48:29 IST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_032 -->
+      <class name="org.aol.tests.BX_NC_TC_010">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" started-at="2024-08-21T16:27:19 IST" name="setup" finished-at="2024-08-21T16:27:39 IST" duration-ms="19872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAssitantTeacherField()[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" started-at="2024-08-21T16:27:39 IST" name="verifyAssitantTeacherField" finished-at="2024-08-21T16:28:03 IST" duration-ms="24061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAssitantTeacherField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_010@273444fe]" started-at="2024-08-21T16:28:03 IST" name="tearDown" finished-at="2024-08-21T16:28:07 IST" duration-ms="3735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_010 -->
+      <class name="org.aol.tests.BX_NC_TC_030">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" started-at="2024-08-21T16:45:34 IST" name="setup" finished-at="2024-08-21T16:45:53 IST" duration-ms="18308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddAccommodationButton()[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" started-at="2024-08-21T16:45:53 IST" name="verifyAddAccommodationButton" finished-at="2024-08-21T16:46:35 IST" duration-ms="41838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddAccommodationButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_030@5b247367]" started-at="2024-08-21T16:46:35 IST" name="tearDown" finished-at="2024-08-21T16:46:37 IST" duration-ms="2247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_NC_TC_030 -->
     </test> <!-- chrometest -->
   </suite> <!-- Suite -->
 </testng-results>

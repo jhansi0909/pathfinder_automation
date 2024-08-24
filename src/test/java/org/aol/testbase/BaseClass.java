@@ -8,6 +8,7 @@ import java.text.SimpleDateFormat;
 import java.time.Duration;
 import java.util.Date;
 import java.util.Properties;
+import java.util.Random;
 
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
@@ -148,10 +149,38 @@ public class BaseClass
 		String date = String.valueOf(number);
 		return date;
 	}
+	
+	public String randomHour() 
+	{
+		int number = (int) (Math.random() * 12 + 1);
+		String hour = String.valueOf(number);
+		return hour;
+	}
+	
+	public String randomMinute() 
+	{
+		int number = (int) (Math.random() * 60 + 1);
+		String minute = String.valueOf(number);
+		return minute;
+	}
+	
+	public int randomNumber() 
+	{
+		Random r = new Random();
+		int result = r.nextInt(100-10) + 10;
+		return result;
+	}
 
-	public String randomGmail() {
+	public String randomGmail() 
+	{
 		String str = RandomStringUtils.randomAlphabetic(3);
 		return (str + "@" + "gmail" + '.' + "com");
+	}
+	
+	public String randomUrl() 
+	{
+		String str1 = RandomStringUtils.randomAlphabetic(5);
+		return ("https://www."+str1 +".com");
 	}
 
 	// Capture screenshot

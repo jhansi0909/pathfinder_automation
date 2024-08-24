@@ -8,13 +8,76 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="org.aol.tests.RX_PR_TC_101">
+      <class name="org.aol.tests.BX_NC_TC_041">
         <methods>
-          <include name="verifyCompleteYourInformarmationPageIsDisplayed"/>
+          <include name="verifyCreationOfNewCourse"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- org.aol.tests.RX_PR_TC_101 -->
+      </class> <!-- org.aol.tests.BX_NC_TC_041 -->
+      <class name="org.aol.tests.BX_NC_TC_029">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyNumberOfSpotIsRequiredFieldErrorMsg"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_029 -->
+      <class name="org.aol.tests.BX_NC_TC_026">
+        <methods>
+          <include name="verifyAccomodationIsNotAllowedForNonResidentialCourse"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_026 -->
+      <class name="org.aol.tests.BX_NC_TC_008">
+        <methods>
+          <include name="verifyIsTeacherFieldIsADisabled"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_008 -->
+      <class name="org.aol.tests.BX_NC_TC_024">
+        <methods>
+          <include name="verifyPreviousButtonOnFeesPage"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_024 -->
+      <class name="org.aol.tests.BX_NC_TC_013">
+        <methods>
+          <include name="verifyPrivateProgramVisibilty"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_013 -->
+      <class name="org.aol.tests.BX_NC_TC_017">
+        <methods>
+          <include name="verifyCretaionOfNewVenueOnTimesAndVenuePage"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_017 -->
+      <class name="org.aol.tests.BX_NC_TC_015">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyNextButtonOnCourseDetailsPage"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_015 -->
+      <class name="org.aol.tests.BX_NC_TC_033">
+        <methods>
+          <include name="verifyNextButtonOnAccommodationPage"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_033 -->
+      <class name="org.aol.tests.BX_NC_TC_014">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyPreviousButtonOnCourseDetailsPage"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_014 -->
     </classes>
   </test> <!-- chrometest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

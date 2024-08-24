@@ -1,0 +1,532 @@
+10:15:26.219 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should enter email id in email field.
+10:15:29.595 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should enter password in password field.
+10:15:29.688 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on login button.
+10:15:30.705 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should be on Home Page.
+10:15:37.415 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on courses link.
+10:15:37.527 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on new course link.
+10:15:37.632 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should be on Basic Details Page.
+10:15:41.802 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on teaching this course radio button.
+10:15:42.717 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should select the organization.
+10:15:43.095 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should scroll down to next button.
+10:15:43.112 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on the next button.
+10:15:43.264 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should be on Course Details Page.
+10:15:43.265 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should select course type.
+10:15:44.630 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on add assitant teacher button.
+10:15:44.765 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should select Assistant Teacher
+10:15:46.748 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should enter max Capcity.
+10:15:46.800 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on Private radio button.
+10:15:46.868 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on Public radion button.
+10:15:46.934 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on Next button.
+10:15:47.053 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on View All button.
+10:15:47.555 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on Sumeru Mandap checkBox.
+10:15:48.213 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on Existing Venue Save button.
+10:15:48.303 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should select Date.
+10:15:51.989 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should enter Start Time.
+10:15:52.445 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should enter End Time.
+10:15:52.851 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should add one more session.
+10:15:52.958 [main] INFO  org.aol.tests.BX_NC_TC_023 - User should click on previous button.
+10:15:53.071 [main] INFO  org.aol.tests.BX_NC_TC_023 - Verification of Course Details Page Displayed
+10:16:07.652 [main] INFO  org.aol.tests.BX_NC_TC_024 - ****Starting BX_NC_TC_024_Previous_Button_Test****
+10:16:07.652 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should be on login page.
+10:16:07.652 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should enter email id in email field.
+10:16:08.808 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should enter password in password field.
+10:16:08.898 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on login button.
+10:16:09.965 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should be on Home Page.
+10:16:18.827 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on courses link.
+10:16:18.959 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on new course link.
+10:16:19.051 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should be on Basic Details Page.
+10:16:22.209 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on teaching this course radio button.
+10:16:23.101 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should select the organization.
+10:16:23.260 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should scroll down to next button.
+10:16:23.277 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on the next button.
+10:16:23.410 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should be on Course Details Page.
+10:16:23.411 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should select course type.
+10:16:24.845 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on add assitant teacher button.
+10:16:24.994 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should select Assistant Teacher
+10:16:27.055 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should enter max Capcity.
+10:16:27.115 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on Private radio button.
+10:16:27.181 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on Public radion button.
+10:16:27.247 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on Next button.
+10:16:27.361 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on View All button.
+10:16:27.880 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on Sumeru Mandap checkBox.
+10:16:28.627 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on Existing Venue Save button.
+10:16:28.760 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should select Date.
+10:16:31.933 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should enter Start Time.
+10:16:32.399 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should enter End Time.
+10:16:32.809 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should add one more session.
+10:16:32.893 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on next button.
+10:16:33.005 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should be on fees page.
+10:16:33.029 [main] INFO  org.aol.tests.BX_NC_TC_024 - User should click on previous button.
+10:16:33.116 [main] INFO  org.aol.tests.BX_NC_TC_024 - Verification of Times and Venue Page Displayed
+10:16:46.663 [main] INFO  org.aol.tests.BX_NC_TC_025 - ****Starting BX_NC_TC_025_Next_Button_Test****
+10:16:46.663 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on login page.
+10:16:46.663 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should enter email id in email field.
+10:16:48.010 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should enter password in password field.
+10:16:48.097 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on login button.
+10:16:49.481 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on Home Page.
+10:16:57.735 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on courses link.
+10:16:57.827 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on new course link.
+10:16:57.908 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on Basic Details Page.
+10:17:01.375 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on teaching this course radio button.
+10:17:02.627 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should select the organization.
+10:17:03.075 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should scroll down to next button.
+10:17:03.091 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on the next button.
+10:17:03.225 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on Course Details Page.
+10:17:03.225 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should select course type.
+10:17:04.543 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on add assitant teacher button.
+10:17:04.685 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should select Assistant Teacher
+10:17:06.678 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should enter max Capcity.
+10:17:06.760 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on Private radio button.
+10:17:06.838 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on Public radion button.
+10:17:06.928 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on Next button.
+10:17:07.182 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on View All button.
+10:17:07.700 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on Sumeru Mandap checkBox.
+10:17:08.396 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on Existing Venue Save button.
+10:17:08.489 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should select Date.
+10:17:11.546 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should enter Start Time.
+10:17:12.057 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should enter End Time.
+10:17:12.446 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should add one more session.
+10:17:12.526 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on next button.
+10:17:12.613 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on fees page.
+10:17:12.619 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should click on next button.
+10:17:12.681 [main] INFO  org.aol.tests.BX_NC_TC_025 - User should be on accommodation page.
+10:17:12.681 [main] INFO  org.aol.tests.BX_NC_TC_025 - Verification of Accommodation Page Displayed
+10:17:44.890 [main] INFO  org.aol.tests.BX_NC_TC_026 - **** Starting BX_NC_TC_026_Non_Residential_Course_Test****
+10:17:44.890 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on login page.
+10:17:44.890 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter email id in email field.
+10:17:45.918 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter password in password field.
+10:17:46.007 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on login button.
+10:17:47.049 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on Home Page.
+10:17:55.546 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on courses link.
+10:17:55.628 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on new course link.
+10:17:55.709 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on Basic Details Page.
+10:17:59.053 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on teaching this course radio button.
+10:18:00.628 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select the organization.
+10:18:00.772 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should scroll down to next button.
+10:18:00.789 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on the next button.
+10:18:00.912 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on Course Details Page.
+10:18:00.921 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select course type.
+10:18:02.189 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter Max Capcity.
+10:18:02.312 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on Next button.
+10:18:02.442 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter online URL.
+10:18:03.761 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on select state button.
+10:18:04.835 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select the state.
+10:18:04.927 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on select city button.
+10:18:05.987 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select the city.
+10:18:07.168 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on select center button
+10:18:07.226 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select the center.
+10:18:07.306 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should select Date.
+10:18:08.924 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter Start Time.
+10:18:09.381 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should enter End Time.
+10:18:09.691 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should add one more session.
+10:18:09.772 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click next button on Times and Venue Page.
+10:18:09.871 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on fees page.
+10:18:09.871 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should click on next button.
+10:18:09.933 [main] INFO  org.aol.tests.BX_NC_TC_026 - User should be on accommodation page.
+10:18:09.933 [main] INFO  org.aol.tests.BX_NC_TC_026 - verification of online course is non residential.
+10:18:20.757 [main] INFO  org.aol.tests.BX_NC_TC_027 - **** Starting BX_NC_TC_027_Accomodation_Type_Error_Msg_Test****
+10:18:20.757 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on login page.
+10:18:20.757 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should enter email id in email field.
+10:18:24.834 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should enter password in password field.
+10:18:24.928 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on login button.
+10:18:25.930 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on Home Page.
+10:18:34.387 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on courses link.
+10:18:34.473 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on new course link.
+10:18:34.557 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on Basic Details Page.
+10:18:37.629 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on teaching this course radio button.
+10:18:38.495 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should select the organization.
+10:18:38.740 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should scroll down to next button.
+10:18:38.769 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on the next button.
+10:18:38.888 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on Course Details Page.
+10:18:38.900 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should select course type.
+10:18:40.257 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on add assitant teacher button.
+10:18:40.390 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should select Assistant Teacher
+10:18:42.584 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should enter max Capcity.
+10:18:42.653 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on Private radio button.
+10:18:42.707 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on Public radion button.
+10:18:42.772 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on Next button.
+10:18:42.904 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on View All button.
+10:18:43.408 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on Sumeru Mandap checkBox.
+10:18:44.098 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on Existing Venue Save button.
+10:18:44.220 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should select Date.
+10:18:47.091 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should enter Start Time.
+10:18:47.619 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should enter End Time.
+10:18:47.962 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should add one more session.
+10:18:48.036 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on next button.
+10:18:48.144 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on fees page.
+10:18:48.153 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on next button.
+10:18:48.220 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should be on accommodation page.
+10:18:48.220 [main] INFO  org.aol.tests.BX_NC_TC_027 - User should click on next button on accomodation page.
+10:18:48.323 [main] INFO  org.aol.tests.BX_NC_TC_027 - Verification of accomodation type  is required field.
+10:19:01.670 [main] INFO  org.aol.tests.BX_NC_TC_028 - **** Starting BX_NC_TC_028_Fee_Per_Person_Error_Msg_Test****
+10:19:01.670 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on login page.
+10:19:01.670 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should enter email id in email field.
+10:19:02.931 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should enter password in password field.
+10:19:03.016 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on login button.
+10:19:04.185 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on Home Page.
+10:19:12.737 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on courses link.
+10:19:12.833 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on new course link.
+10:19:12.918 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on Basic Details Page.
+10:19:15.985 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on teaching this course radio button.
+10:19:16.823 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should select the organization.
+10:19:16.985 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should scroll down to next button.
+10:19:17.009 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on the next button.
+10:19:17.165 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on Course Details Page.
+10:19:17.165 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should select course type.
+10:19:18.305 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on add assitant teacher button.
+10:19:18.454 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should select Assistant Teacher
+10:19:20.457 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should enter max Capcity.
+10:19:20.522 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on Private radio button.
+10:19:20.587 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on Public radion button.
+10:19:20.654 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on Next button.
+10:19:20.802 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on View All button.
+10:19:21.318 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on Sumeru Mandap checkBox.
+10:19:22.022 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on Existing Venue Save button.
+10:19:22.139 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should select Date.
+10:19:24.603 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should enter Start Time.
+10:19:25.058 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should enter End Time.
+10:19:25.438 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should add one more session.
+10:19:25.557 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on next button.
+10:19:25.652 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on fees page.
+10:19:25.652 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on next button.
+10:19:25.733 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should be on accommodation page.
+10:19:25.733 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should select Accommodation Type.
+10:19:27.188 [main] INFO  org.aol.tests.BX_NC_TC_028 - User should click on next button on accomodation page.
+10:19:27.262 [main] INFO  org.aol.tests.BX_NC_TC_028 - Verification of fee per person error msg.
+10:19:41.440 [main] INFO  org.aol.tests.BX_NC_TC_029 - **** Starting BX_NC_TC_029_Number_Of_Spot_Error_Msg_Test****
+10:19:41.440 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on login page.
+10:19:41.440 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter email id in email field.
+10:19:42.471 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter password in password field.
+10:19:42.556 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on login button.
+10:19:43.833 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on Home Page.
+10:19:52.222 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on courses link.
+10:19:52.312 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on new course link.
+10:19:52.396 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on Basic Details Page.
+10:19:56.116 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on teaching this course radio button.
+10:19:57.544 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should select the organization.
+10:19:57.691 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should scroll down to next button.
+10:19:57.716 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on the next button.
+10:19:57.841 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on Course Details Page.
+10:19:57.843 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should select course type.
+10:19:59.739 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on add assitant teacher button.
+10:19:59.874 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should select Assistant Teacher
+10:20:01.822 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter max Capcity.
+10:20:01.899 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on Private radio button.
+10:20:01.968 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on Public radion button.
+10:20:02.020 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on Next button.
+10:20:02.143 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on View All button.
+10:20:02.633 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on Sumeru Mandap checkBox.
+10:20:03.333 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on Existing Venue Save button.
+10:20:03.416 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should select Date.
+10:20:08.788 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter Start Time.
+10:20:09.250 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter End Time.
+10:20:09.604 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should add one more session.
+10:20:09.699 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on next button.
+10:20:09.803 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on fees page.
+10:20:09.810 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on next button.
+10:20:09.901 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should be on accommodation page.
+10:20:09.901 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should select Accommodation Type.
+10:20:12.344 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should enter Fee Per Person
+10:20:12.450 [main] INFO  org.aol.tests.BX_NC_TC_029 - User should click on next button on accomodation page.
+10:20:12.532 [main] INFO  org.aol.tests.BX_NC_TC_029 - verification of numbur of spot is required field error msg.
+10:20:25.184 [main] INFO  org.aol.tests.BX_NC_TC_030 - **** Starting BX_NC_TC_030_Add_Accomodation_Test****
+10:20:25.184 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on login page.
+10:20:25.184 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter email id in email field.
+10:20:26.444 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter password in password field.
+10:20:26.533 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on login button.
+10:20:27.563 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on Home Page.
+10:20:36.091 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on courses link.
+10:20:36.175 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on new course link.
+10:20:36.251 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on Basic Details Page.
+10:20:39.618 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on teaching this course radio button.
+10:20:40.815 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should select the organization.
+10:20:41.047 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should scroll down to next button.
+10:20:41.064 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on the next button.
+10:20:41.276 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on Course Details Page.
+10:20:41.277 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should select course type.
+10:20:42.698 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on add assitant teacher button.
+10:20:42.864 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should select Assistant Teacher
+10:20:44.821 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter max Capcity.
+10:20:44.882 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on Private radio button.
+10:20:44.936 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on Public radion button.
+10:20:45.014 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on Next button.
+10:20:45.139 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on View All button.
+10:20:45.565 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on Sumeru Mandap checkBox.
+10:20:46.430 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on Existing Venue Save button.
+10:20:46.518 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should select Date.
+10:20:52.481 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter Start Time.
+10:20:52.986 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter End Time.
+10:20:53.352 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should add one more session.
+10:20:53.435 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on next button.
+10:20:53.542 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on fees page.
+10:20:53.549 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should click on next button.
+10:20:53.616 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should be on accommodation page.
+10:20:53.616 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should select Accommodation Type.
+10:20:56.258 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter Fee Per Person
+10:20:56.349 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should enter Number Of Spot.
+10:20:57.451 [main] INFO  org.aol.tests.BX_NC_TC_030 - User should add new accommodation type.
+10:21:00.915 [main] INFO  org.aol.tests.BX_NC_TC_030 - Verification of new accomodation is added.
+10:21:14.083 [main] INFO  org.aol.tests.BX_NC_TC_031 - **** Starting BX_NC_TC_031_Delete_Accomodation_Test****
+10:21:14.083 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on login page.
+10:21:14.083 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter email id in email field.
+10:21:15.158 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter password in password field.
+10:21:15.237 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on login button.
+10:21:16.259 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on Home Page.
+10:21:24.751 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on courses link.
+10:21:24.887 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on new course link.
+10:21:24.986 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on Basic Details Page.
+10:21:29.103 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on teaching this course radio button.
+10:21:29.987 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should select the organization.
+10:21:30.161 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should scroll down to next button.
+10:21:30.181 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on the next button.
+10:21:30.315 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on Course Details Page.
+10:21:30.316 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should select course type.
+10:21:31.610 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on add assitant teacher button.
+10:21:31.810 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should select Assistant Teacher
+10:21:33.902 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter max Capcity.
+10:21:33.986 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on Private radio button.
+10:21:34.053 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on Public radion button.
+10:21:34.132 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on Next button.
+10:21:34.298 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on View All button.
+10:21:34.795 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on Sumeru Mandap checkBox.
+10:21:35.469 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on Existing Venue Save button.
+10:21:35.584 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should select Date.
+10:21:37.811 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter Start Time.
+10:21:38.332 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter End Time.
+10:21:38.714 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should add one more session.
+10:21:38.811 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on next button.
+10:21:38.895 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on fees page.
+10:21:38.900 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should click on next button.
+10:21:38.993 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should be on accommodation page.
+10:21:38.993 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should select Accommodation Type.
+10:21:41.492 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter Fee Per Person
+10:21:41.612 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should enter Number Of Spot.
+10:21:42.714 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should add new accommodation type.
+10:21:46.149 [main] INFO  org.aol.tests.BX_NC_TC_031 - User should delete new accommodation type.
+10:21:46.294 [main] INFO  org.aol.tests.BX_NC_TC_031 - Verification of New Accomodation is deleted.
+10:21:55.879 [main] INFO  org.aol.tests.BX_NC_TC_032 - **** Starting BX_NC_TC_032_Previous_Button_Test****
+10:21:55.880 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on login page.
+10:21:55.880 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter email id in email field.
+10:21:59.283 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter password in password field.
+10:21:59.368 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on login button.
+10:22:00.392 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on Home Page.
+10:22:08.813 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on courses link.
+10:22:08.929 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on new course link.
+10:22:09.014 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on Basic Details Page.
+10:22:11.870 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on teaching this course radio button.
+10:22:12.760 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should select the organization.
+10:22:12.932 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should scroll down to next button.
+10:22:12.960 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on the next button.
+10:22:13.098 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on Course Details Page.
+10:22:13.098 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should select course type.
+10:22:14.410 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on add assitant teacher button.
+10:22:14.592 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should select Assistant Teacher
+10:22:16.626 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter max Capcity.
+10:22:16.693 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on Private radio button.
+10:22:16.761 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on Public radion button.
+10:22:16.816 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on Next button.
+10:22:16.973 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on View All button.
+10:22:17.548 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on Sumeru Mandap checkBox.
+10:22:18.259 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on Existing Venue Save button.
+10:22:18.358 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should select Date.
+10:22:24.309 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter Start Time.
+10:22:24.794 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter End Time.
+10:22:25.159 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should add one more session.
+10:22:25.244 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on next button.
+10:22:25.336 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on fees page.
+10:22:25.343 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should click on next button.
+10:22:25.432 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should be on accommodation page.
+10:22:25.432 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should select Accommodation Type.
+10:22:28.887 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter Fee Per Person
+10:22:28.983 [main] INFO  org.aol.tests.BX_NC_TC_032 - User should enter Number Of Spot.
+10:22:30.103 [main] INFO  org.aol.tests.BX_NC_TC_032 - User shold click on previous button.
+10:22:30.169 [main] INFO  org.aol.tests.BX_NC_TC_032 - Verification of Fees Page Diplayed.
+10:22:42.145 [main] INFO  org.aol.tests.BX_NC_TC_033 - **** Starting BX_NC_TC_033_Next_Button_Test****
+10:22:42.145 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on login page.
+10:22:42.145 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter email id in email field.
+10:22:43.467 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter password in password field.
+10:22:43.552 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on login button.
+10:22:44.649 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on Home Page.
+10:22:53.461 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on courses link.
+10:22:53.563 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on new course link.
+10:22:53.647 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on Basic Details Page.
+10:22:56.904 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on teaching this course radio button.
+10:22:57.811 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should select the organization.
+10:22:57.979 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should scroll down to next button.
+10:22:58.009 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on the next button.
+10:22:58.126 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on Course Details Page.
+10:22:58.126 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should select course type.
+10:22:59.424 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on add assitant teacher button.
+10:22:59.607 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should select Assistant Teacher
+10:23:01.646 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter max Capcity.
+10:23:01.710 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on Private radio button.
+10:23:01.773 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on Public radion button.
+10:23:01.829 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on Next button.
+10:23:01.944 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on View All button.
+10:23:02.348 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on Sumeru Mandap checkBox.
+10:23:03.057 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on Existing Venue Save button.
+10:23:03.143 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should select Date.
+10:23:06.592 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter Start Time.
+10:23:07.066 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter End Time.
+10:23:07.448 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should add one more session.
+10:23:07.557 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on next button.
+10:23:07.660 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on fees page.
+10:23:07.660 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on next button.
+10:23:07.740 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on accommodation page.
+10:23:07.740 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should select Accommodation Type.
+10:23:10.135 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter Fee Per Person
+10:23:10.228 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should enter Number Of Spot.
+10:23:11.325 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should click on next button.
+10:23:11.415 [main] INFO  org.aol.tests.BX_NC_TC_033 - User should be on contact info page.
+10:23:11.417 [main] INFO  org.aol.tests.BX_NC_TC_033 - Verification of ContactInfo Page Diplayed.
+10:23:24.518 [main] INFO  org.aol.tests.BX_NC_TC_034 - **** Starting BX_NC_TC_043_Error_Msg_Test****
+10:23:24.518 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on login page.
+10:23:24.519 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter email id in email field.
+10:23:25.656 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter password in password field.
+10:23:25.742 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on login button.
+10:23:26.826 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on Home Page.
+10:23:35.405 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on courses link.
+10:23:35.498 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on new course link.
+10:23:35.584 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on Basic Details Page.
+10:23:39.336 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on teaching this course radio button.
+10:23:40.850 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should select the organization.
+10:23:41.005 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should scroll down to next button.
+10:23:41.022 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on the next button.
+10:23:41.152 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on Course Details Page.
+10:23:41.153 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should select course type.
+10:23:42.491 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on add assitant teacher button.
+10:23:42.638 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should select Assistant Teacher
+10:23:44.619 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter max Capcity.
+10:23:44.695 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on Private radio button.
+10:23:44.757 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on Public radion button.
+10:23:44.822 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on Next button.
+10:23:44.967 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on View All button.
+10:23:45.472 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on Sumeru Mandap checkBox.
+10:23:46.207 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on Existing Venue Save button.
+10:23:46.329 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should select Date.
+10:23:49.938 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter Start Time.
+10:23:50.474 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter End Time.
+10:23:50.860 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should add one more session.
+10:23:50.971 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on next button.
+10:23:51.058 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on fees page.
+10:23:51.067 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on next button.
+10:23:51.138 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on accommodation page.
+10:23:51.138 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should select Accommodation Type.
+10:23:53.999 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter Fee Per Person
+10:23:54.090 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should enter Number Of Spot.
+10:23:55.209 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should click on next button.
+10:23:55.296 [main] INFO  org.aol.tests.BX_NC_TC_034 - User should be on contact info page.
+10:23:55.296 [main] INFO  org.aol.tests.BX_NC_TC_034 - Verification of only alphabates required error msg for contact name.
+10:23:56.397 [main] INFO  org.aol.tests.BX_NC_TC_034 - Verification of please enter valid email.
+10:23:57.554 [main] INFO  org.aol.tests.BX_NC_TC_034 - Verification of contact number contains only numbers.
+10:23:58.708 [main] INFO  org.aol.tests.BX_NC_TC_034 - verification of course email validation.
+10:24:11.371 [main] INFO  org.aol.tests.BX_NC_TC_035 - **** Starting BX_NC_TC_035_Email_Required_Field_Test****
+10:24:11.371 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on login page.
+10:24:11.371 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter email id in email field.
+10:24:12.764 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter password in password field.
+10:24:12.849 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on login button.
+10:24:14.182 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on Home Page.
+10:24:23.081 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on courses link.
+10:24:23.173 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on new course link.
+10:24:23.262 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on Basic Details Page.
+10:24:27.971 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on teaching this course radio button.
+10:24:28.826 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should select the organization.
+10:24:28.986 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should scroll down to next button.
+10:24:29.001 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on the next button.
+10:24:29.138 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on Course Details Page.
+10:24:29.138 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should select course type.
+10:24:30.423 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on add assitant teacher button.
+10:24:30.546 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should select Assistant Teacher
+10:24:32.560 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter max Capcity.
+10:24:32.625 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on Private radio button.
+10:24:32.686 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on Public radion button.
+10:24:32.736 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on Next button.
+10:24:32.873 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on View All button.
+10:24:33.322 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on Sumeru Mandap checkBox.
+10:24:34.010 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on Existing Venue Save button.
+10:24:34.107 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should select Date.
+10:24:37.741 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter Start Time.
+10:24:38.241 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter End Time.
+10:24:38.620 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should add one more session.
+10:24:38.702 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on next button.
+10:24:38.797 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on fees page.
+10:24:38.802 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on next button.
+10:24:38.903 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on accommodation page.
+10:24:38.903 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should select Accommodation Type.
+10:24:41.548 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter Fee Per Person
+10:24:41.637 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should enter Number Of Spot.
+10:24:42.743 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click on next button.
+10:24:42.830 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should be on contact info page.
+10:24:42.830 [main] INFO  org.aol.tests.BX_NC_TC_035 - User should click review details button.
+10:24:43.913 [main] INFO  org.aol.tests.BX_NC_TC_035 - verification of Email is Reuired Field
+10:24:54.728 [main] INFO  org.aol.tests.BX_NC_TC_036 - **** Starting BX_NC_TC_036_Add_Contact_Test****
+10:24:54.728 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on login page.
+10:24:54.728 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter email id in email field.
+10:24:58.288 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter password in password field.
+10:24:58.376 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on login button.
+10:24:59.433 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on Home Page.
+10:25:08.701 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on courses link.
+10:25:08.788 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on new course link.
+10:25:08.870 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on Basic Details Page.
+10:25:11.368 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on teaching this course radio button.
+10:25:12.023 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should select the organization.
+10:25:12.302 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should scroll down to next button.
+10:25:12.317 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on the next button.
+10:25:12.455 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on Course Details Page.
+10:25:12.456 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should select course type.
+10:25:13.823 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on add assitant teacher button.
+10:25:13.965 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should select Assistant Teacher
+10:25:16.062 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter max Capcity.
+10:25:16.165 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on Private radio button.
+10:25:16.258 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on Public radion button.
+10:25:16.351 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on Next button.
+10:25:16.600 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on View All button.
+10:25:17.088 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on Sumeru Mandap checkBox.
+10:25:17.890 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on Existing Venue Save button.
+10:25:17.998 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should select Date.
+10:25:23.567 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter Start Time.
+10:25:24.036 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter End Time.
+10:25:24.429 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should add one more session.
+10:25:24.522 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on next button.
+10:25:24.624 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on fees page.
+10:25:24.624 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on next button.
+10:25:24.700 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on accommodation page.
+10:25:24.700 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should select Accommodation Type.
+10:25:27.061 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter Fee Per Person
+10:25:27.154 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter Number Of Spot.
+10:25:28.267 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on next button.
+10:25:28.336 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should be on contact info page.
+10:25:28.336 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter contact name.
+10:25:28.436 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter contact email.
+10:25:28.587 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should enter contact number.
+10:25:28.700 [main] INFO  org.aol.tests.BX_NC_TC_036 - User should click on add contact button.
+10:25:28.755 [main] INFO  org.aol.tests.BX_NC_TC_036 - Verification of Add Contact.
+10:25:40.615 [main] INFO  org.aol.tests.BX_NC_TC_037 - **** Starting BX_NC_TC_037_Delete_Contact_Test****
+10:25:40.615 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should be on login page.
+10:25:40.615 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should enter email id in email field.
+10:25:41.777 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should enter password in password field.
+10:25:41.860 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on login button.
+10:25:42.899 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should be on Home Page.
+10:25:51.532 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on courses link.
+10:25:51.660 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on new course link.
+10:25:51.801 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should be on Basic Details Page.
+10:25:55.516 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on teaching this course radio button.
+10:25:56.403 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should select the organization.
+10:25:56.720 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should scroll down to next button.
+10:25:56.748 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on the next button.
+10:25:56.933 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should be on Course Details Page.
+10:25:56.933 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should select course type.
+10:25:58.255 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on add assitant teacher button.
+10:25:58.394 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should select Assistant Teacher
+10:26:00.270 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should enter max Capcity.
+10:26:00.338 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on Private radio button.
+10:26:00.399 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on Public radion button.
+10:26:00.470 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on Next button.
+10:26:00.598 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on View All button.
+10:26:01.115 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on Sumeru Mandap checkBox.
+10:26:01.816 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on Existing Venue Save button.
+10:26:01.913 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should select Date.
+10:26:08.134 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should enter Start Time.
+10:26:08.648 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should enter End Time.
+10:26:09.071 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should add one more session.
+10:26:09.170 [main] INFO  org.aol.tests.BX_NC_TC_037 - User should click on next button.

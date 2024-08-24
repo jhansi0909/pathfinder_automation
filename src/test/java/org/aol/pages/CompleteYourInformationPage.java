@@ -16,12 +16,24 @@ public class CompleteYourInformationPage extends BasePage
 	@FindBy(xpath="//p[text()='Complete your Personal Information']")
 	public WebElement CompleteYourPersonalInformationMsg;
 	
+	@FindBy(xpath="//p[contains(text(),'course is not available')]")
+	public WebElement thisCourseIsNotAvailableInYourCountryMsg;
+	
 	
 	/************************* Actions *************************/
 
 	public boolean isCompleteYourPersonalInformationPageDiplayed()
 	{
 		if(CompleteYourPersonalInformationMsg.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	
+	public boolean isCourseIsNotAvailableInYourCountryMsgDiplayed()
+	{
+		if(thisCourseIsNotAvailableInYourCountryMsg.isDisplayed()) 
 		{
 			return true;
 		}

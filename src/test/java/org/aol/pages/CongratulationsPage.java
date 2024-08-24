@@ -16,7 +16,7 @@ public class CongratulationsPage extends BasePage
 	@FindBy(xpath="//p[text()='Congratulations!']")
 	public WebElement congratulationsMsg;
 	
-	@FindBy(xpath="//a[@id='textToCopy']")
+	@FindBy(xpath="//a[contains(@href,'https://qa-enroll.artofliving.org/ca-en/programs')]")
 	public WebElement registrationlink;
 	
 	

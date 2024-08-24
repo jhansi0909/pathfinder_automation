@@ -10,6 +10,8 @@ import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
 import org.aol.pages.TimeAndVenuePage;
 import org.aol.testbase.BaseClass;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
@@ -20,118 +22,124 @@ public class BX_NC_TC_026 extends BaseClass
 	@Test(groups = {"sanity", "regression", "master"})
 	public void verifyAccomodationIsNotAllowedForNonResidentialCourse() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_033_Non_Residential_Course_Test****");
+		logger.info("**** Starting BX_NC_TC_026_Non_Residential_Course_Test****");
 
-		logger.info("User is on login page");
+		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
-		logger.info("User entering email.");
+		logger.info("User should enter email id in email field.");
 		loginPage.enterEmail(properties.getProperty("teacherEmail"));
 
-		logger.info("User entering password.");
+		logger.info("User should enter password in password field.");
 		loginPage.enterPassword(properties.getProperty("teacherPass"));
 
-		logger.info("User clicked on login Button.");
+		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
 
-		logger.info("User is on Home.");
+		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
-		logger.info("User clicked on Course Link.");
+		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on New Course Link.");
+		logger.info("User should click on new course link.");
 		homePage.clickOnNewCourseLink();
-
-		logger.info("User is on Basic Details Page.");
+		
+		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
-
-		logger.info("User Clicks on Teaching This Course ");
+		
+		logger.info("User should click on teaching this course radio button.");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
-
-		Thread.sleep(1000);
-		logger.info("User Selecting the orgnization");
+		
+		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
 		basicDetailsPage.clickOnAOLFoundationCanada();
-
-		logger.info("User Clicks on Next Button");
+		
+		logger.info("User should scroll down to next button.");
+		scrollIntoView(basicDetailsPage.nextBtn);
+		
+		logger.info("User should click on the next button.");
 		basicDetailsPage.clickOnNextBtn();
 
-		logger.info("User is On Course Details Page");
+		logger.info("User should be on Course Details Page.");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-
-		logger.info("User Should Select Course Type");
-		Thread.sleep(1000);
+		
+		logger.info("User should select course type.");
 		courseDetailsPage.clickOnCourseTypeDropdownBtn();
 		courseDetailsPage.clickOnArtOfLivingIntensiveOnline();
 		
-		logger.info("User Should Enter Max Capcity");
-		courseDetailsPage.enterTheMaxCapcity("100");
+		logger.info("User should enter Max Capcity.");
+		courseDetailsPage.enterTheMaxCapcity(randomNumber(2));
 
-		logger.info("User Should Click On Next Button");
+		logger.info("User should click on Next button.");
 		courseDetailsPage.clickOnNextBtn();
 		
-		logger.info("User Should Enter Online URL");
+		logger.info("User should enter online URL.");
 		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
-		timeAndVenuePage.enterOnlineURL("https://www.google.com");
+		timeAndVenuePage.enterOnlineURL(randomUrl());
 		
-		logger.info("User Should click on select state button");
+		logger.info("User should click on select state button.");
 		timeAndVenuePage.clickOnSelectStateButtonOnlinePgm();
 		
 		Thread.sleep(1000);
-		logger.info("User Should select the state");
+		logger.info("User should select the state.");
 		timeAndVenuePage.selectState("Alberta");
 		
-		logger.info("User Should click on select city button");
+		logger.info("User should click on select city button.");
 		timeAndVenuePage.clickOnSelectCityButtonOnlinePgm();
 		
 		Thread.sleep(1000);
-		logger.info("User Should select the city");
+		logger.info("User should select the city.");
 		timeAndVenuePage.selectCity("Camrose");
 		
 		Thread.sleep(1000);
-		logger.info("User Should click on select center button");
+		logger.info("User should click on select center button");
 		timeAndVenuePage.clickOnSelectLocalCenterButtonOnlinePgm();
 		
-		logger.info("User Should select the center");
+		logger.info("User should select the center.");
 		timeAndVenuePage.selectCenter("Calgary");
 		
-		logger.info("User Should Select Date");
+		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
-		timeAndVenuePage.clickOnNextMonthButton();
-		timeAndVenuePage.selectDate("15");
+		timeAndVenuePage.selectMonthAndYear(randomNumber());
+		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
 		
-		logger.info("User Should enter Start Time.");
+		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
-		timeAndVenuePage.enterStartHour("09");
-		timeAndVenuePage.enterStartMinutes("30");
+		timeAndVenuePage.enterStartHour(randomHour());
+		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
 		
-		logger.info("User Should enter End Time.");
+		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
-		timeAndVenuePage.enterEndHour("06");
-		timeAndVenuePage.enterEndMinutes("30");
+		timeAndVenuePage.enterEndHour(randomHour());
+		timeAndVenuePage.enterEndMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("PM");
 		
-		logger.info("User Should add one more session.");
+		logger.info("User should add one more session.");
 		timeAndVenuePage.clickOnAddSessionButton();
 		
-		logger.info("User Should click next button on Times and Venue Page.");
+		logger.info("User should click next button on Times and Venue Page.");
 		timeAndVenuePage.clickOnNextBtn();
 		
-		Thread.sleep(1000);
-		logger.info("User Should click next button on Fees Page.");
+		logger.info("User should be on fees page.");
 		FeesPage feesPage = new FeesPage(driver);
+		Actions action = new Actions(driver);
+		action.sendKeys(Keys.PAGE_DOWN).perform();
+		
+		logger.info("User should click on next button.");
 		feesPage.clickOnNextBtn();
 		
-		Thread.sleep(1000);
+		logger.info("User should be on accommodation page.");
 		AccommodationPage accommodationPage = new AccommodationPage(driver);
+		
+		logger.info("verification of online course is non residential.");
 		Assert.assertTrue(accommodationPage.isNoResidentialCourseBtnIsSelected());
 		Assert.assertTrue(accommodationPage.isYesResidentialCourseBtnIsDisabled());
 	}

@@ -13,45 +13,44 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_002 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression", "master"})
-	public void verifyTeachingThisCourseField() throws InterruptedException 
+	@Test(groups = {"regression"})
+	public void verifyTeachingThisCourse() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_002_Teaching_Field_Test  ****");
+		logger.info("**** Starting BX_NC_TC_002_Teaching_This_Course_Radio_Button_Test  ****");
 
-		logger.info("User is on login page");
+		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
-		logger.info("User entering email.");
+		logger.info("User should enter email id in email field.");
 		loginPage.enterEmail(properties.getProperty("teacherEmail"));
 
-		logger.info("User entering password.");
+		logger.info("User should enter password in password field.");
 		loginPage.enterPassword(properties.getProperty("teacherPass"));
 
-		logger.info("User clicked on login Button.");
+		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
-		
-		logger.info("User is on Home.");
+
+		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
-		logger.info("User clicked on Course Link.");
+		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on New Course Link.");
+		logger.info("User should click on new course link.");
 		homePage.clickOnNewCourseLink();
 
-		logger.info("User is on Basic Details Page.");
+		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
 
-		logger.info("Verification of Teaching This Course Field");
-
+		logger.info("Verification of teaching this course radio button.");
 		Assert.assertTrue(basicDetailsPage.verifyTeachingThisCourseFieldIsDisplayed());
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
-		Assert.assertTrue(basicDetailsPage.verifyTeachingThisCourseFieldIsSelected(),"Teaching this Course Fileld is not Selected.");
+		Assert.assertTrue(basicDetailsPage.verifyTeachingThisCourseFieldIsSelected());
 
 	}
 }
