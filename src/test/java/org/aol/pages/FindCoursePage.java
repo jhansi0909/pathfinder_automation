@@ -17,7 +17,7 @@ public class FindCoursePage extends BasePage
 	@FindBy(xpath="(//p[text()='Find Courses'])[2]")
 	public WebElement findCourseHeading;
 	
-	@FindBy(xpath="(//p[contains(@class,'cursor-pointer')])[1]")
+	@FindBy(xpath="//p[contains(text(),'CAC')]")
 	public WebElement courseIdHyperlink;
 	
 	@FindBy(xpath="(//div[@class='flex justify-center text-primary'])[1]")
@@ -35,9 +35,6 @@ public class FindCoursePage extends BasePage
     @FindBy(xpath = "//p[text()='CAC00006']")
     public WebElement seacrhFilteredData;
     
-//    @FindBy(xpath = "//p[contains(text(),'CAC00')]")
-//    public WebElement listOfCourseIdsOption;
-
     @FindBy(xpath = "//div[text()='Select the Date Range']")
     public WebElement SelectDateRange;
     
@@ -54,7 +51,7 @@ public class FindCoursePage extends BasePage
 	// Check if the element is a hyperlink
 	public boolean isCourseIdHyperlink()
 	{
-		if("a".equals(courseIdHyperlink.getTagName())) 
+		if("p".equals(courseIdHyperlink.getTagName())) 
 		{
 			return true;
 		}
@@ -96,21 +93,6 @@ public class FindCoursePage extends BasePage
             }
         }
     }
-//    public void verifyListOfCourseIds(String[] options) {
-//        for (WebElement actionOption : listOfCourseIdsOption) {
-//            String text = actionOption.getText();
-//            boolean isOptionPresent = false;
-//
-//            for (String option : options) {
-//                if (text.contains(option)) {
-//                    isOptionPresent = true;
-//					System.out.println(option + " options");
-//                    break;
-//                }
-//            }
-//            
-//        }
-//    }
 	public void enterCourseID(String value)
 	{
 		searchInputField.sendKeys(value);

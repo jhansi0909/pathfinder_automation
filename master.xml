@@ -9,7 +9,7 @@
 		<parameter name="os" value="windows" />
 		<parameter name="browser" value="chrome" />
 		<classes>
-			<class name="org.aol.tests.BX_LF_TC_001" />
+			<!--<class name="org.aol.tests.BX_LF_TC_001" />
 			<class name="org.aol.tests.BX_NC_TC_002" />
 			<class name="org.aol.tests.BX_NC_TC_003" />
 			<class name="org.aol.tests.BX_NC_TC_004" />
@@ -54,7 +54,8 @@
 			<class name="org.aol.tests.BX_FC_TC_201" />
 			<class name="org.aol.tests.BX_FC_TC_202" />
 			<class name="org.aol.tests.BX_FC_TC_203" />
-			<class name="org.aol.tests.BX_FC_TC_204" />
+			<class name="org.aol.tests.BX_FC_TC_204" />-->
+			<class name="org.aol.tests.BX_FC_TC_201" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">

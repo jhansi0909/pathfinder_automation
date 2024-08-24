@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-08-24T19:41:10 IST" name="Suite" finished-at="2024-08-24T19:41:56 IST" duration-ms="46123">
+    <groups>
+      <group name="regression">
+        <method signature="BX_FC_TC_201.verifyCourseIdIsAHyperlink()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" name="verifyCourseIdIsAHyperlink" class="org.aol.tests.BX_FC_TC_201"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2024-08-24T19:41:10 IST" name="chrometest" finished-at="2024-08-24T19:41:56 IST" duration-ms="46123">
+      <class name="org.aol.tests.BX_FC_TC_201">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:10 IST" name="setup" finished-at="2024-08-24T19:41:33 IST" duration-ms="22310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCourseIdIsAHyperlink()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:33 IST" name="verifyCourseIdIsAHyperlink" finished-at="2024-08-24T19:41:52 IST" duration-ms="18768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCourseIdIsAHyperlink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:52 IST" name="tearDown" finished-at="2024-08-24T19:41:56 IST" duration-ms="4364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.aol.tests.BX_FC_TC_201 -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>

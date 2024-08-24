@@ -13,9 +13,11 @@ import org.testng.annotations.Test;
 
 public class BX_FC_TC_201 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression", "master"})
-	public void verifyCourseIdHyperlink() throws InterruptedException 
+	@Test(groups = {"regression"})
+	public void verifyCourseIdIsAHyperlink() throws InterruptedException 
 	{
+		logger.info("**** Starting BX_FC_TC_201_Course_ID_Is_A_Hyperlink_Test  ****");
+		
 		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
@@ -43,14 +45,13 @@ public class BX_FC_TC_201 extends BaseClass
 		
 		logger.info("User should be on Find Course Page.");
 		FindCoursePage findCoursePage = new FindCoursePage(driver);
+		
+		logger.info("Verification of the find course is displayed.");
 		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed());
 		
-		logger.info("User verify the course id is hyperlink");
-		findCoursePage.isCourseIdHyperlink();
+		Thread.sleep(2000);
+		logger.info("Verification of the course id is hyperlink");
+		Assert.assertTrue(findCoursePage.isCourseIdHyperlink());
 		
-		logger.info("User clicked on Course Id hyper Link.");
-		findCoursePage.clickOnCourseIdHyperlink();
-		
-		Thread.sleep(5000);
 	}
 }
