@@ -44,15 +44,15 @@ public class BX_FC_TC_202 extends BaseClass
 		logger.info("User clicked on Find Course Link.");
 		homePage.clickOnFindCourseLink();
 		
-		FindCoursePage findCoursePage = new FindCoursePage(driver);
-		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed());
-		
 		Thread.sleep(3000);
+		
+		FindCoursePage findCoursePage = new FindCoursePage(driver);
 		logger.info("User verify the Action button");
 		Assert.assertTrue(findCoursePage.isActionButtonDisplayed());
-		
 		findCoursePage.clickOnActionButton();
 		
 		Thread.sleep(3000);
+
+		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed());
 	}
 }

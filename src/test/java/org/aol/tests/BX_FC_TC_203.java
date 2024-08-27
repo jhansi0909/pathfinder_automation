@@ -49,11 +49,14 @@ public class BX_FC_TC_203 extends BaseClass
 		
 		Thread.sleep(3000);
 		logger.info("User verify the Action button");
-		Assert.assertTrue(findCoursePage.isActionButtonDisplayed());
 		
 		findCoursePage.clickOnActionButton();
-	    String[] options = {"View Course Details","View Participants","Register Participant","Edit Course","Copy Course"};
+		
+		// Retrieve the options from the config.properties file and split them into an array
+	    String[] options = properties.getProperty("actionButtonOptions").split(",");
 		findCoursePage.verifyActionButtonOptions(options);
 		Thread.sleep(3000);
+		
+		Assert.assertTrue(findCoursePage.isActionButtonDisplayed());
 	}
 }

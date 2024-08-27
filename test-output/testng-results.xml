@@ -2,21 +2,21 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-08-10T13:25:23 IST" name="Suite" finished-at="2024-08-10T13:26:18 IST" duration-ms="55166">
+  <suite started-at="2024-08-26T17:39:26 IST" name="Suite" finished-at="2024-08-26T17:39:53 IST" duration-ms="26970">
     <groups>
       <group name="regression">
-        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_FC_TC_206.verifyProgramTypesFunctionalityFilter()[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" name="verifyProgramTypesFunctionalityFilter" class="org.aol.tests.BX_FC_TC_206"/>
       </group> <!-- regression -->
       <group name="sanity">
-        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_FC_TC_206.verifyProgramTypesFunctionalityFilter()[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" name="verifyProgramTypesFunctionalityFilter" class="org.aol.tests.BX_FC_TC_206"/>
       </group> <!-- sanity -->
       <group name="master">
-        <method signature="BX_NC_TC_005.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.BX_NC_TC_005"/>
+        <method signature="BX_FC_TC_206.verifyProgramTypesFunctionalityFilter()[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" name="verifyProgramTypesFunctionalityFilter" class="org.aol.tests.BX_FC_TC_206"/>
       </group> <!-- master -->
     </groups>
-    <test started-at="2024-08-10T13:25:23 IST" name="chrometest" finished-at="2024-08-10T13:26:18 IST" duration-ms="55166">
-      <class name="org.aol.tests.BX_NC_TC_005">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" started-at="2024-08-10T13:25:24 IST" name="setup" finished-at="2024-08-10T13:25:45 IST" duration-ms="21078" status="PASS">
+    <test started-at="2024-08-26T17:39:26 IST" name="chrometest" finished-at="2024-08-26T17:39:53 IST" duration-ms="26970">
+      <class name="org.aol.tests.BX_FC_TC_206">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" started-at="2024-08-26T17:39:26 IST" name="setup" finished-at="2024-08-26T17:39:33 IST" duration-ms="6174" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -32,15 +32,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" started-at="2024-08-10T13:25:45 IST" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" finished-at="2024-08-10T13:26:14 IST" duration-ms="28898" status="PASS">
+        <test-method signature="verifyProgramTypesFunctionalityFilter()[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" started-at="2024-08-26T17:39:33 IST" name="verifyProgramTypesFunctionalityFilter" finished-at="2024-08-26T17:39:53 IST" duration-ms="20297" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_005@7a35b0f5]" started-at="2024-08-10T13:26:14 IST" name="tearDown" finished-at="2024-08-10T13:26:18 IST" duration-ms="4545" status="PASS">
+        </test-method> <!-- verifyProgramTypesFunctionalityFilter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_FC_TC_206@385c9627]" started-at="2024-08-26T17:39:53 IST" name="tearDown" finished-at="2024-08-26T17:39:53 IST" duration-ms="269" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.BX_NC_TC_005 -->
+      </class> <!-- org.aol.tests.BX_FC_TC_206 -->
     </test> <!-- chrometest -->
   </suite> <!-- Suite -->
 </testng-results>

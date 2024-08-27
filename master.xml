@@ -61,7 +61,7 @@
 			<class name="org.aol.tests.BX_NC_TC_050" />
 			<class name="org.aol.tests.BX_NC_TC_051" />
 			<class name="org.aol.tests.RX_PR_TC_101" />-->
-			<class name="org.aol.tests.BX_NC_TC_005" />
+			<class name="org.aol.tests.BX_FC_TC_206" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">
