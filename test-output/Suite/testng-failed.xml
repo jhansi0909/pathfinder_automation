@@ -8,13 +8,15 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="org.aol.tests.BX_FC_TC_201">
+      <class name="org.aol.tests.BX_NC_TC_002">
         <methods>
-          <include name="verifyCourseIdIsAHyperlink"/>
+          <include name="setUp1"/>
+          <include name="tearDown2"/>
           <include name="tearDown"/>
+          <include name="verifyCreationOfNewCourse"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- org.aol.tests.BX_FC_TC_201 -->
+      </class> <!-- org.aol.tests.BX_NC_TC_002 -->
     </classes>
   </test> <!-- chrometest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

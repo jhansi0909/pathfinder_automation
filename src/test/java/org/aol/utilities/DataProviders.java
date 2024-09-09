@@ -11,7 +11,7 @@ public class DataProviders
 	public String [][] getData() throws IOException
 	{
 
-		String path=".\\testData\\Opencart_LoginData.xlsx";      //taking excel file from testData
+		String path=".\\testData\\AOL_CourseData.xlsx";      //taking excel file from testData
 		ExcelUtility excelutil = new ExcelUtility(path);          //creating an object for excelUtility
 
 		int totalrows = excelutil.getRowCount("Sheet1");	

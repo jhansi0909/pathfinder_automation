@@ -14,10 +14,10 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_006 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression"})
-	public void verifyNextButtonForBasicDetailsPage() throws InterruptedException 
+	@Test(groups = {"regression"})
+	public void verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching() throws InterruptedException
 	{
-		logger.info("**** Starting BX_NC_TC_006_Next_Button_Test  ****");
+		logger.info("**** Starting BX_NC_TC_006_Co-Teaching_Required_2_Teachers_Test  ****");
 
 		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
@@ -35,10 +35,9 @@ public class BX_NC_TC_006 extends BaseClass
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
-
-		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
+		
+		logger.info("User should click on courses link.");
 		homePage.clickOnCourseLink();
 
 		logger.info("User should click on new course link.");
@@ -47,22 +46,33 @@ public class BX_NC_TC_006 extends BaseClass
 		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
-		
-		logger.info("User should click on teaching this course radio button.");
-		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
+
+		logger.info("User should click on Co-Teaching This Course Radio Button.");
+		basicDetailsPage.clickOnCoTeachingThisCourseRadioBtn();
 		
 		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
-		basicDetailsPage.clickOnAOLFoundationCanada();
+		basicDetailsPage.selectOrganization(0);
 		
-		logger.info("User should scroll down to next button.");
 		scrollIntoView(basicDetailsPage.nextBtn);
 		
 		logger.info("User should click on the next button.");
 		basicDetailsPage.clickOnNextBtn();
 		
-		logger.info("Verification of next button on Basic Details Page.");
+		logger.info("User should be on Course Details Page.");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-		Assert.assertTrue(courseDetailsPage.isCourseDetailsPageDisplayed());
+		
+		logger.info("User should select Course Type");
+		courseDetailsPage.clickOnCourseTypeDropdownBtn();
+		courseDetailsPage.clickOnSahajSamadhiMeditation();
+		
+		logger.info("User should scroll down to next button.");
+		scrollIntoView(basicDetailsPage.nextBtn);
+		
+		logger.info("User should click on the next button");
+		courseDetailsPage.clickOnNextBtn();
+		
+		Thread.sleep(1000);
+		Assert.assertTrue(courseDetailsPage.isAtLeast2TeachersRequiredErrorMsgDisplayed());
 	}
 }

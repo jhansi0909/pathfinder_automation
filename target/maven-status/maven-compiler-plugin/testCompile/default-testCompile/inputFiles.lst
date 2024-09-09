@@ -6,13 +6,20 @@ C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\Co
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\ContactInfoPage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\CourseDetailsPage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\FeesPage.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\FindCoursePage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\HomePage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\LoginPage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\ReviewDetailsPage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\pages\TimeAndVenuePage.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\testbase\BaseClass.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\testbase\EmailSender.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_FC_TC_201.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_FC_TC_202.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_FC_TC_203.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_FC_TC_204.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_LF_TC_001.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_001_All.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_001_NewCourse.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_002.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_003.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_004.java
@@ -55,5 +62,6 @@ C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\BX_NC_TC_041.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\tests\RX_PR_TC_051.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\utilities\DataProviders.java
+C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\utilities\EnterDataInToExcel.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\utilities\ExcelUtility.java
 C:\Users\ND00783471\eclipse-workspace\ArtOfLiving\src\test\java\org\aol\utilities\ExtentReportManager.java

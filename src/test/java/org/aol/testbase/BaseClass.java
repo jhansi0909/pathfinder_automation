@@ -1,6 +1,8 @@
 package org.aol.testbase;
 
 import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.FileReader;
 import java.io.IOException;
 import java.net.URL;
@@ -13,6 +15,10 @@ import java.util.Random;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.apache.poi.xssf.usermodel.XSSFCell;
+import org.apache.poi.xssf.usermodel.XSSFRow;
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.Platform;
@@ -26,7 +32,9 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
 
 import com.google.common.io.Files;
@@ -111,12 +119,11 @@ public class BaseClass
 			}
 		}
 		driver.manage().deleteAllCookies();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
-		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
 		driver.manage().window().maximize();
 		driver.get(properties.getProperty("appURL"));
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(10));
 	}
-
 	@AfterClass(groups = {"sanity", "regression", "master"})
 	public void tearDown() 
 	{
@@ -124,6 +131,18 @@ public class BaseClass
 		{
 			driver.quit();
 		}
+	}
+	
+	@BeforeTest(groups = {"sanity", "regression", "master"}) 
+	public void setUp1() throws InterruptedException 
+	{ 
+		Thread.sleep(2000); 
+	}
+
+	@AfterTest(groups = {"sanity", "regression", "master"}) 
+	public void tearDown2() throws InterruptedException 
+	{ 
+		Thread.sleep(2000); 
 	}
 
 	// Random String Methods
@@ -142,28 +161,28 @@ public class BaseClass
 		String num = RandomStringUtils.randomNumeric(3);
 		return (str + "@" + num);
 	}
-	
+
 	public String randomDate() 
 	{
 		int number = (int) (Math.random() * 30 + 1);
 		String date = String.valueOf(number);
 		return date;
 	}
-	
+
 	public String randomHour() 
 	{
 		int number = (int) (Math.random() * 12 + 1);
 		String hour = String.valueOf(number);
 		return hour;
 	}
-	
+
 	public String randomMinute() 
 	{
 		int number = (int) (Math.random() * 60 + 1);
 		String minute = String.valueOf(number);
 		return minute;
 	}
-	
+
 	public int randomNumber() 
 	{
 		Random r = new Random();
@@ -174,13 +193,35 @@ public class BaseClass
 	public String randomGmail() 
 	{
 		String str = RandomStringUtils.randomAlphabetic(3);
-		return (str + "@" + "gmail" + '.' + "com");
+		return (str + "@" + "yopmail" + '.' + "com");
 	}
-	
+
 	public String randomUrl() 
 	{
 		String str1 = RandomStringUtils.randomAlphabetic(5);
 		return ("https://www."+str1 +".com");
+	}
+	
+	//enter Data in to excel.
+	public void enterDataInToExcel(String sheetName, int rowNum, int cellNum, String cellValue) throws IOException
+	{
+		
+		String path = ".\\testData\\AOL_CourseData.xlsx";
+		
+		File file = new File(path);
+		FileInputStream fis = new FileInputStream(file);
+		XSSFWorkbook workbook = new XSSFWorkbook(fis);
+		XSSFSheet sheet = workbook.getSheet(sheetName);
+		XSSFRow row = sheet.getRow(rowNum);
+		
+		XSSFCell cell = row.createCell(cellNum);
+		cell.setCellValue(cellValue);
+		
+		FileOutputStream fos = new FileOutputStream(file);
+		workbook.write(fos);
+		workbook.close();
+		fis.close();
+		fos.close();
 	}
 
 	// Capture screenshot
@@ -212,5 +253,3 @@ public class BaseClass
 		js.executeScript("arguments[0].scrollIntoView(true);", element);
 	}
 }
-
-

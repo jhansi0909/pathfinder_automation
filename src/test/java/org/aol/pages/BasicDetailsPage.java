@@ -1,8 +1,11 @@
 package org.aol.pages;
 
+import java.util.List;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.FindBys;
 
 public class BasicDetailsPage extends BasePage
 {
@@ -19,7 +22,7 @@ public class BasicDetailsPage extends BasePage
 	WebElement teachingThisCourseRadioCheck;
 
 	@FindBy(xpath="//button[@id='I_AM_TEACHING']") 
-	WebElement teachingThisCourseRadioBtn;
+	public WebElement teachingThisCourseRadioBtn;
 	
 	@FindBy(xpath="//button[@value='I_AM_CO_TEACHING']") 
 	WebElement coTeachingThisCourseRadioBtn;
@@ -33,6 +36,8 @@ public class BasicDetailsPage extends BasePage
 	@FindBy(xpath="//input[@type='radio' and @value='I_AM_ORGANIZING']") 
 	WebElement organizingThisCourseRadioCheck;
 	
+	@FindBys(@FindBy(xpath="//div[@class='truncate']")) 
+	List<WebElement> listOfOrganizations;
 	
 	@FindBy(xpath="//button[contains(@class,'text-sm w-80')]") 
 	public WebElement selectOrgnizationBtn;
@@ -149,5 +154,10 @@ public class BasicDetailsPage extends BasePage
 			return true;
 		}
 		return false;
+	}
+	
+	public void selectOrganization(int index)
+	{
+		listOfOrganizations.get(index).click();
 	}
 }

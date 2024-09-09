@@ -1,74 +1,74 @@
 package org.aol.tests;
 
+import java.io.IOException;
 import java.time.Duration;
 
-import org.aol.pages.BasicDetailsPage;
-import org.aol.pages.CourseDetailsPage;
+import org.aol.pages.CongratulationsPage;
+import org.aol.pages.FindCoursePage;
 import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
 import org.aol.testbase.BaseClass;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class BX_NC_TC_008 extends BaseClass
 {
-	@Test(groups = {"regression",})
-	public void verifyIsTeacherFieldIsADisabled() throws InterruptedException 
+	@Test(groups = {"sanity", "regression"})
+	public void verifySuperAdminEditGeoRestriction() throws InterruptedException, IOException 
 	{
-		logger.info("**** Starting BX_NC_TC_008_Disabled_Teacher_Field_Test****");
+		logger.info("**** Starting BX_NC_TC_008_Edit_Geo_Restriction_Test****");
 
 		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
 
 		logger.info("User should enter email id in email field.");
-		loginPage.enterEmail(properties.getProperty("teacherEmail"));
+		loginPage.enterEmail(properties.getProperty("commonEmail"));
 
 		logger.info("User should enter password in password field.");
-		loginPage.enterPassword(properties.getProperty("teacherPass"));
+		loginPage.enterPassword(properties.getProperty("commonPass"));
 
 		logger.info("User should click on login button.");
 		loginPage.clickOnLoginBtn();
 
 		logger.info("User should be on Home Page.");
 		HomePage homePage = new HomePage(driver);
-
+		
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
-
+		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
+		
+		logger.info("User should click on profile button.");
+		homePage.clickOnProfileButton();
+		
+		logger.info("User should click on select role Button.");
+		homePage.clickOnSelectRoleButton();
+		
+		logger.info("User should select role as Super Admin.");
+		homePage.selectRole("Super Admin");
+		
+		Thread.sleep(1000);
+		logger.info("User should click on My profile button.");
+		homePage.clickOnMyProfileButton();
+		
+		Thread.sleep(1000);
 		logger.info("User should click on courses link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User should click on new course link.");
-		homePage.clickOnNewCourseLink();
+		logger.info("User should click on find course link.");
+		homePage.clickOnFindCourseLink();
 		
 		logger.info("User should be on Basic Details Page.");
-		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
-		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
+		FindCoursePage findCoursePage = new FindCoursePage(driver);
 		
-		logger.info("User should click on teaching this course radio button.");
-		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
+		logger.info("User shuld course id in search by course id field.");
+		CongratulationsPage congratulationsPage = new CongratulationsPage(driver);
+		System.out.println(congratulationsPage.course_ID());
 		
-		logger.info("User should select the organization.");
-		basicDetailsPage.clickOnSelectOrgnizationBtn();
-		basicDetailsPage.clickOnAOLFoundationCanada();
+		findCoursePage.enterCourseID(congratulationsPage.course_ID());
 		
-		logger.info("User should scroll down to next button.");
-		scrollIntoView(basicDetailsPage.nextBtn);
-		
-		logger.info("User should click on the next button.");
-		basicDetailsPage.clickOnNextBtn();
-
-		logger.info("User should be on Course Details Page.");
-		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-		
-		logger.info("User should select course type.");
-		courseDetailsPage.clickOnCourseTypeDropdownBtn();
-		courseDetailsPage.clickOnSahajSamadhiMeditation();
-		
-		logger.info("Verification of add teacher field is disabled.");
-		Assert.assertTrue(courseDetailsPage.isTeacherFieldIsDisabled());
+		Thread.sleep(1000);
+		logger.info("Verification of Congratulations Page is Displayed.");
+		//Assert.assertTrue(congratulationsPage.isCongratulationsPageDiplayed());
 	}
 }

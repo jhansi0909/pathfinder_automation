@@ -22,9 +22,15 @@ public class CourseDetailsPage extends BasePage
 	
 	@FindBy(xpath="//button[contains(@class,'px-4 text-sm')]") 
 	public WebElement courseTypeDropDownBtn;
+	
+	@FindBys(@FindBy(xpath="//div[@class='truncate']")) 
+	List<WebElement> listOfCourseTypes;
 
-	@FindBy(xpath="//div[@data-value='25']") 
+	@FindBy(xpath="//div[text()='Sahaj Samadhi Meditation']") 
 	public WebElement sahajSamadhiMeditation;
+	
+	@FindBy(xpath="(//div[contains(text(),'Online')])[1]") 
+	public WebElement onlineCourse;
 	
 	@FindBy(xpath="//div[@data-value='14']") 
 	public WebElement artOfLivingIntensiveOnline;
@@ -37,9 +43,12 @@ public class CourseDetailsPage extends BasePage
 
 	@FindBy(xpath="//span[text()='Course Name is a required field']") 
 	public WebElement courseNameIsRequiredErrorMsg;
-
+	
 	@FindBy(xpath="//input[contains(@class,'undefined')]") 
-	WebElement teacherField;
+	public WebElement teacherFieldDisabled;
+
+	@FindBy(xpath="//input[@placeholder='Search']") 
+	public WebElement teacherField;
 
 	@FindBy(xpath="//input[@placeholder='Search']") 
 	WebElement assistantTeacherFiled;
@@ -47,13 +56,13 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="(//button[text()='Add'])[1]")
 	public WebElement TeacherAddBtn;
 	
-	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfTeachers;
 
 	@FindBy(xpath="(//button[text()='Add'])[1]") 
 	WebElement addAssistantTeacherBtn;
 
-	@FindBys(@FindBy(xpath="//div[@role='option']")) 
+	@FindBys(@FindBy(xpath="//div[contains(@class,'truncate font')]")) 
 	List<WebElement> listOfAssistantTeachers;
 	
 	@FindBys(@FindBy(xpath="//abbr[contains(@class,'text-3')]")) 
@@ -101,6 +110,12 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//span[text()='At least 2 teachers are required for co-teaching']") 
 	WebElement atLeast2TeachersRequiredErrorMsg;
 	
+	@FindBy(xpath="//button[@id='true']") 
+	WebElement geoRestrictionYesButton;
+	
+	@FindBy(xpath="//div[@id='step-2-geo-restriction-toggle']//button[@id='false']") 
+	WebElement geoRestrictionNoButton;
+	
 	/************************* Actions *************************/
 	
 	public void clickOnCourseTypeDropdownBtn()
@@ -113,15 +128,26 @@ public class CourseDetailsPage extends BasePage
 		sahajSamadhiMeditation.click();
 	}
 	
+	public void selectCourseType(int index)
+	{
+		listOfCourseTypes.get(index).click();
+	}
+	
 	public void clickOnArtOfLivingIntensiveOnline()
 	{
 		artOfLivingIntensiveOnline.click();
+	}
+	
+	public void clickOnOnlineCourse()
+	{
+		onlineCourse.click();
 	}
 	
 	public void clickOnTeacherAddBtn()
 	{
 		TeacherAddBtn.click();
 	}
+	
 	public void selectTeacher(String teacherName)
 	{
 		for (WebElement teacher : listOfTeachers)
@@ -133,9 +159,21 @@ public class CourseDetailsPage extends BasePage
 			}
 		}
 	}
+	public void selectTeacher(int index)
+	{
+		listOfTeachers.get(index).click();
+	}
+	public void enterTeacherName(String name)
+	{
+		teacherField.sendKeys(name);
+	}
 	public void clickOnAddAssistantTeacherBtn()
 	{
 		addAssistantTeacherBtn.click();
+	}
+	public void selectAssistantTeacher(int index)
+	{
+		listOfAssistantTeachers.get(index).click();
 	}
 	public void enterAssistantTeacherName(String name)
 	{
@@ -176,6 +214,14 @@ public class CourseDetailsPage extends BasePage
 	public void clickOnEmptySpaceForEscape()
 	{
 		emptySpace.click();
+	}
+	public void clickOnGeoRestrictionNoButton()
+	{
+		geoRestrictionNoButton.click();
+	}
+	public void clickOnGeoRestrictionYesButton()
+	{
+		geoRestrictionYesButton.click();
 	}
 	public void selectAssistantTeacher(String teacher)
 	{
@@ -239,7 +285,7 @@ public class CourseDetailsPage extends BasePage
 	}
 	public boolean isTeacherFieldIsDisabled() 
 	{
-		if(teacherField.isEnabled()) 
+		if(teacherFieldDisabled.isEnabled()) 
 		{
 			return false;
 		}

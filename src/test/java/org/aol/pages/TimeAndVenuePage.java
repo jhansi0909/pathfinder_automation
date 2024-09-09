@@ -25,8 +25,14 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//button[@value='3']")
 	public WebElement checkboxSumeruMandap;
 
+	@FindBys(@FindBy(xpath="//button[@role='checkbox']")) 
+	List<WebElement> listOfVenues;
+
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement exsitingVenueSaveButton;
+	
+	@FindBy(xpath="//button[@id='existing-venue']")
+	WebElement exsitingVenueRadioButton;
 
 	@FindBy(xpath="//div[contains(text(),'sumeru')]")
 	WebElement sumeruVenueHeading;
@@ -78,6 +84,9 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//div[text()='Cranbrook']")
 	WebElement newVenueInfo;
+	
+	@FindBy(xpath="//button[@id='new-venue']")
+	WebElement newVenueRadioButton;
 
 	@FindBy(xpath="//div[text()='Venue is a required field']")
 	WebElement venueIsRequiredFieldErrorMsg;
@@ -177,13 +186,21 @@ public class TimeAndVenuePage extends BasePage
 	{
 		checkboxSumeruMandap.click();
 	}
+	
+	public void selectVenue(int index)
+	{
+		if(listOfVenues.get(index).getAttribute("data-state").equals("unchecked")) 
+		{
+		listOfVenues.get(index).click();
+		}
+	}
 	public void clickOnExistingVenueSaveButton()
 	{
 		exsitingVenueSaveButton.click();
 	}
 	public boolean isExstingVenueSelected()
 	{
-		if(sumeruVenueHeading.isDisplayed()) 
+		if(exsitingVenueRadioButton.isDisplayed()) 
 		{
 			return true;
 		}
@@ -224,6 +241,22 @@ public class TimeAndVenuePage extends BasePage
 			}
 		}
 	}
+	
+	public void selectState(int index)
+	{
+		listOfStates.get(index).click();
+	}
+	
+	public void selectCity(int index)
+	{
+		listOfCities.get(index).click();
+	}
+	
+	public void selectCenter(int index)
+	{
+		listOfCenters.get(index).click();
+	}
+
 	public void clickOnSelectCityButton()
 	{
 		selectCityButton.click();
@@ -268,7 +301,7 @@ public class TimeAndVenuePage extends BasePage
 	}
 	public boolean isNewVenueCreated()
 	{
-		if(newVenueInfo.isDisplayed()) 
+		if(newVenueRadioButton.isDisplayed()) 
 		{
 			return true;
 		}

@@ -2,15 +2,22 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-08-24T19:41:10 IST" name="Suite" finished-at="2024-08-24T19:41:56 IST" duration-ms="46123">
+  <suite started-at="2024-09-09T19:27:52 IST" name="Suite" finished-at="2024-09-09T19:28:47 IST" duration-ms="54843">
     <groups>
       <group name="regression">
-        <method signature="BX_FC_TC_201.verifyCourseIdIsAHyperlink()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" name="verifyCourseIdIsAHyperlink" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_NC_TC_002.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" name="verifyCreationOfNewCourse" class="org.aol.tests.BX_NC_TC_002"/>
       </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="BX_NC_TC_002.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" name="verifyCreationOfNewCourse" class="org.aol.tests.BX_NC_TC_002"/>
+      </group> <!-- sanity -->
     </groups>
-    <test started-at="2024-08-24T19:41:10 IST" name="chrometest" finished-at="2024-08-24T19:41:56 IST" duration-ms="46123">
-      <class name="org.aol.tests.BX_FC_TC_201">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:10 IST" name="setup" finished-at="2024-08-24T19:41:33 IST" duration-ms="22310" status="PASS">
+    <test started-at="2024-09-09T19:27:52 IST" name="chrometest" finished-at="2024-09-09T19:28:47 IST" duration-ms="54843">
+      <class name="org.aol.tests.BX_NC_TC_002">
+        <test-method is-config="true" signature="setUp1()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" started-at="2024-09-09T19:27:52 IST" name="setUp1" finished-at="2024-09-09T19:27:54 IST" duration-ms="2023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp1 -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" started-at="2024-09-09T19:27:54 IST" name="setup" finished-at="2024-09-09T19:28:05 IST" duration-ms="10853" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -26,15 +33,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyCourseIdIsAHyperlink()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:33 IST" name="verifyCourseIdIsAHyperlink" finished-at="2024-08-24T19:41:52 IST" duration-ms="18768" status="PASS">
+        <test-method signature="verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" started-at="2024-09-09T19:28:05 IST" name="verifyCreationOfNewCourse" finished-at="2024-09-09T19:28:44 IST" duration-ms="38525" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyCourseIdIsAHyperlink -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_FC_TC_201@645aa696]" started-at="2024-08-24T19:41:52 IST" name="tearDown" finished-at="2024-08-24T19:41:56 IST" duration-ms="4364" status="PASS">
+        </test-method> <!-- verifyCreationOfNewCourse -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" started-at="2024-09-09T19:28:44 IST" name="tearDown" finished-at="2024-09-09T19:28:45 IST" duration-ms="1150" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.BX_FC_TC_201 -->
+        <test-method is-config="true" signature="tearDown2()[pri:0, instance:org.aol.tests.BX_NC_TC_002@33bc72d1]" started-at="2024-09-09T19:28:45 IST" name="tearDown2" finished-at="2024-09-09T19:28:47 IST" duration-ms="2009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown2 -->
+      </class> <!-- org.aol.tests.BX_NC_TC_002 -->
     </test> <!-- chrometest -->
   </suite> <!-- Suite -->
 </testng-results>

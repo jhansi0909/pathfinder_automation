@@ -14,7 +14,7 @@ public class FindCoursePage extends BasePage
 
 	/************************* Elements *************************/
 	
-	@FindBy(xpath="(//p[text()='Find Courses'])[2]")
+	@FindBy(xpath="//p[contains(@class,'ml-8')][text()='Find Courses']")
 	public WebElement findCourseHeading;
 	
 	@FindBy(xpath="//p[contains(text(),'CAC')]")
@@ -103,7 +103,8 @@ public class FindCoursePage extends BasePage
 	}
 	public void verifySearchFilteredData(WebElement courseID)
 	{
-		if(seacrhFilteredData == courseID) {
+		if(seacrhFilteredData == courseID) 
+		{
 			System.out.println("User Getting the Search Results");
 		}
 		else {

@@ -2,11 +2,17 @@ package org.aol.tests;
 
 import java.time.Duration;
 
+import org.aol.pages.AccommodationPage;
 import org.aol.pages.BasicDetailsPage;
+import org.aol.pages.ContactInfoPage;
 import org.aol.pages.CourseDetailsPage;
+import org.aol.pages.FeesPage;
 import org.aol.pages.HomePage;
 import org.aol.pages.LoginPage;
+import org.aol.pages.TimeAndVenuePage;
 import org.aol.testbase.BaseClass;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
@@ -15,9 +21,9 @@ import org.testng.annotations.Test;
 public class BX_NC_TC_005 extends BaseClass
 {
 	@Test(groups = {"regression"})
-	public void verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching() throws InterruptedException
+	public void verifyAllRequiredErrorMessagesOnContactInfoPage() throws InterruptedException 
 	{
-		logger.info("**** Starting BX_NC_TC_005_Co-Teaching_Required_2_Teachers_Test  ****");
+		logger.info("**** Starting BX_NC_TC_005_Error_Msg_Test****");
 
 		logger.info("User should be on login page.");
 		LoginPage loginPage = new LoginPage(driver);
@@ -35,10 +41,9 @@ public class BX_NC_TC_005 extends BaseClass
 		HomePage homePage = new HomePage(driver);
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
+		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 
 		logger.info("User should click on courses link.");
-		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
 		logger.info("User should click on new course link.");
@@ -47,33 +52,114 @@ public class BX_NC_TC_005 extends BaseClass
 		logger.info("User should be on Basic Details Page.");
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
-
-		logger.info("User should click on Co-Teaching This Course Radio Button.");
-		basicDetailsPage.clickOnCoTeachingThisCourseRadioBtn();
+		
+		logger.info("User should click on teaching this course radio button.");
+		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
 		
 		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
-		basicDetailsPage.clickOnAOLFoundationCanada();
-		
-		scrollIntoView(basicDetailsPage.nextBtn);
-		
-		logger.info("User should click on the next button.");
-		basicDetailsPage.clickOnNextBtn();
-		
-		logger.info("User should be on Course Details Page.");
-		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-		
-		logger.info("User should select Course Type");
-		courseDetailsPage.clickOnCourseTypeDropdownBtn();
-		courseDetailsPage.clickOnSahajSamadhiMeditation();
+		basicDetailsPage.selectOrganization(0);
 		
 		logger.info("User should scroll down to next button.");
 		scrollIntoView(basicDetailsPage.nextBtn);
 		
-		logger.info("User should click on the next button");
+		logger.info("User should click on the next button.");
+		basicDetailsPage.clickOnNextBtn();
+
+		logger.info("User should be on Course Details Page.");
+		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
+		
+		logger.info("User should select course type.");
+		courseDetailsPage.clickOnCourseTypeDropdownBtn();
+		courseDetailsPage.clickOnSahajSamadhiMeditation();
+		
+		logger.info("User should enter max Capcity.");
+		courseDetailsPage.enterTheMaxCapcity(randomNumber(2));
+		
+		logger.info("User should click on Next button.");
 		courseDetailsPage.clickOnNextBtn();
+
+		logger.info("User should click on View All button.");
+		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
+		timeAndVenuePage.clickOnViewAllButton();
+		
+		logger.info("User should click on Sumeru Mandap checkBox.");
+		timeAndVenuePage.selectVenue(0);
+		
+		logger.info("User should click on Existing Venue Save button.");
+		timeAndVenuePage.clickOnExistingVenueSaveButton();
+
+		logger.info("User should select Date.");
+		timeAndVenuePage.clickOnSelectDateButton();
+		timeAndVenuePage.selectMonthAndYear(randomNumber());
+		timeAndVenuePage.selectDate(randomDate());
+		timeAndVenuePage.clickOnDateSaveButton();
+		
+		logger.info("User should enter Start Time.");
+		timeAndVenuePage.clickOnStartTimeInspectorButton();
+		timeAndVenuePage.enterStartHour(randomHour());
+		timeAndVenuePage.enterStartMinutes(randomMinute());
+		timeAndVenuePage.selectAMOrPM("AM");
+		
+		logger.info("User should enter End Time.");
+		timeAndVenuePage.clickOnEndTimeInspectorButton();
+		timeAndVenuePage.enterEndHour(randomHour());
+		timeAndVenuePage.enterEndMinutes(randomMinute());
+		timeAndVenuePage.selectAMOrPM("PM");
+		
+		logger.info("User should add one more session.");
+		timeAndVenuePage.clickOnAddSessionButton();
+		
+		logger.info("User should click on next button.");
+		timeAndVenuePage.clickOnNextBtn();
+		
+		logger.info("User should be on fees page.");
+		FeesPage feesPage = new FeesPage(driver);
+		Actions action = new Actions(driver);
+		action.sendKeys(Keys.PAGE_DOWN).perform();
+		
+		logger.info("User should click on next button.");
+		feesPage.clickOnNextBtn();
+		
+		logger.info("User should be on accommodation page.");
+		AccommodationPage accommodationPage = new AccommodationPage(driver);
+		
+		logger.info("User should select Accommodation Type.");
+		accommodationPage.clickOnAccomodationTypeDropdown();
+		accommodationPage.selectAccomodationType("Single accommodation");
 		
 		Thread.sleep(1000);
-		Assert.assertTrue(courseDetailsPage.isAtLeast2TeachersRequiredErrorMsgDisplayed());
+		logger.info("User should enter Fee Per Person");
+		accommodationPage.enterFeePerPerson(randomNumber(3));
+		
+		logger.info("User should enter Number Of Spot.");
+		Thread.sleep(1000);
+		accommodationPage.enterNumberOfSpot(randomNumber(2));
+		
+		logger.info("User should click on next button.");
+		accommodationPage.clickOnNextBtn();
+		
+		logger.info("User should be on contact info page.");
+		ContactInfoPage contactInfoPage = new ContactInfoPage(driver);
+		
+		logger.info("Verification of only alphabates required error msg for contact name.");
+		contactInfoPage.enterContactName(randomNumber(3));
+		Thread.sleep(1000);
+		Assert.assertTrue(contactInfoPage.onlyAlaphabetsAreAllowedErrorMsgIsDisplayed());
+		
+		logger.info("Verification of please enter valid email.");
+		contactInfoPage.enterContactEmail(randomAlphaNumeric());
+		Thread.sleep(1000);
+		Assert.assertTrue(contactInfoPage.pleaseEnterCorrectEmailErrorMsgIsDisplayed());
+		
+		logger.info("Verification of contact number contains only numbers.");
+		contactInfoPage.enterContactNumber(randomAlphaNumeric());
+		Thread.sleep(1000);
+		Assert.assertTrue(contactInfoPage.contactNumberContainsOnlyNumbersErrorMsgIsDisplayed());
+		
+		logger.info("verification of course email validation.");
+		contactInfoPage.enterCourseEmail(randomAlphaNumeric());
+		Thread.sleep(1000);
+		Assert.assertTrue(contactInfoPage.OneOfTheBCCEmailIsNotInCorrectFormatErrorMsgIsDisplayed());
 	}
 }
