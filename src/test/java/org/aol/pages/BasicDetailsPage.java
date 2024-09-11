@@ -39,6 +39,9 @@ public class BasicDetailsPage extends BasePage
 	@FindBys(@FindBy(xpath="//div[@class='truncate']")) 
 	List<WebElement> listOfOrganizations;
 	
+	@FindBy(xpath="//div[@class='truncate']") 
+	WebElement selectedOrganization;
+	
 	@FindBy(xpath="//button[contains(@class,'text-sm w-80')]") 
 	public WebElement selectOrgnizationBtn;
 	
@@ -159,5 +162,10 @@ public class BasicDetailsPage extends BasePage
 	public void selectOrganization(int index)
 	{
 		listOfOrganizations.get(index).click();
+	}
+	
+	public String selectedOrganization()
+	{
+		return selectedOrganization.getText();
 	}
 }

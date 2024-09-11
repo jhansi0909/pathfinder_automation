@@ -9,14 +9,15 @@
 		<parameter name="os" value="windows" />
 		<parameter name="browser" value="chrome" />
 		<classes>
-			<!--<class name="org.aol.tests.BX_NC_TC_001" />
+			<class name="org.aol.tests.BX_NC_TC_001" />
 			<class name="org.aol.tests.BX_NC_TC_002" />
 			<class name="org.aol.tests.BX_NC_TC_003" />
 			<class name="org.aol.tests.BX_NC_TC_004" />
 			<class name="org.aol.tests.BX_NC_TC_005" />
 			<class name="org.aol.tests.BX_NC_TC_006" />
-			<class name="org.aol.tests.BX_NC_TC_007" />-->
-			<class name="org.aol.tests.BX_NC_TC_002" />
+			<class name="org.aol.tests.BX_NC_TC_007" />
+			<class name="org.aol.tests.BX_NC_TC_008" />
+			<class name="org.aol.tests.BX_NC_TC_009" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">

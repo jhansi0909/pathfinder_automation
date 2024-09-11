@@ -1,0 +1,137 @@
+package org.aol.tests;
+
+import java.io.IOException;
+import java.time.Duration;
+
+import org.aol.pages.CompleteYourInformationPage;
+import org.aol.pages.ConfirmYourRegistrationDetailsPage;
+import org.aol.pages.CourseDetailsPage_2;
+import org.aol.pages.FindCoursePage;
+import org.aol.pages.HomePage;
+import org.aol.pages.LoginPage;
+import org.aol.testbase.BaseClass;
+import org.aol.utilities.EnterDataInToExcel;
+import org.aol.utilities.ReadDataFromExcel;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+public class BX_NC_TC_009 extends BaseClass
+{
+	@Test(groups = {"sanity", "regression"})
+	public void verifyRXRegistrationOfParticipant() throws InterruptedException, IOException 
+	{
+		logger.info("**** Starting BX_NC_TC_009_RX_Registration_Test****");
+
+		logger.info("User should be on login page.");
+		LoginPage loginPage = new LoginPage(driver);
+
+		logger.info("User should enter email id in email field.");
+		loginPage.enterEmail(properties.getProperty("teacherEmail"));
+
+		logger.info("User should enter password in password field.");
+		loginPage.enterPassword(properties.getProperty("teacherPass"));
+
+		logger.info("User should click on login button.");
+		loginPage.clickOnLoginBtn();
+
+		logger.info("User should be on Home Page.");
+		HomePage homePage = new HomePage(driver);
+		
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
+		
+		Thread.sleep(1000);
+		logger.info("User should click on courses link.");
+		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
+		homePage.clickOnCourseLink();
+
+		logger.info("User should click on find course link.");
+		homePage.clickOnFindCourseLink();
+		
+		logger.info("User should be on Basic Details Page.");
+		FindCoursePage findCoursePage = new FindCoursePage(driver);
+		
+		logger.info("User should enter course id in search by course id field.");
+		String sheetName = "Course-Data";
+		ReadDataFromExcel readDataFromExcel = new ReadDataFromExcel();
+		String course_ID = readDataFromExcel.getData(sheetName, 1, 1);
+		findCoursePage.enterCourseID(course_ID);
+		
+		logger.info("User should click Apply button.");
+		findCoursePage.clickOnApplyButton();
+		
+		Thread.sleep(2000);
+		logger.info("User should click on Course ID Link.");
+		wait.until(ExpectedConditions.visibilityOf(findCoursePage.courseIDLink));
+		findCoursePage.clickOnFilteredCourseIDLink();
+		
+		logger.info("Verification of Course Details Page 2 is Displayed.");
+		CourseDetailsPage_2 courseDetailsPage_2 = new CourseDetailsPage_2(driver);
+		wait.until(ExpectedConditions.visibilityOf(courseDetailsPage_2.courseDetailsHeading));
+		Assert.assertTrue(courseDetailsPage_2.isCourseDetailsPage_2Displayed());
+		
+		logger.info("User should click on Registration URL link.");
+		courseDetailsPage_2.clickOnRegistrationLink();
+		
+		Thread.sleep(3000);
+		switchToWindow();
+		
+		logger.info("User Should be on complete your information page.");
+		CompleteYourInformationPage completeYourInformationPage = new CompleteYourInformationPage(driver);
+		
+		logger.info("Verification of course is not available in your country msg displayed.");
+		Assert.assertTrue(completeYourInformationPage.isCompleteYourPersonalInformationPageDiplayed());
+		
+		String sheetName2 = "Participat_Data";
+		EnterDataInToExcel enterDataInToExcel = new EnterDataInToExcel();
+		enterDataInToExcel.enterData(sheetName2, 0, 0, "Category");
+		enterDataInToExcel.enterData(sheetName2, 0, 1, "Details");
+		
+		logger.info("User Should enter First Name.");
+		completeYourInformationPage.enterFirstName(randomString());
+		enterDataInToExcel.enterData(sheetName2, 1, 0, "First Name");
+		enterDataInToExcel.enterData(sheetName2, 1, 1, completeYourInformationPage.enteredFirstName());
+		
+		logger.info("User Should enter LastName Name.");
+		completeYourInformationPage.enterLastName(randomString());
+		enterDataInToExcel.enterData(sheetName2, 2, 0, "Last Name");
+		enterDataInToExcel.enterData(sheetName2, 2, 1, completeYourInformationPage.enteredLastName());
+		
+		logger.info("User Should enter Email ID.");
+		completeYourInformationPage.enterEmailID(randomGmail());
+		enterDataInToExcel.enterData(sheetName2, 3, 0, "Email ID");
+		enterDataInToExcel.enterData(sheetName2, 3, 1, completeYourInformationPage.enteredEmailID());
+		
+		logger.info("User Should enter Phone Number.");
+		completeYourInformationPage.enterPhoneNumber(randomNumber(10));
+		enterDataInToExcel.enterData(sheetName2, 4, 0, "Phone Number");
+		enterDataInToExcel.enterData(sheetName2, 4, 1, completeYourInformationPage.enteredPhoneNumber());
+		
+		logger.info("User Should Click On How Did You Know Dropdown.");
+		completeYourInformationPage.ClickOnHowDidYouKnowAboutTheCourseDropdownButton();
+		
+		logger.info("User Should Select Refferance Source.");
+		completeYourInformationPage.selectRefferanceSource(0);
+		
+		logger.info("User Should Click On Like To Receive Update CheckBox.");
+		completeYourInformationPage.ClickOnLikeReceiveUpdatesCheckBox();
+		
+		Thread.sleep(1000);
+		logger.info("User Should Click On Continue Button.");
+		scrollIntoView(completeYourInformationPage.continueButton);
+		
+		Thread.sleep(1000);
+		completeYourInformationPage.clickOnContinueButton();
+		//clickOnElement(completeYourInformationPage.continueButton);
+		//clickUsingActionsClass(completeYourInformationPage.continueButton);
+		//completeYourInformationPage.continueButton.sendKeys(Keys.RETURN);
+		
+		Thread.sleep(3000);
+		logger.info("Verification of confirm your registration details page is displayed.");
+		ConfirmYourRegistrationDetailsPage confirmYourRegistrationDetailsPage = new ConfirmYourRegistrationDetailsPage(driver);
+		Assert.assertTrue(confirmYourRegistrationDetailsPage.isConfirmYourRegistrationDetailsPageDiplayed());
+		
+	}
+}

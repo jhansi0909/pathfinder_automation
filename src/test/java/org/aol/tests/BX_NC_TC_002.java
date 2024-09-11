@@ -24,7 +24,7 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_002 extends BaseClass
 {
-	@Test(groups = {"sanity", "regression"})
+	@Test(groups = {"sanity"})
 	public void verifyCreationOfNewCourse() throws InterruptedException, IOException 
 	{
 		logger.info("**** Starting BX_NC_TC_002_New_Course_Creation_Test****");
@@ -59,9 +59,15 @@ public class BX_NC_TC_002 extends BaseClass
 		logger.info("User should click on teaching this course radio button.");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
 		
+		EnterDataInToExcel enterDataInToExcel = new EnterDataInToExcel();
+		String sheetName = "Course-Data";
+		
 		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
 		basicDetailsPage.selectOrganization(0);
+		
+		enterDataInToExcel.enterData(sheetName, 2, 0, "Selected Organization");
+		enterDataInToExcel.enterData(sheetName, 2, 1, basicDetailsPage.selectedOrganization());
 		
 		logger.info("User should scroll down to next button.");
 		scrollIntoView(basicDetailsPage.nextBtn);
@@ -76,8 +82,14 @@ public class BX_NC_TC_002 extends BaseClass
 		courseDetailsPage.clickOnCourseTypeDropdownBtn();
 		courseDetailsPage.clickOnSahajSamadhiMeditation();
 		
+		enterDataInToExcel.enterData(sheetName, 3, 0, "Selected Course Type");
+		enterDataInToExcel.enterData(sheetName, 3, 1, courseDetailsPage.selectedCourseType());
+		
 		logger.info("User should enter max Capcity.");
 		courseDetailsPage.enterTheMaxCapcity(randomNumber(2));
+		
+		enterDataInToExcel.enterData(sheetName, 4, 0, "Max Capacity");
+		enterDataInToExcel.enterData(sheetName, 4, 1, courseDetailsPage.maxCapacityValue());
 		
 		logger.info("User should click on Next button.");
 		courseDetailsPage.clickOnNextBtn();
@@ -91,27 +103,33 @@ public class BX_NC_TC_002 extends BaseClass
 		
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();
+		
+		enterDataInToExcel.enterData(sheetName, 5, 0, "Selected Venue");
+		enterDataInToExcel.enterData(sheetName, 5, 1, timeAndVenuePage.selectedVenue());
 
 		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
 		timeAndVenuePage.selectMonthAndYear(randomNumber());
 		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
+		enterDataInToExcel.enterData(sheetName, 6, 0, "Selected Date");
+		enterDataInToExcel.enterData(sheetName, 6, 1, timeAndVenuePage.selectedDate());
 		
 		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
 		timeAndVenuePage.enterStartHour(randomHour());
 		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
+		enterDataInToExcel.enterData(sheetName, 7, 0, "Selected Start Time");
+		enterDataInToExcel.enterData(sheetName, 7, 1, timeAndVenuePage.selectedStartTime());
 		
 		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
 		timeAndVenuePage.enterEndHour(randomHour());
 		timeAndVenuePage.enterEndMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("PM");
-		
-		logger.info("User should add one more session.");
-		timeAndVenuePage.clickOnAddSessionButton();
+		enterDataInToExcel.enterData(sheetName, 8, 0, "Selected End Time");
+		enterDataInToExcel.enterData(sheetName, 8, 1, timeAndVenuePage.selectedEndTime());
 		
 		logger.info("User should click on next button.");
 		timeAndVenuePage.clickOnNextBtn();
@@ -121,6 +139,13 @@ public class BX_NC_TC_002 extends BaseClass
 		Actions action = new Actions(driver);
 		action.sendKeys(Keys.PAGE_DOWN).perform();
 		
+		enterDataInToExcel.enterData(sheetName, 9, 0, "Selected Regular Total Fee");
+		enterDataInToExcel.enterData(sheetName, 9, 1, feesPage.selectedRegularTotalFee());
+		enterDataInToExcel.enterData(sheetName, 10, 0, "Selected Student Total Fee");
+		enterDataInToExcel.enterData(sheetName, 10, 1, feesPage.selectedStudentTotalFee());
+		enterDataInToExcel.enterData(sheetName, 11, 0, "Selected Repeater Total Fee");
+		enterDataInToExcel.enterData(sheetName, 11, 1, feesPage.selectedRepeaterTotalFee());
+		
 		logger.info("User should click on next button.");
 		feesPage.clickOnNextBtn();
 		
@@ -129,15 +154,21 @@ public class BX_NC_TC_002 extends BaseClass
 		
 		logger.info("User should select Accommodation Type.");
 		accommodationPage.clickOnAccomodationTypeDropdown();
-		accommodationPage.selectAccomodationType("Single accommodation");
+		accommodationPage.selectAccomodationType(0);
+		enterDataInToExcel.enterData(sheetName, 12, 0, "Selected Accommodation Type");
+		enterDataInToExcel.enterData(sheetName, 12, 1, accommodationPage.selectedAccomodationType());
 		
 		Thread.sleep(1000);
 		logger.info("User should enter Fee Per Person");
 		accommodationPage.enterFeePerPerson(randomNumber(3));
+		enterDataInToExcel.enterData(sheetName, 13, 0, "Fee Per Person Value");
+		enterDataInToExcel.enterData(sheetName, 13, 1, accommodationPage.feePerPersonValue());
 		
 		logger.info("User should enter Number Of Spot.");
 		Thread.sleep(1000);
 		accommodationPage.enterNumberOfSpot(randomNumber(2));
+		enterDataInToExcel.enterData(sheetName, 14, 0, "Number Of Spot Value");
+		enterDataInToExcel.enterData(sheetName, 14, 1, accommodationPage.numberOfSpotValue());
 		
 		logger.info("User should click on next button.");
 		accommodationPage.clickOnNextBtn();
@@ -147,15 +178,23 @@ public class BX_NC_TC_002 extends BaseClass
 		
 		logger.info("User should enter contact name.");
 		contactInfoPage.enterContactName(randomString());
+		enterDataInToExcel.enterData(sheetName, 15, 0, "Entered Contact Name");
+		enterDataInToExcel.enterData(sheetName, 15, 1, contactInfoPage.enteredContactName());
 		
 		logger.info("User should enter contact email.");
 		contactInfoPage.enterContactEmail(randomGmail());
+		enterDataInToExcel.enterData(sheetName, 16, 0, "Entered Contact Email");
+		enterDataInToExcel.enterData(sheetName, 16, 1, contactInfoPage.enteredContactEmail());
 		
 		logger.info("User should enter contact number.");
 		contactInfoPage.enterContactNumber(randomNumber(10));
+		enterDataInToExcel.enterData(sheetName, 17, 0, "Entered Contact Number");
+		enterDataInToExcel.enterData(sheetName, 17, 1, contactInfoPage.enteredContactNumber());
 		
 		logger.info("User should enter course email.");
 		contactInfoPage.enterCourseEmail(randomGmail());
+		enterDataInToExcel.enterData(sheetName, 18, 0, "Entered Course Email");
+		enterDataInToExcel.enterData(sheetName, 18, 1, contactInfoPage.enteredCourseEmail());
 		
 		logger.info("User should click on Review Details button.");
 		contactInfoPage.clickOnReviewDetailsButton();
@@ -173,11 +212,7 @@ public class BX_NC_TC_002 extends BaseClass
 		Thread.sleep(1000);
 		logger.info("Verification of Congratulations Page is Displayed.");
 		CongratulationsPage congratulationsPage = new CongratulationsPage(driver);
-		String sheetName = "Course-Data";
 		
-		EnterDataInToExcel enterDataInToExcel = new EnterDataInToExcel();
-		enterDataInToExcel.enterData(sheetName, 0, 0, "Element");
-		enterDataInToExcel.enterData(sheetName, 0, 1, "Value");
 		Thread.sleep(1000);
 		enterDataInToExcel.enterData(sheetName, 1, 0, congratulationsPage.course_ID_Text());
 		enterDataInToExcel.enterData(sheetName, 1, 1, congratulationsPage.course_ID());

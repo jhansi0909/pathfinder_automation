@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>chrometest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>1/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>40/3/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Sep 09 19:27:52 IST 2024</td>
+<td>Started on:</td><td>Wed Sep 11 17:33:48 IST 2024</td>
 </tr>
-<tr><td>Total time:</td><td>54 seconds (54843 ms)</td>
+<tr><td>Total time:</td><td>467 seconds (467176 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,254 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_003.NewCourseCreationForNewVenue()'><b>NewCourseCreationForNewVenue</b><br>Test class: org.aol.tests.BX_NC_TC_003</td>
+<td><div><pre>java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementListHandler.invoke(LocatingElementListHandler.java:39)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.get(Unknown Source)
+	at org.aol.pages.TimeAndVenuePage.selectCity(TimeAndVenuePage.java:264)
+	at org.aol.tests.BX_NC_TC_003.NewCourseCreationForNewVenue(BX_NC_TC_003.java:113)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2063309971", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2063309971'><pre>java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementListHandler.invoke(LocatingElementListHandler.java:39)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.get(Unknown Source)
+	at org.aol.pages.TimeAndVenuePage.selectCity(TimeAndVenuePage.java:264)
+	at org.aol.tests.BX_NC_TC_003.NewCourseCreationForNewVenue(BX_NC_TC_003.java:113)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>38</td>
+<td>org.aol.tests.BX_NC_TC_003@7ae0a9ec</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_007.verifyCreationOfNewCourseBySuperAdmin()'><b>verifyCreationOfNewCourseBySuperAdmin</b><br>Test class: org.aol.tests.BX_NC_TC_007</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//button[@role=&apos;combobox&apos;])[1]&quot;}
+  (Session info: chrome=128.0.6613.121)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc6873ae4bcf2b37d408688fa73027f8, findElement {value=(//button[@role=&apos;combobox&apos;])[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 128.0.6613.121, chrome: {chromedriverVersion: 128.0.6613.137 (fe621c5aa2d..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54826}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54826/devtoo..., se:cdpVersion: 128.0.6613.121, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc6873ae4bcf2b37d408688fa73027f8
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at org.aol.pages.AccommodationPage.clickOnAccomodationTypeDropdown(AccommodationPage.java:226)
+	at org.aol.tests.BX_NC_TC_007.verifyCreationOfNewCourseBySuperAdmin(BX_NC_TC_007.java:156)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace31874125", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace31874125'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//button[@role=&apos;combobox&apos;])[1]&quot;}
+  (Session info: chrome=128.0.6613.121)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc6873ae4bcf2b37d408688fa73027f8, findElement {value=(//button[@role=&apos;combobox&apos;])[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 128.0.6613.121, chrome: {chromedriverVersion: 128.0.6613.137 (fe621c5aa2d..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54826}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54826/devtoo..., se:cdpVersion: 128.0.6613.121, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc6873ae4bcf2b37d408688fa73027f8
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at org.aol.pages.AccommodationPage.clickOnAccomodationTypeDropdown(AccommodationPage.java:226)
+	at org.aol.tests.BX_NC_TC_007.verifyCreationOfNewCourseBySuperAdmin(BX_NC_TC_007.java:156)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>51</td>
+<td>org.aol.tests.BX_NC_TC_007@1040be71</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_002.verifyCreationOfNewCourse()'><b>verifyCreationOfNewCourse</b><br>Test class: org.aol.tests.BX_NC_TC_002</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@name=&apos;username&apos;]&quot;}
+  (Session info: chrome=128.0.6613.121)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e78094c8c5daa1c00a7f3b561832420b, findElement {value=//input[@name=&apos;username&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 128.0.6613.121, chrome: {chromedriverVersion: 128.0.6613.137 (fe621c5aa2d..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54228}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54228/devtoo..., se:cdpVersion: 128.0.6613.121, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e78094c8c5daa1c00a7f3b561832420b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.sendKeys(Unknown Source)
+	at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+	at org.aol.tests.BX_NC_TC_002.verifyCreationOfNewCourse(BX_NC_TC_002.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1113898680", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1113898680'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@name=&apos;username&apos;]&quot;}
+  (Session info: chrome=128.0.6613.121)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e78094c8c5daa1c00a7f3b561832420b, findElement {value=//input[@name=&apos;username&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 128.0.6613.121, chrome: {chromedriverVersion: 128.0.6613.137 (fe621c5aa2d..., userDataDir: C:\Users\ND0078~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54228}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54228/devtoo..., se:cdpVersion: 128.0.6613.121, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e78094c8c5daa1c00a7f3b561832420b
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.sendKeys(Unknown Source)
+	at org.aol.pages.LoginPage.enterEmail(LoginPage.java:29)
+	at org.aol.tests.BX_NC_TC_002.verifyCreationOfNewCourse(BX_NC_TC_002.java:36)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>20</td>
+<td>org.aol.tests.BX_NC_TC_002@1972e513</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,10 +324,205 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='org.aol.tests.BX_NC_TC_002.verifyCreationOfNewCourse()'><b>verifyCreationOfNewCourse</b><br>Test class: org.aol.tests.BX_NC_TC_002</td>
+<td title='org.aol.tests.BX_NC_TC_001.verifyMaxCapacityField()'><b>verifyMaxCapacityField</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
 <td></td>
-<td>38</td>
-<td>org.aol.tests.BX_NC_TC_002@33bc72d1</td></tr>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyOrganizingThisCourse()'><b>verifyOrganizingThisCourse</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPublicProgramVisibilty()'><b>verifyPublicProgramVisibilty</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyDeleteAccommodationButton()'><b>verifyDeleteAccommodationButton</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyReviewDetailsButtonOnContactInfoPage()'><b>verifyReviewDetailsButtonOnContactInfoPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyTeachingThisCourse()'><b>verifyTeachingThisCourse</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNextButtonOnCourseDetailsPage()'><b>verifyNextButtonOnCourseDetailsPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_006.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()'><b>verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching</b><br>Test class: org.aol.tests.BX_NC_TC_006</td>
+<td></td>
+<td>16</td>
+<td>org.aol.tests.BX_NC_TC_006@6f10d5b6</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyAddAccommodationButton()'><b>verifyAddAccommodationButton</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>4</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyTheFunctionalityOfAddSessionButton()'><b>verifyTheFunctionalityOfAddSessionButton</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyEmailIsARequiredField()'><b>verifyEmailIsARequiredField</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyDeleteContactOnContactInfoPage()'><b>verifyDeleteContactOnContactInfoPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_008.verifySuperAdminEditGeoRestriction()'><b>verifySuperAdminEditGeoRestriction</b><br>Test class: org.aol.tests.BX_NC_TC_008</td>
+<td></td>
+<td>36</td>
+<td>org.aol.tests.BX_NC_TC_008@548a24a</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNextButtonOnTimesAndVenuePage()'><b>verifyNextButtonOnTimesAndVenuePage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyIsTeacherFieldIsADisabled()'><b>verifyIsTeacherFieldIsADisabled</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_004.verifyAccomodationIsNotAllowedForNonResidentialCourse()'><b>verifyAccomodationIsNotAllowedForNonResidentialCourse</b><br>Test class: org.aol.tests.BX_NC_TC_004</td>
+<td></td>
+<td>41</td>
+<td>org.aol.tests.BX_NC_TC_004@35841320</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPreviousButtonOnCourseDetailsPage()'><b>verifyPreviousButtonOnCourseDetailsPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyCreationOfNewCourse()'><b>verifyCreationOfNewCourse</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>10</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNextButtonOnAccommodationPage()'><b>verifyNextButtonOnAccommodationPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPrevoiusButtonOnContactInfoPage()'><b>verifyPrevoiusButtonOnContactInfoPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyEditBoxesOnReviewDetailsPage()'><b>verifyEditBoxesOnReviewDetailsPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>14</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPreviousButtonOnTimesAndVenuePage()'><b>verifyPreviousButtonOnTimesAndVenuePage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyCoTeachingThisCourse()'><b>verifyCoTeachingThisCourse</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPrivateProgramVisibilty()'><b>verifyPrivateProgramVisibilty</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNextButtonOnFeesPage()'><b>verifyNextButtonOnFeesPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyVenueIsRequiredFieldErrorMsg()'><b>verifyVenueIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyAddContactOnContactInfoPage()'><b>verifyAddContactOnContactInfoPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyAssitantTeacherField()'><b>verifyAssitantTeacherField</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPreviousButtonOnAccommodationPage()'><b>verifyPreviousButtonOnAccommodationPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNextButtonForBasicDetailsPage()'><b>verifyNextButtonForBasicDetailsPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()'><b>verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyNumberOfSpotIsRequiredFieldErrorMsg()'><b>verifyNumberOfSpotIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyCourseTypeIsARequiredField()'><b>verifyCourseTypeIsARequiredField</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyTheFunctionalityOfDeleteSessionButton()'><b>verifyTheFunctionalityOfDeleteSessionButton</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyLoginWithValidCredentials()'><b>verifyLoginWithValidCredentials</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>11</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyAccomodationTypeIsRequiredFieldErrorMsg()'><b>verifyAccomodationTypeIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyPreviousButtonOnFeesPage()'><b>verifyPreviousButtonOnFeesPage</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_005.verifyAllRequiredErrorMessagesOnContactInfoPage()'><b>verifyAllRequiredErrorMessagesOnContactInfoPage</b><br>Test class: org.aol.tests.BX_NC_TC_005</td>
+<td></td>
+<td>28</td>
+<td>org.aol.tests.BX_NC_TC_005@61c4eee0</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_001.verifyFeePerPersonIsRequiredFieldErrorMsg()'><b>verifyFeePerPersonIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.BX_NC_TC_001</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.BX_NC_TC_001@43df23d3</td></tr>
+<tr>
+<td title='org.aol.tests.BX_NC_TC_009.verifyRXRegistrationOfParticipant()'><b>verifyRXRegistrationOfParticipant</b><br>Test class: org.aol.tests.BX_NC_TC_009</td>
+<td></td>
+<td>33</td>
+<td>org.aol.tests.BX_NC_TC_009@433defed</td></tr>
 </table><p>
 </body>
 </html>

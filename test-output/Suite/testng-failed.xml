@@ -17,6 +17,24 @@
           <include name="setup"/>
         </methods>
       </class> <!-- org.aol.tests.BX_NC_TC_002 -->
+      <class name="org.aol.tests.BX_NC_TC_003">
+        <methods>
+          <include name="setUp1"/>
+          <include name="tearDown2"/>
+          <include name="NewCourseCreationForNewVenue"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_003 -->
+      <class name="org.aol.tests.BX_NC_TC_007">
+        <methods>
+          <include name="verifyCreationOfNewCourseBySuperAdmin"/>
+          <include name="setUp1"/>
+          <include name="tearDown2"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_007 -->
     </classes>
   </test> <!-- chrometest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

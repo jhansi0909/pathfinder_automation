@@ -29,6 +29,9 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//div[text()='Sahaj Samadhi Meditation']") 
 	public WebElement sahajSamadhiMeditation;
 	
+	@FindBy(xpath="//div[@class='truncate']") 
+	public WebElement selectedCourseType;
+	
 	@FindBy(xpath="(//div[contains(text(),'Online')])[1]") 
 	public WebElement onlineCourse;
 	
@@ -356,6 +359,19 @@ public class CourseDetailsPage extends BasePage
 			return true;
 		}
 		return false;
+	}
+	
+	public String selectedCourseType() 
+	{
+		return selectedCourseType.getText();
+	}
+	public String maxCapacityValue() 
+	{
+		return maxCapacityField.getAttribute("value");
+	}
+	public String selectedTeacher() 
+	{
+		return teacherFieldDisabled.getAttribute("disabled value");
 	}
 	
 }

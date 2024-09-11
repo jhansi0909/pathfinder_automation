@@ -31,6 +31,9 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement exsitingVenueSaveButton;
 	
+	@FindBy(xpath="//div[contains(@class,'break-all')]")
+	WebElement selectedVenue;
+	
 	@FindBy(xpath="//button[@id='existing-venue']")
 	WebElement exsitingVenueRadioButton;
 
@@ -123,6 +126,15 @@ public class TimeAndVenuePage extends BasePage
 	
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement dateSaveButton;
+	
+	@FindBy(xpath="//div[@class='capitalize']")
+	WebElement selectedDate;
+	
+	@FindBy(xpath="//button[contains(@name,'start')]//div//div//div")
+	WebElement selectedStartTime;
+	
+	@FindBy(xpath="//button[contains(@name,'end')]//div//div//div")
+	WebElement selectedEndTime;
 
 	@FindBy(xpath="//button[@name='TimeSelector schedules[0].start']")
 	WebElement startTimeInspectorButton;
@@ -440,5 +452,23 @@ public class TimeAndVenuePage extends BasePage
 	public void enterOnlineURL(String URL)
 	{
 		onlineURLField.sendKeys(URL);
+	}
+	
+	public String selectedVenue()
+	{
+		return selectedVenue.getText();
+	}
+	
+	public String selectedDate()
+	{
+		return selectedDate.getText();
+	}
+	public String selectedStartTime()
+	{
+		return selectedStartTime.getText();
+	}
+	public String selectedEndTime()
+	{
+		return selectedEndTime.getText();
 	}
 }

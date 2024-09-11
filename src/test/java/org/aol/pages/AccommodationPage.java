@@ -35,17 +35,20 @@ public class AccommodationPage extends BasePage
 
 	@FindBys(@FindBy(xpath="//div[@class='truncate']"))
 	public List<WebElement> listOfAccomodationType;
+	
+	@FindBy(xpath="//div[@class='truncate']")
+	public WebElement selectedAccomodationType;
 
-	@FindBy(xpath="(//input[contains(@class,'flex')])[1]") 
+	@FindBy(xpath="//div[@id='step-5-fee-per-person-input-0']//input") 
 	public WebElement feePerPersonField;
 
-	@FindBy(xpath="(//input[contains(@class,'flex')])[3]") 
+	@FindBy(xpath="//div[@id='step-5-fee-per-person-input-1']//input") 
 	public WebElement newFeePerPersonField;
 
-	@FindBy(xpath="(//input[contains(@class,'flex')])[2]") 
+	@FindBy(xpath="//div[@id='step-5-accomodation-spots-0']//input") 
 	public WebElement numberOfSpotField;
 
-	@FindBy(xpath="(//input[contains(@class,'flex')])[4]") 
+	@FindBy(xpath="//div[@id='step-5-accomodation-spots-1']//input") 
 	public WebElement newNumberOfSpotField;
 
 	@FindBy(xpath="//div[text()='Accommodation type is required field']") 
@@ -236,5 +239,21 @@ public class AccommodationPage extends BasePage
 				break;
 			}
 		}
+	}
+	public void selectAccomodationType(int index)
+	{
+		listOfAccomodationType.get(index).click();
+	}
+	public String selectedAccomodationType()
+	{
+		return selectedAccomodationType.getText();
+	}
+	public String feePerPersonValue() 
+	{
+		return feePerPersonField.getAttribute("value");
+	}
+	public String numberOfSpotValue() 
+	{
+		return numberOfSpotField.getAttribute("value");
 	}
 }

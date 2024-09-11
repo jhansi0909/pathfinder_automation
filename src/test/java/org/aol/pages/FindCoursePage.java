@@ -20,6 +20,9 @@ public class FindCoursePage extends BasePage
 	@FindBy(xpath="//p[contains(text(),'CAC')]")
 	public WebElement courseIdHyperlink;
 	
+	@FindBy(xpath="//p[@id='findCourse-course-id']")
+	public WebElement courseIDLink;
+	
 	@FindBy(xpath="(//div[@class='flex justify-center text-primary'])[1]")
 	public WebElement actionButton;
 
@@ -60,6 +63,10 @@ public class FindCoursePage extends BasePage
 	public void clickOnCourseIdHyperlink()
 	{
 		courseIdHyperlink.click();
+	}
+	public void clickOnFilteredCourseIDLink()
+	{
+		courseIDLink.click();
 	}
 	public boolean isActionButtonDisplayed()
 	{

@@ -29,6 +29,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterClass;
@@ -252,4 +253,18 @@ public class BaseClass
 		// Scrolling down the page till the element is found
 		js.executeScript("arguments[0].scrollIntoView(true);", element);
 	}
+	
+	public void clickOnElement(WebElement element) 
+	{
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].click();", element);
+	}
+	
+	public void clickUsingActionsClass(WebElement element) 
+	{
+		Actions action = new Actions(driver);
+		action.moveToElement(element).click().perform();
+	}
+	
+	
 }

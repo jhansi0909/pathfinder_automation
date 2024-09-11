@@ -179,4 +179,20 @@ public class ContactInfoPage extends BasePage
 		}
 		return false;
 	}
+	public String enteredContactName() 
+	{
+		return contactNameField.getAttribute("value");
+	}
+	public String enteredContactEmail() 
+	{
+		return contactEmailField.getAttribute("value");
+	}
+	public String enteredContactNumber() 
+	{
+		return contactNumberField.getAttribute("value");
+	}
+	public String enteredCourseEmail() 
+	{
+		return courseEmailField.getText();
+	}
 }
