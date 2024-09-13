@@ -110,8 +110,8 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//div[contains(@class,'flex-wrap')]") 
 	WebElement emptySpace;
 
-	@FindBy(xpath="//span[text()='At least 2 teachers are required for co-teaching']") 
-	WebElement atLeast2TeachersRequiredErrorMsg;
+	@FindBy(xpath="//span[text()='Minimum two teachers required for co-teaching']") 
+	WebElement minimum2TeachersRequiredErrorMsg;
 	
 	@FindBy(xpath="//button[@id='true']") 
 	WebElement geoRestrictionYesButton;
@@ -294,9 +294,9 @@ public class CourseDetailsPage extends BasePage
 		}
 		return true;
 	}
-	public boolean isAtLeast2TeachersRequiredErrorMsgDisplayed() 
+	public boolean isMinimum2TeachersRequiredErrorMsgDisplayed() 
 	{
-		if(atLeast2TeachersRequiredErrorMsg.isDisplayed()) 
+		if(minimum2TeachersRequiredErrorMsg.isDisplayed()) 
 		{
 			return true;
 		}

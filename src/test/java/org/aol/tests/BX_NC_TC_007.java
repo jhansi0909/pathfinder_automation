@@ -136,6 +136,7 @@ public class BX_NC_TC_007 extends BaseClass
 		
 		logger.info("User should be on fees page.");
 		FeesPage feesPage = new FeesPage(driver);
+		Thread.sleep(1000);
 		Actions action = new Actions(driver);
 		action.sendKeys(Keys.PAGE_DOWN).perform();
 		
@@ -146,6 +147,7 @@ public class BX_NC_TC_007 extends BaseClass
 		enterDataInToExcel.enterData(sheetName, 11, 0, "Selected Repeater Total Fee");
 		enterDataInToExcel.enterData(sheetName, 11, 1, feesPage.selectedRepeaterTotalFee());
 		
+		Thread.sleep(1000);
 		logger.info("User should click on next button.");
 		feesPage.clickOnNextBtn();
 		

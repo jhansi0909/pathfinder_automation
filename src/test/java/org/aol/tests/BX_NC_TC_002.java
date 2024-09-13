@@ -73,6 +73,6 @@ public class BX_NC_TC_002 extends BaseClass
 		courseDetailsPage.clickOnNextBtn();
 		
 		Thread.sleep(1000);
-		Assert.assertTrue(courseDetailsPage.isAtLeast2TeachersRequiredErrorMsgDisplayed());
+		Assert.assertTrue(courseDetailsPage.isMinimum2TeachersRequiredErrorMsgDisplayed());
 	}
 }
