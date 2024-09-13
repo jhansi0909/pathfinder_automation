@@ -1,8 +1,6 @@
 package org.aol.testbase;
 
 import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
 import java.io.FileReader;
 import java.io.IOException;
 import java.net.URL;
@@ -15,10 +13,6 @@ import java.util.Random;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.apache.poi.xssf.usermodel.XSSFCell;
-import org.apache.poi.xssf.usermodel.XSSFRow;
-import org.apache.poi.xssf.usermodel.XSSFSheet;
-import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.Platform;
@@ -202,28 +196,6 @@ public class BaseClass
 		String str1 = RandomStringUtils.randomAlphabetic(5);
 		return ("https://www."+str1 +".com");
 	}
-	
-	//enter Data in to excel.
-	public void enterDataInToExcel(String sheetName, int rowNum, int cellNum, String cellValue) throws IOException
-	{
-		
-		String path = ".\\testData\\AOL_CourseData.xlsx";
-		
-		File file = new File(path);
-		FileInputStream fis = new FileInputStream(file);
-		XSSFWorkbook workbook = new XSSFWorkbook(fis);
-		XSSFSheet sheet = workbook.getSheet(sheetName);
-		XSSFRow row = sheet.getRow(rowNum);
-		
-		XSSFCell cell = row.createCell(cellNum);
-		cell.setCellValue(cellValue);
-		
-		FileOutputStream fos = new FileOutputStream(file);
-		workbook.write(fos);
-		workbook.close();
-		fis.close();
-		fos.close();
-	}
 
 	// Capture screenshot
 	public String captureScreen(String tname) {
@@ -264,6 +236,14 @@ public class BaseClass
 	{
 		Actions action = new Actions(driver);
 		action.moveToElement(element).click().perform();
+	}
+	public void locateFrame(int index)
+	{
+		driver.switchTo().frame(index);
+	}
+	public void locateFrame(WebElement element)
+	{
+		driver.switchTo().frame(element);
 	}
 	
 	

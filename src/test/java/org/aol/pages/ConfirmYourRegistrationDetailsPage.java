@@ -1,8 +1,11 @@
 package org.aol.pages;
 
+import java.util.List;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.FindBys;
 
 public class ConfirmYourRegistrationDetailsPage extends BasePage
 {
@@ -15,8 +18,58 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 
 	@FindBy(xpath="//p[text()='Confirm your Registration Details']")
 	public WebElement confirmYourRegistrationDetailsMsg;
+
+	@FindBy(xpath="//button[@id=':r8e:-form-item']")
+	public WebElement regularRadioButton;
 	
+	@FindBy(xpath="//p[text()='Regular']")
+	public WebElement regularFeeText;
 	
+	@FindBy(xpath="//p[text()='Repeater']")
+	public WebElement repeaterFeeText;
+	
+	@FindBy(xpath="//p[text()='Student']")
+	public WebElement studentFeeText;
+
+	@FindBy(xpath="//button[@id=':r8g:-form-item']")
+	public WebElement studentRadioButton;
+
+	@FindBy(xpath="//button[@id=':r8i:-form-item']")
+	public WebElement repeaterRadioButton;
+
+	@FindBy(xpath="//div[contains(text(),'Choose')]/parent::button")
+	public WebElement chooseYourAccomodationButton;
+
+	@FindBys(@FindBy(xpath="//div[@role='option']"))
+	public List<WebElement> listOfAccomodationType;
+
+	@FindBy(xpath="//input[@placeholder='Discount code ']")
+	public WebElement discountCodeField;
+
+	@FindBy(xpath="//button[@id=':r8l:-form-item']")
+	public WebElement healthDeclarationCheckbox;
+
+	@FindBy(xpath="//button[@id=':r8m:-form-item']")
+	public WebElement privacyPoclicyCheckbox;
+
+	@FindBy(xpath="//button[text()='Continue']")
+	public WebElement continueButton;
+
+	@FindBy(xpath="//button[text()='Back']")
+	public WebElement backButton;
+
+	@FindBy(xpath="//input[@id=':r9a:-form-item']")
+	public WebElement studentIDField;
+
+	@FindBy(xpath="//input[@id=':r9b:-form-item']")
+	public WebElement issuingAutharityField;
+
+	@FindBy(xpath="//input[@id=':r9c:-form-item']")
+	public WebElement courseInstructorField;
+
+	@FindBy(xpath="//input[@id=':r9d:-form-item']")
+	public WebElement courseTimeAndVenueField;
+
 	/************************* Actions *************************/
 
 	public boolean isConfirmYourRegistrationDetailsPageDiplayed()
@@ -27,4 +80,67 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 		}
 		return false;
 	}
+
+	public void ClickOnRegularRadioButton()
+	{
+		regularRadioButton.click();
+	}
+
+	public void ClickOnStudentRadioButton()
+	{
+		studentRadioButton.click();
+	}
+
+	public void ClickOnRepeaterRadioButton()
+	{
+		repeaterRadioButton.click();
+	}
+
+	public void ClickOnChooseYourAccomodationButton()
+	{
+		chooseYourAccomodationButton.click();
+	}
+
+	public void ClickOnHealthDeclarationCheckbox()
+	{
+		healthDeclarationCheckbox.click();
+	}
+
+	public void ClickOnPrivacyPolicyCheckbox()
+	{
+		privacyPoclicyCheckbox.click();
+	}
+	public void ClickOnContinueButton()
+	{
+		continueButton.click();
+	}
+	public void ClickOnBackButton()
+	{
+		backButton.click();
+	}
+	public void enterDiscountCode(String value)
+	{
+		discountCodeField.sendKeys(value);
+	}
+	public void enterStudentID(String value)
+	{
+		studentIDField.sendKeys(value);
+	}
+	public void enterIssuingAutharity(String value)
+	{
+		issuingAutharityField.sendKeys(value);
+	}
+	public void enterCourseInstructor(String value)
+	{
+		courseInstructorField.sendKeys(value);
+	}
+	public void enterCourseTimeAndVenue(String value)
+	{
+		courseTimeAndVenueField.sendKeys(value);
+	}
+	public void selectAccomodationType(int index)
+	{
+		listOfAccomodationType.get(index).click();
+	}
+
 }

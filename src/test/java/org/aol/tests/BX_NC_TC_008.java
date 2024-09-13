@@ -17,7 +17,7 @@ import org.testng.annotations.Test;
 
 public class BX_NC_TC_008 extends BaseClass
 {
-	@Test(dependsOnMethods = {"verifyCreationOfNewCourse"}, groups = {"sanity", "regression"})
+	@Test(groups = {"sanity", "regression"})
 	public void verifySuperAdminEditGeoRestriction() throws InterruptedException, IOException 
 	{
 		logger.info("**** Starting BX_NC_TC_008_Edit_Geo_Restriction_Test****");
