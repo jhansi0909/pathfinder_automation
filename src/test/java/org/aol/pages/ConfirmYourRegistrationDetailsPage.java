@@ -58,16 +58,16 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	@FindBy(xpath="//button[text()='Back']")
 	public WebElement backButton;
 
-	@FindBy(xpath="//input[@id=':r9a:-form-item']")
+	@FindBy(xpath="//input[@name='studentId']")
 	public WebElement studentIDField;
 
-	@FindBy(xpath="//input[@id=':r9b:-form-item']")
+	@FindBy(xpath="//input[@name='studentAuthority']")
 	public WebElement issuingAutharityField;
 
-	@FindBy(xpath="//input[@id=':r9c:-form-item']")
+	@FindBy(xpath="//input[@name='repeaterCourseInstructor']")
 	public WebElement courseInstructorField;
 
-	@FindBy(xpath="//input[@id=':r9d:-form-item']")
+	@FindBy(xpath="//input[@name='repeaterCoursePlace']")
 	public WebElement courseTimeAndVenueField;
 
 	/************************* Actions *************************/
@@ -142,5 +142,4 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	{
 		listOfAccomodationType.get(index).click();
 	}
-
 }

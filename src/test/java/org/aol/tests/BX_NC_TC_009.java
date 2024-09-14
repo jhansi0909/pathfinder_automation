@@ -24,7 +24,7 @@ import org.testng.annotations.Test;
 public class BX_NC_TC_009 extends BaseClass
 {
 	@Test(groups = {"sanity", "regression"})
-	public void verifyRXRegistrationOfParticipant() throws InterruptedException, IOException 
+	public void verifyRXRegistrationOfRegularParticipant() throws InterruptedException, IOException 
 	{
 		logger.info("**** Starting BX_NC_TC_009_RX_Registration_Test****");
 
