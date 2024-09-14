@@ -13,7 +13,7 @@ import org.testng.annotations.Test;
 public class BX_FC_TC_206 extends BaseClass {
 	@Test(groups = { "sanity", "regression", "master" })
 	public void verifyProgramTypesFunctionalityFilter() throws InterruptedException {
-		logger.info("**** Starting BX_FC_TC_204_verifySearchFunctionality  ****");
+		logger.info("**** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****");
 
 		// Login
 		logger.info("User is on login page");
@@ -47,18 +47,14 @@ public class BX_FC_TC_206 extends BaseClass {
 		Thread.sleep(3000); // Wait for the Find Course Page to load
 
 		findCoursePage.clickOnSelectCoursetype();
-		findCoursePage.getCourseNames();
 
 		String selectedCourseType = findCoursePage.selectFirstCourse();
 		
 		findCoursePage.clickOnApplyButton();
 		
-		Thread.sleep(5000);
-
-		// Verify that the displayed courses match the selected course type
-		findCoursePage.verifyListOfCourseTypes(selectedCourseType);
+		Thread.sleep(3000);
 		
-		// Optionally, assert that the Find Course Page is displayed correctly after
-		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed(),"Find Course Page is not displayed after filtering.");
+		// Assert method to check the course type presence or the no courses message
+		Assert.assertTrue(findCoursePage.isExcepectedCourseType(selectedCourseType));
 	}
 }

@@ -74,8 +74,7 @@ public class BX_NC_TC_010 extends BaseClass
 		logger.info("User should select Assistant Teacher");
 		courseDetailsPage.enterAssistantTeacherName("A");
 		courseDetailsPage.selectAssistantTeacher("Venkat IE");
-		courseDetailsPage.clickOnEmptySpaceForEscape();
-		
+		courseDetailsPage.clickOnEmptySpaceForEscape();
 		logger.info("Verification of selection of Assitant Teacher.");
 		Assert.assertTrue(courseDetailsPage.isAssistantTeacherSelected());
 	}

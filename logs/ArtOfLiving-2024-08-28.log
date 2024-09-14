@@ -1,0 +1,555 @@
+13:11:47.409 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+13:11:47.504 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+13:11:50.557 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+13:11:50.681 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+13:12:01.035 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+13:12:01.035 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+13:12:01.035 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+13:12:01.553 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+13:12:01.649 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+13:12:02.499 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+13:12:09.732 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+13:12:09.836 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+13:12:12.922 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+13:12:13.041 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+13:12:13.167 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+13:12:18.374 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+13:12:29.591 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+13:12:29.591 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+13:12:29.592 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+13:12:30.037 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+13:12:30.155 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+13:12:31.091 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+13:12:37.359 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+13:12:37.516 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+13:12:52.487 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+13:12:52.487 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+13:12:52.487 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+13:12:52.904 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+13:12:52.996 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+13:12:53.993 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+13:13:01.403 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+13:13:01.538 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+13:13:04.616 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+13:13:05.456 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+13:15:07.051 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+13:15:07.053 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+13:15:07.062 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+13:15:07.511 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+13:15:13.073 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+13:15:13.985 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+13:15:22.240 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+13:15:22.359 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+13:15:25.454 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+13:15:25.588 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+13:18:53.369 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+13:18:53.371 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+13:18:53.386 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+13:18:55.282 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+13:18:55.363 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+13:18:56.328 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+13:19:03.737 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+13:19:03.841 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+13:19:06.939 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+13:19:07.479 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+13:22:45.215 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+13:22:45.219 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+13:22:45.228 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+13:22:45.838 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+13:22:45.922 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+13:22:46.856 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+13:22:57.628 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+13:22:57.736 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+13:23:00.802 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+13:23:00.989 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+14:20:00.672 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+14:20:00.677 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+14:20:00.722 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+14:20:03.022 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+14:20:03.348 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+14:20:05.183 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+14:20:12.435 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+14:20:12.566 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+14:20:15.678 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+14:20:15.845 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+14:31:09.036 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_Course_ID_Is_A_Hyperlink_Test  ****
+14:31:09.040 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+14:31:09.052 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+14:31:11.029 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+14:31:11.171 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+14:31:12.315 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+14:31:20.620 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+14:31:20.671 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+14:31:25.472 [main] INFO  org.aol.tests.BX_FC_TC_202 - **** Starting BX_FC_TC_202_verifyActionButton  ****
+14:31:25.472 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on login page
+14:31:25.474 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering email.
+14:31:27.200 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering password.
+14:31:27.322 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on login Button.
+14:31:28.501 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on Home.
+14:31:39.702 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on Course Link.
+14:31:41.845 [main] INFO  org.aol.tests.BX_FC_TC_202 - Verification of the course id is hyperlink
+14:31:47.678 [main] INFO  org.aol.tests.BX_FC_TC_203 - **** Starting BX_FC_TC_203_verifyActiveStatusActionButtonOptions  ****
+14:31:47.678 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on login page
+14:31:47.678 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering email.
+14:31:48.228 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering password.
+14:31:48.364 [main] INFO  org.aol.tests.BX_FC_TC_203 - User clicked on login Button.
+14:31:49.377 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on Home.
+14:31:58.839 [main] INFO  org.aol.tests.BX_FC_TC_203 - User verify the Action button
+14:32:07.570 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+14:32:07.570 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+14:32:07.571 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+14:32:09.537 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+14:32:09.646 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+14:32:10.679 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+14:32:19.359 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+14:32:19.475 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+14:32:22.552 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+14:32:23.507 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+14:32:33.481 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+14:32:33.481 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+14:32:33.481 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+14:32:37.956 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+14:32:38.104 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+14:32:39.253 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+14:32:49.810 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+14:32:49.962 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+14:32:53.047 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+14:32:53.258 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+14:32:53.456 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+14:32:58.713 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+14:33:06.672 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+14:33:06.672 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+14:33:06.675 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+14:33:11.687 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+14:33:11.806 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+14:33:12.850 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+14:33:20.707 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+14:33:20.813 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+14:33:35.911 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+14:33:35.911 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+14:33:35.911 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+14:33:36.487 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+14:33:36.612 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+14:33:37.823 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+14:33:45.937 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+14:33:46.030 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+14:33:49.133 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+14:33:49.379 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+14:36:51.240 [main] INFO  org.aol.tests.BX_FC_TC_202 - **** Starting BX_FC_TC_202_verifyActionButton  ****
+14:36:51.249 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on login page
+14:36:51.383 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering email.
+14:36:56.478 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering password.
+14:36:56.622 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on login Button.
+14:36:57.685 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on Home.
+14:37:10.072 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on Course Link.
+14:37:12.238 [main] INFO  org.aol.tests.BX_FC_TC_202 - Verification of the course id is hyperlink
+14:37:47.146 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_Course_ID_Is_A_Hyperlink_Test  ****
+14:37:47.149 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+14:37:47.160 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+14:37:47.762 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+14:37:47.851 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+14:37:49.028 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+14:37:56.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+14:37:56.593 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+14:38:03.538 [main] INFO  org.aol.tests.BX_FC_TC_202 - **** Starting BX_FC_TC_202_verifyActionButton  ****
+14:38:03.538 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on login page
+14:38:03.539 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering email.
+14:38:04.282 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering password.
+14:38:04.378 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on login Button.
+14:38:05.539 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on Home.
+14:38:15.132 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on Course Link.
+14:38:17.247 [main] INFO  org.aol.tests.BX_FC_TC_202 - Verification of the course id is hyperlink
+14:38:19.783 [main] INFO  org.aol.tests.BX_FC_TC_203 - **** Starting BX_FC_TC_203_verifyActiveStatusActionButtonOptions  ****
+14:38:19.784 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on login page
+14:38:19.784 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering email.
+14:38:24.279 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering password.
+14:38:24.393 [main] INFO  org.aol.tests.BX_FC_TC_203 - User clicked on login Button.
+14:38:25.467 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on Home.
+14:38:34.946 [main] INFO  org.aol.tests.BX_FC_TC_203 - User verify the Action button
+14:38:44.700 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+14:38:44.700 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+14:38:44.700 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+14:38:46.721 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+14:38:46.928 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+14:38:47.985 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+14:38:55.297 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+14:38:55.421 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+14:38:58.503 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+14:39:00.942 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+14:39:13.943 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+14:39:13.951 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+14:39:13.952 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+14:39:14.640 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+14:39:14.737 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+14:39:15.750 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+14:39:24.356 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+14:39:24.512 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+14:39:27.613 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+14:39:27.774 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+14:39:27.902 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+14:39:33.180 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+14:39:43.245 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+14:39:43.245 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+14:39:43.250 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+14:39:45.139 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+14:39:45.238 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+14:39:46.378 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+14:39:53.857 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+14:39:53.991 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+14:40:08.367 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+14:40:08.367 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+14:40:08.367 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+14:40:10.137 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering password.
+14:40:10.225 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on login Button.
+14:40:11.240 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on Home.
+14:40:19.012 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Course Link.
+14:40:19.122 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Find Course Link.
+14:40:22.239 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering course ID in search input field using the displayed filtered data.
+14:40:22.371 [main] INFO  org.aol.tests.BX_FC_TC_207 - User clicked on Apply Button
+14:55:58.236 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+14:55:58.240 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+14:55:58.261 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+14:55:58.771 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+14:55:58.907 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+14:55:59.944 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+14:56:07.205 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+14:56:07.330 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+14:56:10.436 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+14:56:10.607 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+14:58:45.118 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+14:58:45.122 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+14:58:45.134 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+14:58:47.066 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+14:58:47.185 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+14:58:48.259 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+14:58:56.248 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+14:58:56.399 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+14:58:59.494 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+14:59:02.653 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:00:10.492 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:00:10.504 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:00:10.553 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+15:00:11.162 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+15:00:11.267 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+15:00:12.225 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+15:00:19.681 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+15:00:19.813 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+15:00:22.893 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+15:00:23.049 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:03:59.788 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:03:59.791 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:03:59.806 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+15:04:00.381 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+15:04:00.492 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+15:04:01.682 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+15:04:09.157 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+15:04:09.263 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+15:04:12.361 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+15:04:13.563 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:21:20.965 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:21:20.968 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:21:20.982 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+15:21:22.888 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+15:21:23.096 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+15:21:24.090 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+15:21:31.655 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+15:21:31.814 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+15:21:34.912 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+15:21:35.117 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:23:32.421 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:23:32.425 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:23:32.448 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+15:23:33.049 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+15:23:33.158 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+15:23:34.173 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+15:23:43.855 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+15:23:44.582 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+15:23:48.005 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+15:23:48.594 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:44:19.595 [main] INFO  org.aol.tests.BX_FC_TC_208 - **** Starting BX_FC_TC_208_verifyThereAreNoCoursesTextWhenCoursesAreNotAvailable  ****
+15:44:19.598 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on login page
+15:44:19.614 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering email.
+15:44:21.617 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering password.
+15:44:21.754 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on login Button.
+15:44:22.757 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on Home.
+15:44:30.250 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Course Link.
+15:44:30.404 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Find Course Link.
+15:44:33.516 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering course ID in search input field using the displayed filtered data.
+15:44:33.646 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Apply Button
+15:46:06.553 [main] INFO  org.aol.tests.BX_FC_TC_208 - **** Starting BX_FC_TC_208_verifyThereAreNoCoursesTextWhenCoursesAreNotAvailable  ****
+15:46:06.557 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on login page
+15:46:06.574 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering email.
+15:46:08.862 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering password.
+15:46:08.970 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on login Button.
+15:46:10.029 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on Home.
+15:46:17.843 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Course Link.
+15:46:17.956 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Find Course Link.
+15:46:21.037 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering course ID in search input field using the displayed filtered data.
+15:46:21.146 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Apply Button
+15:57:35.802 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:57:35.806 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:57:35.822 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+15:57:38.375 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+15:57:38.507 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+15:57:39.476 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+15:57:47.575 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+15:57:47.702 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+15:57:50.787 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+15:57:54.627 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+15:59:58.062 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+15:59:58.067 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+15:59:58.080 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+16:00:00.195 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+16:00:00.361 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+16:00:01.665 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+16:00:09.193 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+16:00:09.342 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+16:00:12.450 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+16:00:12.609 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+16:01:36.508 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+16:01:36.511 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+16:01:36.526 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+16:01:38.221 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+16:01:38.320 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+16:01:39.404 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+16:01:46.612 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+16:01:46.742 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+16:01:49.843 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+16:01:49.978 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+16:04:00.821 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+16:04:00.824 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+16:04:00.838 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+16:04:02.692 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+16:04:02.816 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+16:04:04.091 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+16:04:11.273 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+16:04:11.410 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+16:04:14.510 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+16:04:14.664 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+16:05:21.883 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+16:05:21.886 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+16:05:21.897 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+16:05:24.589 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+16:05:24.717 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+16:05:25.699 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+16:05:34.008 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+16:05:34.190 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+16:05:37.315 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+16:05:38.301 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+16:07:37.871 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+16:07:37.875 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+16:07:37.890 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+16:07:39.955 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+16:07:40.107 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+16:07:41.176 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+16:07:47.903 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+16:07:48.060 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+16:07:51.150 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+16:07:51.297 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+17:03:53.274 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+17:03:53.278 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+17:03:53.295 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+17:03:53.769 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+17:03:53.885 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+17:03:55.333 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+17:04:06.221 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+17:04:06.315 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+17:04:09.395 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+17:04:09.721 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+17:04:09.836 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+17:04:15.089 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+17:07:19.857 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+17:07:19.857 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+17:07:19.857 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+17:07:20.445 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+17:07:20.544 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+17:07:21.514 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+17:07:30.433 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+17:07:30.545 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+17:07:33.616 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+17:07:33.740 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+17:07:33.843 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+17:07:39.068 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+17:08:39.677 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+17:08:39.679 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+17:08:39.691 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+17:08:40.135 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+17:08:40.241 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+17:08:41.821 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+17:08:49.275 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+17:08:49.410 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+17:08:52.477 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+17:08:52.611 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+17:09:58.446 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+17:09:58.449 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+17:09:58.461 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+17:09:58.959 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+17:09:59.066 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+17:10:00.616 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+17:10:08.429 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+17:10:08.542 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+17:10:11.609 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+17:10:11.734 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+17:10:11.852 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender
+17:10:17.082 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Apply Button
+17:27:25.609 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:27:25.612 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:27:25.622 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:27:26.270 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:27:26.360 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:27:27.758 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:27:35.880 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:27:35.975 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:29:27.500 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:29:27.503 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:29:27.513 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:29:28.072 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:29:28.161 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:29:29.026 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:29:36.298 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:29:36.402 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:30:49.297 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:30:49.299 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:30:49.310 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:30:49.942 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:30:50.043 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:30:50.940 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:31:01.671 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:31:01.766 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:36:42.649 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:36:42.651 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:36:42.662 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:36:43.233 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:36:43.313 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:36:44.253 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:36:51.921 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:36:52.029 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:38:28.258 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:38:28.261 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:38:28.271 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:38:28.768 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:38:28.841 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:38:29.736 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:38:37.068 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:38:37.190 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:39:09.917 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:39:09.919 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:39:09.927 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:39:10.372 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:39:10.465 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:39:11.305 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:39:17.777 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:39:17.882 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:44:32.676 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:44:32.678 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:44:32.689 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:44:34.573 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:44:34.667 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:44:35.543 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:44:46.011 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:44:46.116 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:51:27.774 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:51:27.776 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:51:27.786 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:51:28.235 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:51:28.339 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:51:29.214 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:51:35.292 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:51:35.448 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:53:03.152 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+17:53:03.155 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+17:53:03.167 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+17:53:03.739 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering password.
+17:53:03.834 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on login Button.
+17:53:04.682 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on Home.
+17:53:13.356 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Course Link.
+17:53:13.470 [main] INFO  org.aol.tests.BX_FC_TC_206 - User clicked on Find Course Link.
+17:59:54.868 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_Course_ID_Is_A_Hyperlink_Test  ****
+17:59:54.870 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+17:59:54.882 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+17:59:55.343 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+17:59:55.445 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+17:59:56.372 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+18:00:02.436 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+18:00:02.475 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+18:00:10.501 [main] INFO  org.aol.tests.BX_FC_TC_202 - **** Starting BX_FC_TC_202_verifyActionButton  ****
+18:00:10.501 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on login page
+18:00:10.501 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering email.
+18:00:11.017 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering password.
+18:00:11.115 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on login Button.
+18:00:12.076 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on Home.
+18:00:22.195 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on Course Link.
+18:00:24.306 [main] INFO  org.aol.tests.BX_FC_TC_202 - Verification of the course id is hyperlink
+18:00:29.532 [main] INFO  org.aol.tests.BX_FC_TC_203 - **** Starting BX_FC_TC_203_verifyActiveStatusActionButtonOptions  ****
+18:00:29.532 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on login page
+18:00:29.532 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering email.
+18:00:29.961 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering password.
+18:00:30.070 [main] INFO  org.aol.tests.BX_FC_TC_203 - User clicked on login Button.
+18:00:30.969 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on Home.
+18:00:40.122 [main] INFO  org.aol.tests.BX_FC_TC_203 - User verify the Action button
+18:00:48.004 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+18:00:48.004 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+18:00:48.005 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+18:01:12.897 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+18:01:12.897 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+18:01:12.897 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+18:01:36.090 [main] INFO  org.aol.tests.BX_FC_TC_206 - **** Starting BX_FC_TC_206_verifyProgramTypesFunctionalityFilter  ****
+18:01:36.090 [main] INFO  org.aol.tests.BX_FC_TC_206 - User is on login page
+18:01:36.091 [main] INFO  org.aol.tests.BX_FC_TC_206 - User entering email.
+18:01:59.404 [main] INFO  org.aol.tests.BX_FC_TC_207 - **** Starting verifyClearAllButtonFunctionality  ****
+18:01:59.405 [main] INFO  org.aol.tests.BX_FC_TC_207 - User is on login page
+18:01:59.405 [main] INFO  org.aol.tests.BX_FC_TC_207 - User entering email.
+18:02:25.183 [main] INFO  org.aol.tests.BX_FC_TC_208 - **** Starting BX_FC_TC_208_verifyThereAreNoCoursesTextWhenCoursesAreNotAvailable  ****
+18:02:25.183 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on login page
+18:02:25.184 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering email.
+18:02:25.673 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering password.
+18:02:25.758 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on login Button.
+18:02:26.654 [main] INFO  org.aol.tests.BX_FC_TC_208 - User is on Home.
+18:02:34.646 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Course Link.
+18:02:34.742 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Find Course Link.
+18:02:37.815 [main] INFO  org.aol.tests.BX_FC_TC_208 - User entering course ID in search input field using the displayed filtered data.
+18:02:37.927 [main] INFO  org.aol.tests.BX_FC_TC_208 - User clicked on Apply Button
+18:03:02.180 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_Course_ID_Is_A_Hyperlink_Test  ****
+18:03:02.190 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+18:03:02.238 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+18:03:02.603 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+18:03:02.705 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+18:03:03.562 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+18:03:10.849 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+18:03:10.851 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+18:03:15.864 [main] INFO  org.aol.tests.BX_FC_TC_202 - **** Starting BX_FC_TC_202_verifyActionButton  ****
+18:03:15.865 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on login page
+18:03:15.865 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering email.
+18:03:16.257 [main] INFO  org.aol.tests.BX_FC_TC_202 - User entering password.
+18:03:16.354 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on login Button.
+18:03:17.234 [main] INFO  org.aol.tests.BX_FC_TC_202 - User is on Home.
+18:03:26.362 [main] INFO  org.aol.tests.BX_FC_TC_202 - User clicked on Course Link.
+18:03:28.461 [main] INFO  org.aol.tests.BX_FC_TC_202 - Verification of the course id is hyperlink
+18:03:33.582 [main] INFO  org.aol.tests.BX_FC_TC_203 - **** Starting BX_FC_TC_203_verifyActiveStatusActionButtonOptions  ****
+18:03:33.582 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on login page
+18:03:33.582 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering email.
+18:03:34.175 [main] INFO  org.aol.tests.BX_FC_TC_203 - User entering password.
+18:03:34.277 [main] INFO  org.aol.tests.BX_FC_TC_203 - User clicked on login Button.
+18:03:35.198 [main] INFO  org.aol.tests.BX_FC_TC_203 - User is on Home.
+18:03:43.388 [main] INFO  org.aol.tests.BX_FC_TC_203 - User verify the Action button
+18:03:53.778 [main] INFO  org.aol.tests.BX_FC_TC_204 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****
+18:03:53.778 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on login page
+18:03:53.778 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering email.
+18:03:54.208 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering password.
+18:03:54.304 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on login Button.
+18:03:55.282 [main] INFO  org.aol.tests.BX_FC_TC_204 - User is on Home.
+18:04:02.555 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Course Link.
+18:04:02.681 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Find Course Link.
+18:04:05.867 [main] INFO  org.aol.tests.BX_FC_TC_204 - User entering course ID in search input field using the displayed filtered data.
+18:04:06.065 [main] INFO  org.aol.tests.BX_FC_TC_204 - User clicked on Apply Button
+18:04:12.719 [main] INFO  org.aol.tests.BX_FC_TC_205 - **** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilter  ****
+18:04:12.720 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on login page
+18:04:12.720 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering email.
+18:04:13.230 [main] INFO  org.aol.tests.BX_FC_TC_205 - User entering password.
+18:04:13.385 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on login Button.
+18:04:14.464 [main] INFO  org.aol.tests.BX_FC_TC_205 - User is on Home.
+18:04:21.701 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Course Link.
+18:04:21.862 [main] INFO  org.aol.tests.BX_FC_TC_205 - User clicked on Find Course Link.
+18:04:24.974 [main] INFO  org.aol.tests.BX_FC_TC_205 - click on select date range to open the calender
+18:04:25.426 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the start date from the calender
+18:04:25.699 [main] INFO  org.aol.tests.BX_FC_TC_205 - select the end date from the calender

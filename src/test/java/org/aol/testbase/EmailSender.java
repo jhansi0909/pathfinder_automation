@@ -84,7 +84,7 @@ public class EmailSender
 		if (latestFile != null) 
 		{
 			// Call the email sending logic
-			sendEmail(latestFile.getAbsolutePath(),"nilesh.dashpute@artofliving.org", "nd00783471@techmahindra.com"
+			sendEmail(latestFile.getAbsolutePath(),"nilesh.dashpute@artofliving.org", "jhansipayyavula@gmail.com"
 					, "Selenium Test Report", "Please find attached the Selenium test report.",
 					"smtp.sendgrid.net", 587, "apikey", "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");
 		} else 

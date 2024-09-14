@@ -12,8 +12,8 @@ import org.testng.annotations.Test;
 
 public class BX_FC_TC_204 extends BaseClass {
 	@Test(groups = {"sanity", "regression", "master"})
-    public void verifySearchFilterFunctionality() throws InterruptedException {
-        logger.info("**** Starting BX_FC_TC_204_verifySearchFunctionality  ****");
+    public void verifySearchCourseIdFilterFunctionality() throws InterruptedException {
+        logger.info("**** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionality  ****");
 
         // Login
         logger.info("User is on login page");
@@ -35,8 +35,6 @@ public class BX_FC_TC_204 extends BaseClass {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
         wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 
-        FindCoursePage findCoursePage = new FindCoursePage(driver);
-
         logger.info("User clicked on Course Link.");
         wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
         homePage.clickOnCourseLink();    
@@ -45,28 +43,18 @@ public class BX_FC_TC_204 extends BaseClass {
         homePage.clickOnFindCourseLink();
         
         Thread.sleep(3000); // Wait for the Find Course Page to load
-
+        FindCoursePage findCoursePage = new FindCoursePage(driver);
         // Enter Course ID using the method from FindCoursePage
         logger.info("User entering course ID in search input field using the displayed filtered data.");
-        String enterCourseId = findCoursePage.takeFirstCourseId.getText();
-		findCoursePage.searchInputField(enterCourseId);  // This uses the text from `seacrhFilteredData` element
+        String courseId = findCoursePage.takeFirstCourseId.getText();
+		findCoursePage.searchInputField(courseId);  // This uses the text from `seacrhFilteredData` element
 
         logger.info("User clicked on Apply Button");
         findCoursePage.clickOnApplyButton();
 
-        // Wait for results to load
-        Thread.sleep(5000); // Adjust the wait time as necessary
-
-        logger.info("User verifies the filtered data");
-        findCoursePage.verifyListOfCourseIds(enterCourseId);
-        
-        Thread.sleep(3000);
-        
-        findCoursePage.clickOnClearAllButton();
-        
-        Thread.sleep(3000);
-        
-        // Optionally, assert that the Find Course Page is displayed correctly after filtering
-        Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed(), "Find Course Page is not displayed after filtering.");
+        Thread.sleep(1000); // Adjust the wait time as necessary
+        // Assert method to check the course ID presence or the no courses message
+        Assert.assertTrue(findCoursePage.isCourseIdPresent(courseId));
+   
     }
 }

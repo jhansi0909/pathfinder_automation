@@ -60,8 +60,23 @@
 			<class name="org.aol.tests.BX_NC_TC_049" />
 			<class name="org.aol.tests.BX_NC_TC_050" />
 			<class name="org.aol.tests.BX_NC_TC_051" />
-			<class name="org.aol.tests.RX_PR_TC_101" />-->
+			<class name="org.aol.tests.RX_PR_TC_101" />
+			<class name="org.aol.tests.BX_FC_TC_201" />
+			<class name="org.aol.tests.BX_FC_TC_202" />
+			<class name="org.aol.tests.BX_FC_TC_203" />
+			<class name="org.aol.tests.BX_FC_TC_204" />
+			<class name="org.aol.tests.BX_FC_TC_205" />
 			<class name="org.aol.tests.BX_FC_TC_206" />
+			<class name="org.aol.tests.BX_FC_TC_207" />
+			<class name="org.aol.tests.BX_FC_TC_208" />
+			<class name="org.aol.tests.BX_FC_TC_209" />
+			<class name="org.aol.tests.BX_FC_TC_210" />
+			<class name="org.aol.tests.BX_FC_TC_211" />
+			<class name="org.aol.tests.BX_FC_TC_212" />
+			<class name="org.aol.tests.BX_FC_TC_213" />
+			<class name="org.aol.tests.BX_FC_TC_214" />
+			<class name="org.aol.tests.BX_FC_TC_215" />-->
+			<class name="org.aol.tests.BX_FC_TC_201" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">

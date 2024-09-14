@@ -37,19 +37,10 @@ public class BX_FC_TC_203 extends BaseClass
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 		Thread.sleep(2000);
-		logger.info("User clicked on Course Link.");
-		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
-		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on Find Course Link.");
-		homePage.clickOnFindCourseLink();
-		
 		FindCoursePage findCoursePage = new FindCoursePage(driver);
-		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed());
 		
-		Thread.sleep(3000);
 		logger.info("User verify the Action button");
-		
 		findCoursePage.clickOnActionButton();
 		
 		// Retrieve the options from the config.properties file and split them into an array

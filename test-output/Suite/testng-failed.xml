@@ -8,13 +8,13 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="org.aol.tests.BX_FC_TC_206">
+      <class name="org.aol.tests.BX_FC_TC_201">
         <methods>
-          <include name="verifyProgramTypesFunctionalityFilter"/>
           <include name="tearDown"/>
+          <include name="VerifyCityFilteredData"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- org.aol.tests.BX_FC_TC_206 -->
+      </class> <!-- org.aol.tests.BX_FC_TC_201 -->
     </classes>
   </test> <!-- chrometest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

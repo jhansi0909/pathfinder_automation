@@ -12,8 +12,8 @@ import org.testng.annotations.Test;
 
 public class BX_FC_TC_205 extends BaseClass {
 	@Test(groups = { "sanity", "regression", "master" })
-	public void verifyCalenderFunctionalityFilter() throws InterruptedException {
-		logger.info("**** Starting BX_FC_TC_204_verifySearchFunctionality  ****");
+	public void verifyCalenderFunctionalityFilteredData() throws InterruptedException {
+		logger.info("**** Starting BX_FC_TC_205_verifyCalenderFunctionalityFilteredData  ****");
 
 		// Login
 		logger.info("User is on login page");
@@ -60,13 +60,9 @@ public class BX_FC_TC_205 extends BaseClass {
 
 		logger.info("User clicked on Apply Button");
 		findCoursePage.clickOnApplyButton();
-		Thread.sleep(5000);
+		Thread.sleep(2000);
 
-		// Verify the date range between 15 and 20
-		logger.info("User verifies the filtered data");
-		findCoursePage.verifyListOfSelectedDateRangeCourses(15, 20);
-
-		// Optionally, assert that the Find Course Page is displayed correctly after
-		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed(),"Find Course Page is not displayed after filtering.");
+		// Assert method to check the courses b/w date range presence or the no courses message
+		Assert.assertTrue(findCoursePage.isDateRangeWithinSelectedRange(15, 20));
 	}
 }

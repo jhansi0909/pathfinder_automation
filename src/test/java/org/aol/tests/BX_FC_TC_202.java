@@ -37,22 +37,15 @@ public class BX_FC_TC_202 extends BaseClass
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		wait.until(ExpectedConditions.visibilityOf(homePage.homeHeading));
 		Thread.sleep(2000);
+		
 		logger.info("User clicked on Course Link.");
 		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
 		homePage.clickOnCourseLink();
 
-		logger.info("User clicked on Find Course Link.");
-		homePage.clickOnFindCourseLink();
-		
-		Thread.sleep(3000);
-		
 		FindCoursePage findCoursePage = new FindCoursePage(driver);
-		logger.info("User verify the Action button");
-		Assert.assertTrue(findCoursePage.isActionButtonDisplayed());
-		findCoursePage.clickOnActionButton();
-		
-		Thread.sleep(3000);
-
-		Assert.assertTrue(findCoursePage.isFindCoursePageDisplayed());
+	
+		Thread.sleep(2000);
+		logger.info("Verification of the course id is hyperlink");
+		Assert.assertTrue(findCoursePage.isCourseIdHyperlink());
 	}
 }

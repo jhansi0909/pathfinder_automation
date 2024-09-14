@@ -1,0 +1,461 @@
+16:26:50.317 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:26:50.461 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:26:51.404 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:26:59.436 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:26:59.493 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:26:59.591 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+16:26:59.594 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:27:06.171 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:27:08.388 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+16:27:10.394 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:27:10.493 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:27:15.933 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+16:27:15.933 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:27:15.961 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:27:21.389 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+16:27:21.395 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:27:21.633 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:27:24.074 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:27:24.082 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+16:27:24.172 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:27:27.606 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+16:27:30.345 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:28:47.939 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:28:47.947 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:28:47.993 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:28:51.485 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:28:51.636 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:28:52.481 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:29:02.091 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:29:02.123 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:29:02.217 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+16:29:02.217 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:29:06.706 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:29:08.937 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+16:29:10.958 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:29:11.065 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:29:16.476 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+16:29:16.479 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:29:16.513 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:29:21.891 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+16:29:21.900 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:29:22.115 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:29:24.645 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:29:24.662 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+16:29:24.813 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:29:28.195 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+16:29:31.022 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:32:19.185 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:32:19.185 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:32:19.234 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:32:25.807 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:32:25.947 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:32:26.839 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:32:45.219 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:32:45.252 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:32:45.351 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:32:45.367 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:32:45.478 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:32:46.713 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:32:46.713 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:32:49.401 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:32:49.424 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:33:27.571 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:33:27.571 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:33:27.602 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:33:37.108 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:33:37.250 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:33:38.028 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:33:47.802 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:33:47.833 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:33:47.933 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:33:47.933 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:33:48.034 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:33:49.186 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:33:49.191 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:33:55.661 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:33:55.701 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:34:50.165 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:34:50.170 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:34:50.192 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:34:58.003 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:34:58.145 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:34:58.927 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:35:08.670 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:35:08.689 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:35:08.768 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:35:08.776 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:35:08.881 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:35:10.044 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:35:10.044 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:35:13.508 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:35:13.561 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:35:48.158 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:35:48.162 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:35:48.181 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:35:59.830 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:35:59.999 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:36:00.931 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:36:08.274 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:36:08.315 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:36:08.407 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:36:08.431 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:36:08.539 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:36:09.688 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:36:09.688 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:36:11.322 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:36:11.355 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:38:05.818 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:38:05.826 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:38:05.853 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:38:13.073 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:38:13.263 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:38:14.157 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:38:20.763 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:38:20.811 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:38:20.916 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:38:20.944 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:38:21.061 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:38:22.284 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:38:22.410 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:38:24.291 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:38:24.338 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:38:26.870 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
+16:38:26.870 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:38:27.139 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
+16:38:29.550 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
+16:38:29.663 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
+16:38:29.707 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
+16:38:29.707 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
+16:38:29.850 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:38:35.366 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
+16:38:35.366 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:38:35.688 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:38:38.391 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
+16:38:40.413 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+16:38:40.590 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:38:46.152 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
+16:38:46.156 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:38:46.436 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:38:48.929 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
+16:38:48.931 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+16:38:49.077 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:38:55.787 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
+16:38:55.795 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:38:56.492 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:38:58.966 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
+16:39:00.989 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+16:39:01.113 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:39:06.566 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
+16:39:06.570 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:39:06.602 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:39:12.226 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
+16:39:12.226 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:39:12.516 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:39:14.947 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
+16:39:16.969 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+16:39:17.074 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+16:39:22.377 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
+16:39:22.383 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+16:39:22.432 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:39:23.007 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
+16:39:23.009 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:39:23.278 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:39:25.793 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
+16:39:27.811 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:39:27.924 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:39:33.263 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
+16:39:33.267 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:39:33.369 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:39:38.858 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
+16:39:38.858 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:39:39.170 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:39:41.654 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
+16:39:43.658 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:39:43.761 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:39:49.107 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
+16:39:49.108 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:39:49.143 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:39:54.629 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+16:39:54.629 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:39:55.378 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:39:57.573 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+16:39:59.587 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:39:59.685 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:40:05.141 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+16:40:05.141 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:40:05.332 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:40:10.736 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+16:40:10.736 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:40:10.979 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:40:13.406 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:40:13.407 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+16:40:13.513 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:40:17.104 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+16:40:20.112 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:43:30.226 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+16:43:30.228 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+16:43:30.238 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+16:43:36.115 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+16:43:36.311 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+16:43:37.259 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+16:43:44.728 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+16:43:44.744 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+16:43:44.851 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+16:43:44.851 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:43:44.969 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+16:43:46.148 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+16:43:46.152 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:43:50.115 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+16:43:50.191 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:43:52.728 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
+16:43:52.743 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:43:53.087 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
+16:43:55.642 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
+16:43:55.722 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
+16:43:55.782 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
+16:43:55.782 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
+16:43:55.897 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:44:01.290 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
+16:44:01.290 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:01.568 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:44:04.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
+16:44:06.603 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+16:44:06.806 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:44:12.467 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
+16:44:12.468 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:12.825 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:44:15.418 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
+16:44:15.418 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+16:44:15.982 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
+16:44:15.998 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:17.401 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
+16:44:19.407 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+16:44:19.616 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:44:25.025 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
+16:44:25.025 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+16:44:25.109 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:44:31.261 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
+16:44:31.268 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:31.550 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:44:34.015 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
+16:44:36.030 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+16:44:36.145 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+16:44:41.519 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
+16:44:41.519 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+16:44:41.551 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:44:42.417 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
+16:44:42.417 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:42.672 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:44:45.195 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
+16:44:47.212 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:44:47.321 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:44:52.592 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
+16:44:52.593 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:44:52.637 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:44:57.983 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
+16:44:57.983 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:44:58.247 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:45:00.697 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
+16:45:02.721 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:45:02.849 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:45:08.247 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
+16:45:08.247 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:45:08.299 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:45:13.760 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+16:45:13.760 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:45:14.456 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:45:16.848 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+16:45:18.869 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+16:45:19.055 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+16:45:24.688 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+16:45:24.688 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+16:45:24.838 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:45:30.249 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+16:45:30.249 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+16:45:30.595 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+16:45:32.960 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+16:45:32.960 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+16:45:33.052 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+16:45:36.546 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+16:45:39.909 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+17:13:47.901 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+17:13:47.917 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+17:13:47.950 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+17:13:57.120 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+17:13:57.296 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+17:13:58.102 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+17:14:14.922 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+17:14:14.954 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+17:14:15.044 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+17:14:15.044 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:14:15.157 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+17:14:16.307 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+17:14:16.307 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:14:18.278 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+17:14:18.309 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:14:20.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
+17:14:20.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:14:20.808 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
+17:14:23.097 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
+17:14:23.238 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
+17:14:23.300 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
+17:14:23.300 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
+17:14:23.472 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:14:28.717 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
+17:14:28.729 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:14:28.917 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:14:31.304 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
+17:14:33.318 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+17:14:33.485 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:14:38.912 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
+17:14:38.912 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:14:39.392 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:14:41.869 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
+17:14:41.871 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+17:14:41.975 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:14:47.321 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
+17:14:47.322 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:14:47.694 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:14:50.454 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
+17:14:52.466 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+17:14:52.647 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:14:58.099 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
+17:14:58.100 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:14:58.152 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:15:03.999 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
+17:15:03.999 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:15:04.388 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:15:07.011 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
+17:15:09.024 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+17:15:09.165 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+17:15:14.549 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
+17:15:14.550 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+17:15:14.610 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:15:15.316 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
+17:15:15.316 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:15:15.761 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:15:18.481 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
+17:15:20.492 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:15:20.639 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:15:26.047 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
+17:15:26.050 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:15:26.112 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:15:31.652 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
+17:15:31.652 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:15:32.016 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:15:34.641 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
+17:15:36.653 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:15:37.030 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:15:42.563 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
+17:15:42.564 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+17:15:42.596 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:15:47.914 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+17:15:47.914 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:15:48.374 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:15:50.591 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+17:15:52.596 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:15:52.690 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:15:58.192 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+17:15:58.193 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+17:15:58.237 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:16:03.568 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+17:16:03.568 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:16:03.796 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:16:06.069 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+17:16:06.069 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+17:16:06.182 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:16:09.619 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+17:16:12.395 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+17:34:05.018 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+17:34:05.022 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+17:34:05.041 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+17:34:09.786 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
+17:34:09.981 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
+17:34:11.277 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
+17:34:18.960 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
+17:34:18.999 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
+17:34:19.195 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
+17:34:19.454 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:34:19.547 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
+17:34:20.679 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
+17:34:20.679 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:34:21.991 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
+17:34:22.044 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:34:24.448 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
+17:34:24.448 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:34:24.695 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
+17:34:27.074 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
+17:34:27.168 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
+17:34:27.215 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
+17:34:27.215 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
+17:34:27.323 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:34:32.599 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
+17:34:32.599 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:34:32.900 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:34:35.286 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
+17:34:37.297 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+17:34:37.405 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:34:42.773 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
+17:34:42.780 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:34:42.960 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:34:45.331 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
+17:34:45.331 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
+17:34:45.445 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:34:50.747 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
+17:34:50.755 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:34:50.985 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:34:53.338 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
+17:34:55.360 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+17:34:55.466 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:35:00.741 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
+17:35:00.742 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
+17:35:00.772 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:35:06.360 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
+17:35:06.375 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:35:06.577 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:35:09.018 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
+17:35:11.022 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
+17:35:11.140 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+17:35:16.376 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
+17:35:16.376 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
+17:35:16.411 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:35:17.207 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
+17:35:17.209 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:35:17.403 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:35:19.816 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
+17:35:21.833 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:35:21.910 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:35:42.226 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
+17:35:42.227 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:35:42.265 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:35:48.387 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
+17:35:48.388 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:35:48.584 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:35:50.847 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
+17:35:52.859 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:35:52.942 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:35:58.214 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
+17:35:58.214 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+17:35:58.278 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:36:03.704 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
+17:36:03.704 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:36:04.136 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:36:06.328 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
+17:36:08.332 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
+17:36:08.401 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
+17:36:13.784 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
+17:36:13.784 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
+17:36:13.852 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:36:19.344 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
+17:36:19.344 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
+17:36:19.544 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
+17:36:21.897 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+17:36:21.897 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
+17:36:21.980 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
+17:36:25.314 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
+17:36:28.311 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+17:38:59.058 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
+17:38:59.066 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
+17:38:59.086 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
+17:39:05.292 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.

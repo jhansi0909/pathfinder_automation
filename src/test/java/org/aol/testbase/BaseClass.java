@@ -169,11 +169,23 @@ public class BaseClass
 			driver.switchTo().window(winHandle);
 		}
 	}
-	public void scrollIntoView(WebElement element) 
+	public void scrollVerticallFromTopToBottom(WebElement element) 
 	{
 		JavascriptExecutor js = (JavascriptExecutor) driver;
-		// Scrolling down the page till the element is found
-		js.executeScript("arguments[0].scrollIntoView(true);", element);
+		js.executeScript("window.scrollTo(0, document.body.scrollHeight)");
+	}
+	public void scrollVerticallFromBottomToTop(WebElement element) 
+	{
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+		js.executeScript("window.scrollTo(document.body.scrollHeight,0)");
+	}
+	public void scrollHorizontallyIntoView(WebElement element) {
+	    JavascriptExecutor js = (JavascriptExecutor) driver;
+	    js.executeScript("arguments[0].scrollLeft += 1000;", element); // Scrolls right by 1000 pixels
+	}
+	public void scrollHorizontallyRightToLeft(WebElement element) {
+	    JavascriptExecutor js = (JavascriptExecutor) driver;
+	    js.executeScript("arguments[0].scrollLeft -= 1000;", element); // Scrolls right by 1000 pixels
 	}
 }
 
