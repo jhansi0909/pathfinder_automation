@@ -55,6 +55,17 @@ public class FeesPage extends BasePage
 	@FindBy(xpath="//button[text()='Next']") 
 	public WebElement nextBtn;
 
+	@FindBy(xpath="(//td)[4]//div") 
+	public WebElement selectedRegularTotalFee;
+
+	@FindBy(xpath="(//td)[8]//div") 
+	public WebElement selectedStudentTotalFee;
+
+	@FindBy(xpath="(//td)[12]//div") 
+	public WebElement selectedRepeaterTotalFee;
+
+
+
 	/************************* Actions *************************/
 
 	public boolean isFeesPageDisplayed()
@@ -162,5 +173,17 @@ public class FeesPage extends BasePage
 	public void clickOnNextBtn()
 	{
 		nextBtn.click();
+	}
+	public String selectedRegularTotalFee()
+	{
+		return selectedRegularTotalFee.getText();
+	}
+	public String selectedStudentTotalFee()
+	{
+		return selectedStudentTotalFee.getText();
+	}
+	public String selectedRepeaterTotalFee()
+	{
+		return selectedRepeaterTotalFee.getText();
 	}
 }

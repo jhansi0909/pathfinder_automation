@@ -32,11 +32,30 @@ public class ReviewDetailsPage extends BasePage
 	@FindBy(xpath="//button[text()='Continue']")
 	public WebElement continueButton;
 	
+	@FindBy(xpath="//div[@id='step-2-geo-restriction-toggle']//button[@id='false']") 
+	WebElement geoRestrictionNoButton;
+	
+	@FindBy(xpath="//div[@id='step-2-geo-restriction-toggle']//button[@id='true']") 
+	WebElement geoRestrictionYesButton;
+	
+	@FindBy(xpath="//h2[text()='Successfully Updated']") 
+	WebElement successfullyUpdatedMsg;
+	
+	
+	
 	/************************* Actions *************************/
 
 	public boolean isReviewDetailsPageDiplayed()
 	{
 		if(reviewCourseDetailsTitle.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	public boolean isSuccessfulyUpadatedMsgDiplayed()
+	{
+		if(successfullyUpdatedMsg.isDisplayed()) 
 		{
 			return true;
 		}
@@ -49,10 +68,10 @@ public class ReviewDetailsPage extends BasePage
 		{
 			editBox.click();
 			Thread.sleep(1000);
-			saveButton.click();
+			cancelButton.click();
 			Thread.sleep(1000);
 			JavascriptExecutor js = (JavascriptExecutor) driver;
-			js.executeScript("window.scrollBy(0,200)");
+			js.executeScript("window.scrollBy(0,150)");
 		}
 		if (reviewCourseDetailsTitle.isDisplayed()) 
 		{
@@ -73,5 +92,26 @@ public class ReviewDetailsPage extends BasePage
 		continueButton.click();
 	}
 	
-
+	public void selectRequiredEditBox(int index)
+	{
+		listOfEditBoxes.get(index).click();
+	}
+	
+	public void clickOnGeoRestrictionNoButton()
+	{
+		geoRestrictionNoButton.click();
+	}
+	
+	public void clickOnGeoRestrictionYesButton()
+	{
+		geoRestrictionYesButton.click();
+	}
+	public void clickOSaveButton()
+	{
+		saveButton.click();
+	}
+	public void clickOnCancelButton()
+	{
+		cancelButton.click();
+	}
 }

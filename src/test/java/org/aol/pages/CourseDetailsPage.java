@@ -22,9 +22,21 @@ public class CourseDetailsPage extends BasePage
 	
 	@FindBy(xpath="//button[contains(@class,'px-4 text-sm')]") 
 	public WebElement courseTypeDropDownBtn;
+	
+	@FindBys(@FindBy(xpath="//div[@class='truncate']")) 
+	List<WebElement> listOfCourseTypes;
 
-	@FindBy(xpath="//div[@data-value='47']") 
-	public WebElement ArtOfLivingPart1;
+	@FindBy(xpath="//div[text()='Sahaj Samadhi Meditation']") 
+	public WebElement sahajSamadhiMeditation;
+	
+	@FindBy(xpath="//div[@class='truncate']") 
+	public WebElement selectedCourseType;
+	
+	@FindBy(xpath="(//div[contains(text(),'Online')])[1]") 
+	public WebElement onlineCourse;
+	
+	@FindBy(xpath="//div[@data-value='14']") 
+	public WebElement artOfLivingIntensiveOnline;
 
 	@FindBy(xpath="//span[text()='Course type is a required field']") 
 	public WebElement courseTypeIsRequiredErrorMsg;
@@ -34,24 +46,30 @@ public class CourseDetailsPage extends BasePage
 
 	@FindBy(xpath="//span[text()='Course Name is a required field']") 
 	public WebElement courseNameIsRequiredErrorMsg;
-
+	
 	@FindBy(xpath="//input[contains(@class,'undefined')]") 
-	WebElement teacherField;
+	public WebElement teacherFieldDisabled;
 
-	@FindBy(xpath="//div[text()='Enter Teacher Name']") 
+	@FindBy(xpath="//input[@placeholder='Search']") 
+	public WebElement teacherField;
+
+	@FindBy(xpath="//input[@placeholder='Search']") 
 	WebElement assistantTeacherFiled;
 	
 	@FindBy(xpath="(//button[text()='Add'])[1]")
 	public WebElement TeacherAddBtn;
 	
-	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfTeachers;
 
 	@FindBy(xpath="(//button[text()='Add'])[1]") 
 	WebElement addAssistantTeacherBtn;
 
-	@FindBys(@FindBy(xpath="//div[contains(@class,'relative flex')]")) 
+	@FindBys(@FindBy(xpath="//div[contains(@class,'truncate font')]")) 
 	List<WebElement> listOfAssistantTeachers;
+	
+	@FindBys(@FindBy(xpath="//abbr[contains(@class,'text-3')]")) 
+	List<WebElement> listOfSelectedAssistantTeachers;
 
 	@FindBy(xpath="(//button[text()='Add'])[2]") 
 	WebElement addTaughtLanguageBtn;
@@ -71,16 +89,16 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//input[@placeholder='Enter no. of attendees']") 
 	WebElement maxCapacityField;
 	
-	@FindBy(xpath="//button[@id='31']")
+	@FindBy(xpath="//button[@id='PUBLIC']")
 	WebElement publicRadioBtn;
 	
-	@FindBy(xpath="//button[@id='32']")
+	@FindBy(xpath="//button[@id='PRIVATE']")
 	WebElement privateRadioBtn;
 
-	@FindBy(xpath="//input[@type='radio' and @value='31']") 
+	@FindBy(xpath="//input[@type='radio' and @value='PUBLIC']") 
 	WebElement publicRadioCheck;
 
-	@FindBy(xpath="//input[@type='radio' and @value='32']") 
+	@FindBy(xpath="//input[@type='radio' and @value='PRIVATE']") 
 	WebElement privateRadioCheck;
 
 	@FindBy(xpath="//button[text()='Next']") 
@@ -88,10 +106,19 @@ public class CourseDetailsPage extends BasePage
 
 	@FindBy(xpath="//button[text()='Previous']") 
 	WebElement previousBtn;
+	
+	@FindBy(xpath="//div[contains(@class,'flex-wrap')]") 
+	WebElement emptySpace;
 
-	@FindBy(xpath="//span[text()='At least 2 teachers are required for co-teaching']") 
-	WebElement atLeast2TeachersRequiredErrorMsg;
-
+	@FindBy(xpath="//span[text()='Minimum two teachers required for co-teaching']") 
+	WebElement minimum2TeachersRequiredErrorMsg;
+	
+	@FindBy(xpath="//button[@id='true']") 
+	WebElement geoRestrictionYesButton;
+	
+	@FindBy(xpath="//div[@id='step-2-geo-restriction-toggle']//button[@id='false']") 
+	WebElement geoRestrictionNoButton;
+	
 	/************************* Actions *************************/
 	
 	public void clickOnCourseTypeDropdownBtn()
@@ -99,15 +126,31 @@ public class CourseDetailsPage extends BasePage
 		courseTypeDropDownBtn.click();
 	}
 	
-	public void clickOnArtOfLivingPart1()
+	public void clickOnSahajSamadhiMeditation()
 	{
-		ArtOfLivingPart1.click();
+		sahajSamadhiMeditation.click();
+	}
+	
+	public void selectCourseType(int index)
+	{
+		listOfCourseTypes.get(index).click();
+	}
+	
+	public void clickOnArtOfLivingIntensiveOnline()
+	{
+		artOfLivingIntensiveOnline.click();
+	}
+	
+	public void clickOnOnlineCourse()
+	{
+		onlineCourse.click();
 	}
 	
 	public void clickOnTeacherAddBtn()
 	{
 		TeacherAddBtn.click();
 	}
+	
 	public void selectTeacher(String teacherName)
 	{
 		for (WebElement teacher : listOfTeachers)
@@ -119,9 +162,25 @@ public class CourseDetailsPage extends BasePage
 			}
 		}
 	}
+	public void selectTeacher(int index)
+	{
+		listOfTeachers.get(index).click();
+	}
+	public void enterTeacherName(String name)
+	{
+		teacherField.sendKeys(name);
+	}
 	public void clickOnAddAssistantTeacherBtn()
 	{
 		addAssistantTeacherBtn.click();
+	}
+	public void selectAssistantTeacher(int index)
+	{
+		listOfAssistantTeachers.get(index).click();
+	}
+	public void enterAssistantTeacherName(String name)
+	{
+		assistantTeacherFiled.sendKeys(name);
 	}
 	public void clickOnAddTaughtLanguageBtn()
 	{
@@ -154,6 +213,18 @@ public class CourseDetailsPage extends BasePage
 	public void clickOnNextBtn()
 	{
 		nextBtn.click();
+	}
+	public void clickOnEmptySpaceForEscape()
+	{
+		emptySpace.click();
+	}
+	public void clickOnGeoRestrictionNoButton()
+	{
+		geoRestrictionNoButton.click();
+	}
+	public void clickOnGeoRestrictionYesButton()
+	{
+		geoRestrictionYesButton.click();
 	}
 	public void selectAssistantTeacher(String teacher)
 	{
@@ -217,15 +288,15 @@ public class CourseDetailsPage extends BasePage
 	}
 	public boolean isTeacherFieldIsDisabled() 
 	{
-		if(teacherField.isEnabled()) 
+		if(teacherFieldDisabled.isEnabled()) 
 		{
 			return false;
 		}
 		return true;
 	}
-	public boolean isAtLeast2TeachersRequiredErrorMsgDisplayed() 
+	public boolean isMinimum2TeachersRequiredErrorMsgDisplayed() 
 	{
-		if(atLeast2TeachersRequiredErrorMsg.isDisplayed()) 
+		if(minimum2TeachersRequiredErrorMsg.isDisplayed()) 
 		{
 			return true;
 		}
@@ -234,6 +305,15 @@ public class CourseDetailsPage extends BasePage
 	public boolean isAssistantTeacherFieldIsDisplayed() 
 	{
 		if(addAssistantTeacherBtn.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
+	
+	public boolean isAssistantTeacherSelected() 
+	{
+		if(listOfSelectedAssistantTeachers.size()>0) 
 		{
 			return true;
 		}
@@ -280,4 +360,18 @@ public class CourseDetailsPage extends BasePage
 		}
 		return false;
 	}
+	
+	public String selectedCourseType() 
+	{
+		return selectedCourseType.getText();
+	}
+	public String maxCapacityValue() 
+	{
+		return maxCapacityField.getAttribute("value");
+	}
+	public String selectedTeacher() 
+	{
+		return teacherFieldDisabled.getAttribute("disabled value");
+	}
+	
 }

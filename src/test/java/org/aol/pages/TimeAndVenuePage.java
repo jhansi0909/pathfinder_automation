@@ -22,17 +22,23 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//div[text()='View All']")
 	WebElement viewAllButton;
 
-	@FindBy(xpath="//button[@value='1']")
-	public WebElement checkboxAjaxOntario;
-	
-	@FindBy(xpath="//button[@value='9']")
-	public WebElement checkboxBrooksAlberta;
+	@FindBy(xpath="//button[@value='3']")
+	public WebElement checkboxSumeruMandap;
+
+	@FindBys(@FindBy(xpath="//button[@role='checkbox']")) 
+	List<WebElement> listOfVenues;
 
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement exsitingVenueSaveButton;
+	
+	@FindBy(xpath="//div[contains(@class,'break-all')]")
+	WebElement selectedVenue;
+	
+	@FindBy(xpath="//button[@id='existing-venue']")
+	WebElement exsitingVenueRadioButton;
 
-	@FindBy(xpath="//div[contains(text(),'Brooks')]")
-	WebElement brooksVenueHeading;
+	@FindBy(xpath="//div[contains(text(),'sumeru')]")
+	WebElement sumeruVenueHeading;
 	
 	@FindBy(xpath="//div[contains(text(),'Ajax')]")
 	WebElement ajaxVenueHeading;
@@ -43,36 +49,36 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//input[@placeholder='Enter Venue Name']")
 	WebElement venueNameField;
 
-	@FindBy(xpath="//input[@placeholder='Select Street Address']")
+	@FindBy(xpath="//input[@placeholder='Enter Street Address']")
 	WebElement streetAddressField;
 
 	@FindBy(xpath="//input[@placeholder='Enter Postal Code']")
 	WebElement postalCodeField;
 
-	@FindBy(xpath="(//button[@dir='ltr'])[2]")
+	@FindBy(xpath="(//button[@role='combobox'])[1]")
 	WebElement selectStateButton;
 	
-	@FindBy(xpath="(//button[@dir='ltr'])[1]")
+	@FindBy(xpath="(//button[@role='combobox'])[1]")
 	WebElement selectStateButtonOnlinePgm;
 
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfStates;
 
-	@FindBy(xpath="(//button[@dir='ltr'])[3]")
+	@FindBy(xpath="(//button[@role='combobox'])[2]")
 	WebElement selectCityButton;
 	
-	@FindBy(xpath="(//button[@dir='ltr'])[2]")
+	@FindBy(xpath="(//button[@role='combobox'])[2]")
 	WebElement selectCityButtonOnlinePgm;
 
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfCities;
 
-	@FindBy(xpath="(//button[@dir='ltr'])[4]")
+	@FindBy(xpath="(//button[@role='combobox'])[3]")
 	WebElement selectLocalCenterButton;
 	
-	@FindBy(xpath="(//button[@dir='ltr'])[3]")
+	@FindBy(xpath="(//button[@role='combobox'])[3]")
 	WebElement selectLocalCenterButtonOnlinePgm;
-
+	
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfCenters;
 
@@ -81,8 +87,11 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//div[text()='Cranbrook']")
 	WebElement newVenueInfo;
+	
+	@FindBy(xpath="//button[@id='new-venue']")
+	WebElement newVenueRadioButton;
 
-	@FindBy(xpath="//span[text()='Venue is a required field']")
+	@FindBy(xpath="//div[text()='Venue is a required field']")
 	WebElement venueIsRequiredFieldErrorMsg;
 
 	@FindBy(xpath="//button[text()='Previous']") 
@@ -102,6 +111,12 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//button[contains(@class,'gap-2')]")
 	WebElement selectDateButton;
+	
+	@FindBy(xpath="//div[@class='text-[20px] capitalize']")
+	WebElement month;
+	
+	@FindBy(xpath="//div[@class='text-[12px] text-[#999999]']")
+	WebElement year;
 
 	@FindBy(xpath="//button[@name='next-month']")
 	WebElement nextMonthButton;
@@ -111,6 +126,15 @@ public class TimeAndVenuePage extends BasePage
 	
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement dateSaveButton;
+	
+	@FindBy(xpath="//div[@class='capitalize']")
+	WebElement selectedDate;
+	
+	@FindBy(xpath="//button[contains(@name,'start')]//div//div//div")
+	WebElement selectedStartTime;
+	
+	@FindBy(xpath="//button[contains(@name,'end')]//div//div//div")
+	WebElement selectedEndTime;
 
 	@FindBy(xpath="//button[@name='TimeSelector schedules[0].start']")
 	WebElement startTimeInspectorButton;
@@ -170,13 +194,17 @@ public class TimeAndVenuePage extends BasePage
 	{
 		viewAllButton.click();
 	}
-	public void clickOnBrooksAlbertaCheckbox()
+	public void clickOnSumeruMandapCheckbox()
 	{
-		checkboxBrooksAlberta.click();
+		checkboxSumeruMandap.click();
 	}
-	public void clickOnAjaxOntarioCheckbox()
+	
+	public void selectVenue(int index)
 	{
-		checkboxAjaxOntario.click();
+		if(listOfVenues.get(index).getAttribute("data-state").equals("unchecked")) 
+		{
+		listOfVenues.get(index).click();
+		}
 	}
 	public void clickOnExistingVenueSaveButton()
 	{
@@ -184,7 +212,7 @@ public class TimeAndVenuePage extends BasePage
 	}
 	public boolean isExstingVenueSelected()
 	{
-		if(brooksVenueHeading.isDisplayed()) 
+		if(exsitingVenueRadioButton.isDisplayed()) 
 		{
 			return true;
 		}
@@ -225,6 +253,22 @@ public class TimeAndVenuePage extends BasePage
 			}
 		}
 	}
+	
+	public void selectState(int index)
+	{
+		listOfStates.get(index).click();
+	}
+	
+	public void selectCity(int index)
+	{
+		listOfCities.get(index).click();
+	}
+	
+	public void selectCenter(int index)
+	{
+		listOfCenters.get(index).click();
+	}
+
 	public void clickOnSelectCityButton()
 	{
 		selectCityButton.click();
@@ -269,7 +313,7 @@ public class TimeAndVenuePage extends BasePage
 	}
 	public boolean isNewVenueCreated()
 	{
-		if(newVenueInfo.isDisplayed()) 
+		if(newVenueRadioButton.isDisplayed()) 
 		{
 			return true;
 		}
@@ -319,6 +363,17 @@ public class TimeAndVenuePage extends BasePage
 	{
 		nextMonthButton.click();
 	}
+	
+	public void selectMonthAndYear(int number)
+	{
+		int n = 0;
+		while (n<=number) 
+		{
+			clickOnNextMonthButton();
+			n++;
+		}
+	}
+	
 
 	public void selectDate(String dateToSelect)
 	{
@@ -397,5 +452,23 @@ public class TimeAndVenuePage extends BasePage
 	public void enterOnlineURL(String URL)
 	{
 		onlineURLField.sendKeys(URL);
+	}
+	
+	public String selectedVenue()
+	{
+		return selectedVenue.getText();
+	}
+	
+	public String selectedDate()
+	{
+		return selectedDate.getText();
+	}
+	public String selectedStartTime()
+	{
+		return selectedStartTime.getText();
+	}
+	public String selectedEndTime()
+	{
+		return selectedEndTime.getText();
 	}
 }
