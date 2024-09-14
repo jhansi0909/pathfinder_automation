@@ -8,8 +8,6 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import java.util.List;
 
-import java.util.NoSuchElementException;
-
 public class FindCoursePage extends BasePage
 {
 	public Logger logger;
@@ -742,21 +740,6 @@ public class FindCoursePage extends BasePage
 	{
 		pgmOrganizerDropdown.click();
 	}
-//	public boolean isSearchPgmOrganizerOptionIsPresentInDropdownDisplayed(String expectedOrganizerName) {
-//	    for (WebElement organizerName : listOfDropdownOptions) {
-//	    	WebElement firstOrganizerOption = listOfDropdownOptions.get(0);
-//	    	System.out.println("firstOrganizerOption : "+firstOrganizerOption);
-//	    	String actualOrganizer = firstOrganizerOption.getText().trim();
-//	        if (actualOrganizer.equals(expectedOrganizerName)) {
-//	        	System.out.println("organizer name is found: " + actualOrganizer);
-//	        	actualOrganizer.click();
-//	            return true; 
-//	        }
-//	    }
-//	    // Check if 'No search results found'  when the organizer is not present
-//	    System.out.println("No search results found");
-//	    return false;
-//	}
 	public boolean isSearchPgmOrganizerOptionIsPresentInDropdownDisplayed(String expectedOrganizerName) {
 	    // Get the first option in the dropdown
 	    if (!listOfDropdownOptions.isEmpty()) {
