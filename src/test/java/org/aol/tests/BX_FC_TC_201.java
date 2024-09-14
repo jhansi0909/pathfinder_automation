@@ -95,7 +95,7 @@ public class BX_FC_TC_201 extends BaseClass
 		logger.info("User clicked on Apply Button");
 		findCoursePage.clickOnApplyButton();
 
-		Thread.sleep(1000); // Adjust the wait time as necessary
+		Thread.sleep(3000); // Adjust the wait time as necessary
 		// Assert method to check the course ID presence or the no courses message
 		Assert.assertTrue(findCoursePage.isCourseIdPresent(Id));
 	}

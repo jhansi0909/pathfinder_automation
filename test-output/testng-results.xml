@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="38" passed="38" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-09-14T17:49:39 IST" name="Suite" finished-at="2024-09-14T17:52:12 IST" duration-ms="153135">
+    <groups>
+      <group name="regressio">
+        <method signature="BX_FC_TC_201.VerifyCourseAccountingFilter()[pri:16, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseAccountingFilter" class="org.aol.tests.BX_FC_TC_201"/>
+      </group> <!-- regressio -->
+      <group name="regression">
+        <method signature="BX_FC_TC_201.verifyFindCoursePage()[pri:1, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyFindCoursePage" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyCourseIdIsAHyperlink()[pri:2, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyCourseIdIsAHyperlink" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyApplyButtonIsDisplayed()[pri:3, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyApplyButtonIsDisplayed" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifySearchCourseIdFilterFunctionalityFilteredData()[pri:4, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifySearchCourseIdFilterFunctionalityFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyclearAllButtonIsDisplayed()[pri:5, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyclearAllButtonIsDisplayed" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifySelectDateRangeIsDisplayed()[pri:6, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifySelectDateRangeIsDisplayed" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyApplyButtonInCalender()[pri:7, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyApplyButtonInCalender" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyCalenderFunctionalityFilteredData()[pri:8, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyCalenderFunctionalityFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifySelectCourseTypeIsDisplayed()[pri:9, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifySelectCourseTypeIsDisplayed" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifySearchFunctionalityInCourseTypeDropdown()[pri:10, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifySearchFunctionalityInCourseTypeDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyCourseTypeFilteredData()[pri:11, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyCourseTypeFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyAllFiltersButtonFunctionality()[pri:12, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyAllFiltersButtonFunctionality" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyApplyButtonInAdvancefilter()[pri:13, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyApplyButtonInAdvancefilter" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCourseStatusInAllFilterSection()[pri:14, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseStatusInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCourseStatusDataIsFiltered()[pri:15, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseStatusDataIsFiltered" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCourseAccountingDataIsFiltered()[pri:17, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseAccountingDataIsFiltered" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCourseVisibilityFilterInAllFilterSection()[pri:18, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseVisibilityFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCourseVisibilityDataIsFiltered()[pri:19, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCourseVisibilityDataIsFiltered" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyStateDropdownFilterInAllFilterSection()[pri:20, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyStateDropdownFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifySearchFunctionalityInStateDropdown()[pri:21, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifySearchFunctionalityInStateDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyStateFilteredData()[pri:22, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyStateFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCityDropdownFilterInAllFilterSection()[pri:23, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCityDropdownFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifySearchFunctionalityInCityDropdown()[pri:24, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifySearchFunctionalityInCityDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCityFilteredData()[pri:25, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCityFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCenterDropdownFilterInAllFilterSection()[pri:26, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCenterDropdownFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifySearchFunctionalityInCenterDropdown()[pri:27, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifySearchFunctionalityInCenterDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyCenterFilteredData()[pri:28, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyCenterFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyTeacherDropdownFilterInAllFilterSection()[pri:29, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyTeacherDropdownFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifySearchFunctionalityInTeacherDropdown()[pri:30, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifySearchFunctionalityInTeacherDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyTeacherFilteredData()[pri:31, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyTeacherFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyPgmOrganizerDropdownFilterInAllFilterSection()[pri:32, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyPgmOrganizerDropdownFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifySearchFunctionalityInPgmOrganizerDropdown()[pri:33, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifySearchFunctionalityInPgmOrganizerDropdown" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyPgmOrganizerFilteredData()[pri:34, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyPgmOrganizerFilteredData" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyResidentialCourseFilterInAllFilterSection()[pri:35, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyResidentialCourseFilterInAllFilterSection" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter()[pri:36, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.VerifyAccommodationText()[pri:37, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="VerifyAccommodationText" class="org.aol.tests.BX_FC_TC_201"/>
+        <method signature="BX_FC_TC_201.verifyNonResidentialCoursees()[pri:38, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" name="verifyNonResidentialCoursees" class="org.aol.tests.BX_FC_TC_201"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2024-09-14T17:49:39 IST" name="chrometest" finished-at="2024-09-14T17:52:12 IST" duration-ms="153135">
+      <class name="org.aol.tests.BX_FC_TC_201">
+        <test-method is-config="true" signature="setUp1()[pri:0, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:49:39 IST" name="setUp1" finished-at="2024-09-14T17:49:41 IST" duration-ms="2017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp1 -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:49:41 IST" name="setup" finished-at="2024-09-14T17:49:49 IST" duration-ms="7188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFindCoursePage()[pri:1, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:49:49 IST" name="verifyFindCoursePage" finished-at="2024-09-14T17:50:00 IST" duration-ms="11211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFindCoursePage -->
+        <test-method signature="verifyCourseIdIsAHyperlink()[pri:2, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:00 IST" name="verifyCourseIdIsAHyperlink" finished-at="2024-09-14T17:50:03 IST" duration-ms="2880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCourseIdIsAHyperlink -->
+        <test-method signature="verifyApplyButtonIsDisplayed()[pri:3, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:03 IST" name="verifyApplyButtonIsDisplayed" finished-at="2024-09-14T17:50:04 IST" duration-ms="1483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyApplyButtonIsDisplayed -->
+        <test-method signature="verifySearchCourseIdFilterFunctionalityFilteredData()[pri:4, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:04 IST" name="verifySearchCourseIdFilterFunctionalityFilteredData" finished-at="2024-09-14T17:50:08 IST" duration-ms="3635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchCourseIdFilterFunctionalityFilteredData -->
+        <test-method signature="verifyclearAllButtonIsDisplayed()[pri:5, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:08 IST" name="verifyclearAllButtonIsDisplayed" finished-at="2024-09-14T17:50:09 IST" duration-ms="1230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyclearAllButtonIsDisplayed -->
+        <test-method signature="verifySelectDateRangeIsDisplayed()[pri:6, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:09 IST" name="verifySelectDateRangeIsDisplayed" finished-at="2024-09-14T17:50:10 IST" duration-ms="1198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySelectDateRangeIsDisplayed -->
+        <test-method signature="verifyApplyButtonInCalender()[pri:7, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:10 IST" name="verifyApplyButtonInCalender" finished-at="2024-09-14T17:50:10 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyApplyButtonInCalender -->
+        <test-method signature="verifyCalenderFunctionalityFilteredData()[pri:8, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:10 IST" name="verifyCalenderFunctionalityFilteredData" finished-at="2024-09-14T17:50:13 IST" duration-ms="2675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCalenderFunctionalityFilteredData -->
+        <test-method signature="verifySelectCourseTypeIsDisplayed()[pri:9, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:13 IST" name="verifySelectCourseTypeIsDisplayed" finished-at="2024-09-14T17:50:15 IST" duration-ms="1501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySelectCourseTypeIsDisplayed -->
+        <test-method signature="verifySearchFunctionalityInCourseTypeDropdown()[pri:10, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:15 IST" name="verifySearchFunctionalityInCourseTypeDropdown" finished-at="2024-09-14T17:50:15 IST" duration-ms="591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionalityInCourseTypeDropdown -->
+        <test-method signature="verifyCourseTypeFilteredData()[pri:11, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:15 IST" name="verifyCourseTypeFilteredData" finished-at="2024-09-14T17:50:18 IST" duration-ms="2435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCourseTypeFilteredData -->
+        <test-method signature="VerifyAllFiltersButtonFunctionality()[pri:12, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:18 IST" name="VerifyAllFiltersButtonFunctionality" finished-at="2024-09-14T17:50:21 IST" duration-ms="3096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyAllFiltersButtonFunctionality -->
+        <test-method signature="VerifyApplyButtonInAdvancefilter()[pri:13, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:21 IST" name="VerifyApplyButtonInAdvancefilter" finished-at="2024-09-14T17:50:21 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyApplyButtonInAdvancefilter -->
+        <test-method signature="VerifyCourseStatusInAllFilterSection()[pri:14, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:21 IST" name="VerifyCourseStatusInAllFilterSection" finished-at="2024-09-14T17:50:21 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseStatusInAllFilterSection -->
+        <test-method signature="VerifyCourseStatusDataIsFiltered()[pri:15, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:21 IST" name="VerifyCourseStatusDataIsFiltered" finished-at="2024-09-14T17:50:26 IST" duration-ms="5478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseStatusDataIsFiltered -->
+        <test-method signature="VerifyCourseAccountingFilter()[pri:16, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:26 IST" name="VerifyCourseAccountingFilter" finished-at="2024-09-14T17:50:29 IST" duration-ms="2478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseAccountingFilter -->
+        <test-method signature="VerifyCourseAccountingDataIsFiltered()[pri:17, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:29 IST" name="VerifyCourseAccountingDataIsFiltered" finished-at="2024-09-14T17:50:36 IST" duration-ms="7450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseAccountingDataIsFiltered -->
+        <test-method signature="VerifyCourseVisibilityFilterInAllFilterSection()[pri:18, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:36 IST" name="VerifyCourseVisibilityFilterInAllFilterSection" finished-at="2024-09-14T17:50:39 IST" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseVisibilityFilterInAllFilterSection -->
+        <test-method signature="VerifyCourseVisibilityDataIsFiltered()[pri:19, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:39 IST" name="VerifyCourseVisibilityDataIsFiltered" finished-at="2024-09-14T17:50:44 IST" duration-ms="5555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCourseVisibilityDataIsFiltered -->
+        <test-method signature="VerifyStateDropdownFilterInAllFilterSection()[pri:20, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:44 IST" name="VerifyStateDropdownFilterInAllFilterSection" finished-at="2024-09-14T17:50:47 IST" duration-ms="2553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyStateDropdownFilterInAllFilterSection -->
+        <test-method signature="VerifySearchFunctionalityInStateDropdown()[pri:21, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:47 IST" name="VerifySearchFunctionalityInStateDropdown" finished-at="2024-09-14T17:50:54 IST" duration-ms="7425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchFunctionalityInStateDropdown -->
+        <test-method signature="VerifyStateFilteredData()[pri:22, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:50:54 IST" name="VerifyStateFilteredData" finished-at="2024-09-14T17:51:00 IST" duration-ms="5633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyStateFilteredData -->
+        <test-method signature="VerifyCityDropdownFilterInAllFilterSection()[pri:23, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:00 IST" name="VerifyCityDropdownFilterInAllFilterSection" finished-at="2024-09-14T17:51:02 IST" duration-ms="2473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCityDropdownFilterInAllFilterSection -->
+        <test-method signature="VerifySearchFunctionalityInCityDropdown()[pri:24, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:02 IST" name="VerifySearchFunctionalityInCityDropdown" finished-at="2024-09-14T17:51:10 IST" duration-ms="7380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchFunctionalityInCityDropdown -->
+        <test-method signature="VerifyCityFilteredData()[pri:25, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:10 IST" name="VerifyCityFilteredData" finished-at="2024-09-14T17:51:10 IST" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCityFilteredData -->
+        <test-method signature="VerifyCenterDropdownFilterInAllFilterSection()[pri:26, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:10 IST" name="VerifyCenterDropdownFilterInAllFilterSection" finished-at="2024-09-14T17:51:13 IST" duration-ms="2560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCenterDropdownFilterInAllFilterSection -->
+        <test-method signature="VerifySearchFunctionalityInCenterDropdown()[pri:27, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:13 IST" name="VerifySearchFunctionalityInCenterDropdown" finished-at="2024-09-14T17:51:20 IST" duration-ms="7337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchFunctionalityInCenterDropdown -->
+        <test-method signature="VerifyCenterFilteredData()[pri:28, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:20 IST" name="VerifyCenterFilteredData" finished-at="2024-09-14T17:51:26 IST" duration-ms="5471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyCenterFilteredData -->
+        <test-method signature="VerifyTeacherDropdownFilterInAllFilterSection()[pri:29, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:26 IST" name="VerifyTeacherDropdownFilterInAllFilterSection" finished-at="2024-09-14T17:51:28 IST" duration-ms="2622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyTeacherDropdownFilterInAllFilterSection -->
+        <test-method signature="VerifySearchFunctionalityInTeacherDropdown()[pri:30, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:28 IST" name="VerifySearchFunctionalityInTeacherDropdown" finished-at="2024-09-14T17:51:36 IST" duration-ms="7431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchFunctionalityInTeacherDropdown -->
+        <test-method signature="VerifyTeacherFilteredData()[pri:31, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:36 IST" name="VerifyTeacherFilteredData" finished-at="2024-09-14T17:51:41 IST" duration-ms="5378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyTeacherFilteredData -->
+        <test-method signature="VerifyPgmOrganizerDropdownFilterInAllFilterSection()[pri:32, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:41 IST" name="VerifyPgmOrganizerDropdownFilterInAllFilterSection" finished-at="2024-09-14T17:51:44 IST" duration-ms="2530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyPgmOrganizerDropdownFilterInAllFilterSection -->
+        <test-method signature="VerifySearchFunctionalityInPgmOrganizerDropdown()[pri:33, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:44 IST" name="VerifySearchFunctionalityInPgmOrganizerDropdown" finished-at="2024-09-14T17:51:51 IST" duration-ms="7472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchFunctionalityInPgmOrganizerDropdown -->
+        <test-method signature="VerifyPgmOrganizerFilteredData()[pri:34, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:51 IST" name="VerifyPgmOrganizerFilteredData" finished-at="2024-09-14T17:51:57 IST" duration-ms="5344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyPgmOrganizerFilteredData -->
+        <test-method signature="VerifyResidentialCourseFilterInAllFilterSection()[pri:35, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:57 IST" name="VerifyResidentialCourseFilterInAllFilterSection" finished-at="2024-09-14T17:51:59 IST" duration-ms="2567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyResidentialCourseFilterInAllFilterSection -->
+        <test-method signature="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter()[pri:36, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:51:59 IST" name="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter" finished-at="2024-09-14T17:52:03 IST" duration-ms="3645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter -->
+        <test-method signature="VerifyAccommodationText()[pri:37, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:52:03 IST" name="VerifyAccommodationText" finished-at="2024-09-14T17:52:05 IST" duration-ms="2651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyAccommodationText -->
+        <test-method signature="verifyNonResidentialCoursees()[pri:38, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:52:05 IST" name="verifyNonResidentialCoursees" finished-at="2024-09-14T17:52:10 IST" duration-ms="4231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNonResidentialCoursees -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:52:10 IST" name="tearDown" finished-at="2024-09-14T17:52:10 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown2()[pri:0, instance:org.aol.tests.BX_FC_TC_201@7a8c8dcf]" started-at="2024-09-14T17:52:10 IST" name="tearDown2" finished-at="2024-09-14T17:52:12 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown2 -->
+      </class> <!-- org.aol.tests.BX_FC_TC_201 -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>

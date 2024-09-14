@@ -219,6 +219,12 @@ public class BaseClass
 			driver.switchTo().window(winHandle);
 		}
 	}
+	public void scrollIntoView(WebElement element) 
+	{
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+		// Scrolling down the page till the element is found
+		js.executeScript("arguments[0].scrollIntoView(true);", element);
+	}
 	public void scrollVerticallFromTopToBottom(WebElement element) 
 	{
 		JavascriptExecutor js = (JavascriptExecutor) driver;

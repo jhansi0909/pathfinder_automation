@@ -1,9 +1,11 @@
 package org.aol.pages;
 
+import java.util.List;
+
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import java.util.List;
 
 public class FindCoursePage extends BasePage
 {
@@ -240,11 +242,6 @@ public class FindCoursePage extends BasePage
 			System.out.println("User Does Not Getting the Search Results");
 		}
 	}
-	public void clickOnSelectDateRange()
-	{
-		SelectDateRange.click();
-	}
-
 	public void verifyActionButtonOptions(String[] options) {
 		for (WebElement actionOption : listOfActionButtonOptions) {
 			String text = actionOption.getText();
@@ -282,10 +279,6 @@ public class FindCoursePage extends BasePage
 			return true;
 		}
 		return false;
-	}
-	public void clickOnApplyButton()
-	{  
-		applyButton.click();
 	}
 	/**
 	 * Checks if the expected course ID is present in the list of course IDs displayed on the page.
