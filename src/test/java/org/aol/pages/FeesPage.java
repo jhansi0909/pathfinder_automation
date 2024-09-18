@@ -55,13 +55,13 @@ public class FeesPage extends BasePage
 	@FindBy(xpath="//button[text()='Next']") 
 	public WebElement nextBtn;
 
-	@FindBy(xpath="(//td)[4]//div") 
+	@FindBy(xpath="(//td)[3]//div") 
 	public WebElement selectedRegularTotalFee;
 
-	@FindBy(xpath="(//td)[8]//div") 
+	@FindBy(xpath="(//td)[6]//div") 
 	public WebElement selectedStudentTotalFee;
 
-	@FindBy(xpath="(//td)[12]//div") 
+	@FindBy(xpath="(//td)[9]//div") 
 	public WebElement selectedRepeaterTotalFee;
 
 

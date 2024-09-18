@@ -88,6 +88,21 @@ public class BX_NC_TC_010 extends BaseClass
 		logger.info("Verification of course is not available in your country msg displayed.");
 		Assert.assertTrue(completeYourInformationPage.isCompleteYourPersonalInformationPageDiplayed());
 		
+		logger.info("Verification of Program Details.");
+		String actCourseType = readDataFromExcel.getData(sheetName, 3, 1);
+		String expCourseType = completeYourInformationPage.getCourseType();
+		Assert.assertEquals(actCourseType, expCourseType);
+		
+		String actVenue = readDataFromExcel.getData(sheetName, 5, 1);
+		String expVenue = completeYourInformationPage.getVenue();
+		Assert.assertEquals(actVenue, expVenue);
+		
+		String actDateAndTime = readDataFromExcel.getData(sheetName, 6, 1)+" | "
+		                       +readDataFromExcel.getData(sheetName, 7, 1)+" - "
+				               +readDataFromExcel.getData(sheetName, 8, 1);
+		String expDateAndTime = completeYourInformationPage.getDateAndTime();
+		Assert.assertEquals(actDateAndTime, expDateAndTime);
+		
 		String sheetName2 = "Repeater Participant";
 		EnterDataInToExcel enterDataInToExcel = new EnterDataInToExcel();
 		enterDataInToExcel.enterData(sheetName2, 0, 0, "Category");
@@ -113,11 +128,13 @@ public class BX_NC_TC_010 extends BaseClass
 		enterDataInToExcel.enterData(sheetName2, 4, 0, "Phone Number");
 		enterDataInToExcel.enterData(sheetName2, 4, 1, completeYourInformationPage.enteredPhoneNumber());
 		
-		logger.info("User Should Click On How Did You Know Dropdown.");
-		completeYourInformationPage.ClickOnHowDidYouKnowAboutTheCourseDropdownButton();
+		logger.info("User Should Select Gender.");
+		completeYourInformationPage.selectGender("Male");
+		Thread.sleep(1000);
 		
-		logger.info("User Should Select Refferance Source.");
-		completeYourInformationPage.selectRefferanceSource(0);
+		logger.info("User Should Select Referance Source.");
+		completeYourInformationPage.selectReferanceSourace("Facebook");
+		Thread.sleep(1000);
 		
 		logger.info("User Should click On Like To Receive Update CheckBox.");
 		completeYourInformationPage.ClickOnLikeReceiveUpdatesCheckBox();
@@ -157,6 +174,15 @@ public class BX_NC_TC_010 extends BaseClass
 		
 		logger.info("User should select accomodation type.");
 		confirmYourRegistrationDetailsPage.selectAccomodationType(0);
+		
+		logger.info("Verification of Fees.");
+		String actCourseFee = readDataFromExcel.getData(sheetName, 11, 1);
+		String expCourseFee = confirmYourRegistrationDetailsPage.getCourseFee();
+		Assert.assertEquals(actCourseFee, expCourseFee);
+		
+		String actAccommodationFee = readDataFromExcel.getData(sheetName, 13, 1);
+		String expAccommodationFee = confirmYourRegistrationDetailsPage.getAccommodationFee();
+		Assert.assertEquals(actAccommodationFee, expAccommodationFee);
 		
 		Thread.sleep(1000);
 		scrollIntoView(confirmYourRegistrationDetailsPage.continueButton);

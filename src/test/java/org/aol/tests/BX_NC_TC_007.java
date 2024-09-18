@@ -99,13 +99,17 @@ public class BX_NC_TC_007 extends BaseClass
 		timeAndVenuePage.clickOnViewAllButton();
 		
 		logger.info("User should select venue");
+		Thread.sleep(1000);
 		timeAndVenuePage.selectVenue(0);
+		Thread.sleep(1000);
 		
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();
 		
+		Thread.sleep(1000);
 		enterDataInToExcel.enterData(sheetName, 5, 0, "Selected Venue");
 		enterDataInToExcel.enterData(sheetName, 5, 1, timeAndVenuePage.selectedVenue());
+		System.out.println(timeAndVenuePage.selectedVenue());
 
 		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();

@@ -47,7 +47,7 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//span[text()='Course Name is a required field']") 
 	public WebElement courseNameIsRequiredErrorMsg;
 	
-	@FindBy(xpath="//input[contains(@class,'undefined')]") 
+	@FindBy(xpath="//input[contains(@class,'font-normal')]") 
 	public WebElement teacherFieldDisabled;
 
 	@FindBy(xpath="//input[@placeholder='Search']") 

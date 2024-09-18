@@ -1,216 +1,133 @@
-17:46:16.950 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
-17:46:16.977 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
-17:46:17.021 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
-17:46:19.261 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
-17:46:19.414 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
-17:46:20.598 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
-17:46:27.953 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
-17:46:27.961 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
-17:46:28.037 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_202_verifyCourseIdIsAHyperlink  ****
-17:46:28.038 [main] INFO  org.aol.tests.BX_FC_TC_201 - User is on Home.
-17:46:28.039 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Course.
-17:46:28.141 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Find Course.
-17:46:30.232 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the course id is hyperlink
-17:46:32.908 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_203_verifyApplyButtonIsDisplayed  ****
-17:46:32.914 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:46:34.450 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionalityFilteredData  ****
-17:46:34.464 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering course ID in search input field using the displayed filtered data.
-17:46:34.757 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:46:36.551 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_205_verifyclearAllButtonIsDisplayed  ****
-17:46:36.561 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:46:38.035 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_206_verifySelectDateRangeIsDisplayed  ****
-17:46:38.039 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
-17:46:39.312 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_207_verifyApplyButtonInCalender  ****
-17:46:39.387 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_208_verifyCalenderFunctionalityFilteredData  ****
-17:46:39.387 [main] INFO  org.aol.tests.BX_FC_TC_201 - select the start date from the calender
-17:46:39.499 [main] INFO  org.aol.tests.BX_FC_TC_201 - select the end date from the calender
-17:46:39.632 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button in calender
-17:46:39.751 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:46:42.212 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
-17:46:42.217 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:46:42.377 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
-17:46:43.690 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
-17:46:43.694 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:46:44.017 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
-17:46:44.065 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:46:46.359 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
-17:46:46.363 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:46:46.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
-17:46:48.937 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
-17:46:49.039 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
-17:46:49.067 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
-17:46:49.076 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
-17:46:49.180 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:46:54.494 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
-17:46:54.496 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:46:54.678 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:46:57.067 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
-17:46:59.073 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
-17:46:59.171 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:47:04.507 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
-17:47:04.517 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:47:04.698 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:47:07.225 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
-17:47:07.226 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
-17:47:07.350 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:47:12.712 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
-17:47:12.715 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:47:12.909 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:47:15.249 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
-17:47:17.262 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
-17:47:17.361 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:47:22.662 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
-17:47:22.663 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:47:22.697 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:47:28.299 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
-17:47:28.302 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:47:28.501 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:47:30.837 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
-17:47:32.846 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
-17:47:32.930 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
-17:47:38.170 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
-17:47:38.171 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
-17:47:38.201 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:47:38.774 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
-17:47:38.776 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:47:39.025 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:47:41.354 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
-17:47:43.356 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:47:43.453 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:47:48.718 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
-17:47:48.719 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:47:48.750 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:47:54.148 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
-17:47:54.150 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:47:54.361 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:47:56.736 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
-17:47:58.750 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:47:58.844 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:48:04.133 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
-17:48:04.135 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
-17:48:04.157 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:48:09.574 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
-17:48:09.577 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:48:09.963 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:48:12.152 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
-17:48:14.162 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:48:14.260 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:48:19.597 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
-17:48:19.597 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
-17:48:19.634 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:48:24.937 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
-17:48:24.938 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:48:25.101 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:48:27.613 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
-17:48:27.614 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
-17:48:27.687 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:48:31.069 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
-17:48:34.538 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
-17:49:49.094 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_201_verifyFindCoursePage  ****
-17:49:49.104 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on login page.
-17:49:49.137 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter email id in email field.
-17:49:51.337 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should enter password in password field.
-17:49:51.475 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should click on login button.
-17:49:52.191 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Home Page.
-17:50:00.205 [main] INFO  org.aol.tests.BX_FC_TC_201 - User should be on Find Course Page.
-17:50:00.217 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the find course is displayed.
-17:50:00.328 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_202_verifyCourseIdIsAHyperlink  ****
-17:50:00.329 [main] INFO  org.aol.tests.BX_FC_TC_201 - User is on Home.
-17:50:00.331 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Course.
-17:50:00.496 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Find Course.
-17:50:02.642 [main] INFO  org.aol.tests.BX_FC_TC_201 - Verification of the course id is hyperlink
-17:50:03.209 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_203_verifyApplyButtonIsDisplayed  ****
-17:50:03.216 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:50:04.710 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_204_verifySearchCourseIdFilterFunctionalityFilteredData  ****
-17:50:04.722 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering course ID in search input field using the displayed filtered data.
-17:50:04.950 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:50:08.343 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_205_verifyclearAllButtonIsDisplayed  ****
-17:50:08.349 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:09.574 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_206_verifySelectDateRangeIsDisplayed  ****
-17:50:09.577 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
-17:50:10.776 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_207_verifyApplyButtonInCalender  ****
-17:50:10.832 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_208_verifyCalenderFunctionalityFilteredData  ****
-17:50:10.835 [main] INFO  org.aol.tests.BX_FC_TC_201 - select the start date from the calender
-17:50:10.925 [main] INFO  org.aol.tests.BX_FC_TC_201 - select the end date from the calender
-17:50:11.030 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button in calender
-17:50:11.138 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on Apply Button
-17:50:13.509 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_209_verifySelectCourseTypeIsDisplayed  ****
-17:50:13.512 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:13.665 [main] INFO  org.aol.tests.BX_FC_TC_201 - click on select date range to open the calender
-17:50:15.008 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2010_verifySearchFunctionalityInCourseTypeDropdown  ****
-17:50:15.017 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:50:15.605 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_2011_verifyCourseTypeFilteredData  ****
-17:50:15.659 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:50:18.047 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_212_VerifyAllFiltersButtonFunctionality  ****
-17:50:18.047 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:18.527 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on All filter button
-17:50:21.157 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_213_VerifyApplyButtonInAdvancefilter  ****
-17:50:21.289 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_214_VerifyCourseStatusInAllFilterSection  ****
-17:50:21.337 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_215_VerifyCourseStatusDataIsFiltered  ****
-17:50:21.340 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course status
-17:50:21.507 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:50:26.817 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_216_VerifyCourseAccountingFilter  ****
-17:50:26.817 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:26.963 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:50:29.295 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_217_VerifyCourseAccountingDataIsFiltered  ****
-17:50:31.309 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
-17:50:31.393 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:50:36.749 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_218_VerifyCourseVisibilityFilterInAllFilterSection  ****
-17:50:36.749 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:36.935 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:50:39.344 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_219_VerifyCourseAccountingDataIsFiltered  ****
-17:50:39.345 [main] INFO  org.aol.tests.BX_FC_TC_201 - User select the course accounting status
-17:50:39.576 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:50:44.903 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_220_VerifyStateDropdownFilterInAllFilterSection  ****
-17:50:44.905 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:50:45.104 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:50:47.459 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_221_VerifyStateDropdownSearchFunctionality  ****
-17:50:49.474 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
-17:50:49.594 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:50:54.885 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_222_VerifyStateFilteredData  ****
-17:50:54.885 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering state option in search input field using the displayed filtered data.
-17:50:54.917 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:51:00.517 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_223_VerifyCityDropdownFilterInAllFilterSection  ****
-17:51:00.523 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:51:00.687 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:51:02.997 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_224_VerifySearchFunctionalityInCityDropdown  ****
-17:51:05.006 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on state dropdown
-17:51:05.097 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
-17:51:10.377 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_225_VerifyCityFilteredData  ****
-17:51:10.377 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering city option in search input field using the displayed filtered data.
-17:51:10.414 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:51:10.943 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_226_VerifyCenterDropdownFilterInAllFilterSection  ****
-17:51:10.944 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:51:11.197 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:51:13.506 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_227_VerifySearchFunctionalityInCenterDropdown  ****
-17:51:15.515 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:51:15.586 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:51:20.845 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_228_VerifyCenterFilteredData  ****
-17:51:20.846 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:51:20.957 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:51:26.317 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_229_VerifyTeacherDropdownFilterInAllFilterSection  ****
-17:51:26.317 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:51:26.520 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:51:28.942 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_230_VerifySearchFunctionalityInTeacherDropdown  ****
-17:51:30.945 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:51:31.043 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:51:36.377 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_231_VerifyTeacherFilteredData  ****
-17:51:36.380 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
-17:51:36.407 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:51:41.760 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_232_VerifyPgmOrganizerDropdownFilterInAllFilterSection  ****
-17:51:41.761 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:51:42.114 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:51:44.292 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_233_VerifySearchFunctionalityInPgmOrganizerDropdown  ****
-17:51:46.307 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on center dropdown
-17:51:46.401 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering center option in search input field using the displayed filtered data.
-17:51:51.766 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_234_VerifyPgmOrganizerFilteredData  ****
-17:51:51.766 [main] INFO  org.aol.tests.BX_FC_TC_201 - User entering teacher option in search input field using the displayed filtered data.
-17:51:51.797 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:51:57.112 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_235_VerifyResidentialCourseFilterInAllFilterSection  ****
-17:51:57.113 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on clear all Button
-17:51:57.321 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on all filter button
-17:51:59.690 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_236_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
-17:51:59.691 [main] INFO  org.aol.tests.BX_FC_TC_201 - User clicked on residential course no radio button in all filter section.
-17:51:59.928 [main] INFO  org.aol.tests.BX_FC_TC_201 - User click on apply button
-17:52:03.337 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_237_VerifyAccommodationText  ****
-17:52:05.987 [main] INFO  org.aol.tests.BX_FC_TC_201 - **** Starting BX_FC_TC_238_VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter  ****
+08:42:29.866 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should be on contact info page.
+08:42:29.889 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should enter contact name.
+08:42:29.987 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:29.987 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.013 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.015 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.017 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.018 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.020 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.021 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.021 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.022 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.023 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.025 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.025 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.026 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.026 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.047 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.047 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.062 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.078 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.078 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should enter contact email.
+08:42:30.271 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.281 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.301 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.303 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.304 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.304 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.305 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.306 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.306 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.306 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.307 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.309 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.329 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.329 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.361 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.361 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should enter contact number.
+08:42:30.549 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.550 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.582 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.614 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.614 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.645 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.645 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should enter course email.
+08:42:30.838 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.839 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.852 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.853 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.854 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.854 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.855 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.855 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.855 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.856 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.856 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.857 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.857 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.857 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.857 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.880 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:42:30.881 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:42:30.910 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:42:30.913 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:42:30.913 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should click on Review Details button.
+08:42:31.050 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should be on Review Details page.
+08:42:31.052 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should scroll down to continue button.
+08:42:33.080 [main] INFO  org.aol.tests.BX_NC_TC_007 - User should click on continue button.
+08:42:34.147 [main] INFO  org.aol.tests.BX_NC_TC_007 - Verification of Congratulations Page is Displayed.
+08:43:04.087 [main] INFO  org.aol.tests.BX_NC_TC_008 - **** Starting BX_NC_TC_008_Edit_Geo_Restriction_Test****
+08:43:04.087 [main] INFO  org.aol.tests.BX_NC_TC_008 - User should be on login page.
+08:43:04.088 [main] INFO  org.aol.tests.BX_NC_TC_008 - User should enter email id in email field.

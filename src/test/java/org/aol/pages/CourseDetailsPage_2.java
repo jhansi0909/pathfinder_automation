@@ -26,7 +26,7 @@ public class CourseDetailsPage_2 extends BasePage
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	public List<WebElement> listOfActions;
 	
-	@FindBy(xpath="//a[contains(@href,'https://qa-enroll.artofliving.org/ca-en/programs')]")
+	@FindBy(xpath="//a[contains(@href,'programs')]")
 	public WebElement registrationlink;
 	
 	/************************* Actions *************************/

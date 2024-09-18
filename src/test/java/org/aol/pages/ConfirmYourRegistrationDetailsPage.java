@@ -18,7 +18,7 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 
 	@FindBy(xpath="//p[text()='Confirm your Registration Details']")
 	public WebElement confirmYourRegistrationDetailsMsg;
-
+	
 	@FindBy(xpath="//button[@id=':r8e:-form-item']")
 	public WebElement regularRadioButton;
 	
@@ -69,6 +69,16 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 
 	@FindBy(xpath="//input[@name='repeaterCoursePlace']")
 	public WebElement courseTimeAndVenueField;
+	
+	@FindBy(xpath="//p[text()='Course fee']/following-sibling::p")
+	public WebElement courseFeeValue;
+	
+	@FindBy(xpath="//p[text()='Accommodation Fee']/following-sibling::p")
+	public WebElement accommodationFeeValue;
+	
+	@FindBy(xpath="//p[text()='Total Fee']/following-sibling::p")
+	public WebElement totalFeeValue;
+	
 
 	/************************* Actions *************************/
 
@@ -141,5 +151,17 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	public void selectAccomodationType(int index)
 	{
 		listOfAccomodationType.get(index).click();
+	}
+	public String getCourseFee() 
+	{
+		return courseFeeValue.getText().replace("$", "");
+	}
+	public String getAccommodationFee() 
+	{
+		return accommodationFeeValue.getText().replace("$","").replace(".00","");
+	}
+	public String getTotalFee() 
+	{
+		return totalFeeValue.getText().replace("$", "");
 	}
 }

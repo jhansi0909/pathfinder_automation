@@ -25,21 +25,21 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//button[@value='3']")
 	public WebElement checkboxSumeruMandap;
 
-	@FindBys(@FindBy(xpath="//button[@role='checkbox']")) 
+	@FindBys(@FindBy(xpath="//button[@role='radio']")) 
 	List<WebElement> listOfVenues;
 
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement exsitingVenueSaveButton;
-	
+
 	@FindBy(xpath="//div[contains(@class,'break-all')]")
 	WebElement selectedVenue;
-	
+
 	@FindBy(xpath="//button[@id='existing-venue']")
 	WebElement exsitingVenueRadioButton;
 
 	@FindBy(xpath="//div[contains(text(),'sumeru')]")
 	WebElement sumeruVenueHeading;
-	
+
 	@FindBy(xpath="//div[contains(text(),'Ajax')]")
 	WebElement ajaxVenueHeading;
 
@@ -57,7 +57,7 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="(//button[@role='combobox'])[1]")
 	WebElement selectStateButton;
-	
+
 	@FindBy(xpath="(//button[@role='combobox'])[1]")
 	WebElement selectStateButtonOnlinePgm;
 
@@ -66,7 +66,7 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="(//button[@role='combobox'])[2]")
 	WebElement selectCityButton;
-	
+
 	@FindBy(xpath="(//button[@role='combobox'])[2]")
 	WebElement selectCityButtonOnlinePgm;
 
@@ -75,10 +75,10 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="(//button[@role='combobox'])[3]")
 	WebElement selectLocalCenterButton;
-	
+
 	@FindBy(xpath="(//button[@role='combobox'])[3]")
 	WebElement selectLocalCenterButtonOnlinePgm;
-	
+
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfCenters;
 
@@ -87,7 +87,7 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//div[text()='Cranbrook']")
 	WebElement newVenueInfo;
-	
+
 	@FindBy(xpath="//button[@id='new-venue']")
 	WebElement newVenueRadioButton;
 
@@ -102,7 +102,7 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="(//button[@dir='ltr'])[1]")
 	WebElement selectTimeZoneButton;
-	
+
 	@FindBy(xpath="(//button[@dir='ltr'])[4]")
 	WebElement selectTimeZoneButtonOnlinePgm;
 
@@ -111,10 +111,10 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//button[contains(@class,'gap-2')]")
 	WebElement selectDateButton;
-	
+
 	@FindBy(xpath="//div[@class='text-[20px] capitalize']")
 	WebElement month;
-	
+
 	@FindBy(xpath="//div[@class='text-[12px] text-[#999999]']")
 	WebElement year;
 
@@ -123,16 +123,16 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBys(@FindBy(xpath="//button[@name='day']")) 
 	List<WebElement> listOfDates;
-	
+
 	@FindBy(xpath="//button[text()='Save']")
 	WebElement dateSaveButton;
-	
+
 	@FindBy(xpath="//div[@class='capitalize']")
 	WebElement selectedDate;
-	
+
 	@FindBy(xpath="//button[contains(@name,'start')]//div//div//div")
 	WebElement selectedStartTime;
-	
+
 	@FindBy(xpath="//button[contains(@name,'end')]//div//div//div")
 	WebElement selectedEndTime;
 
@@ -144,7 +144,7 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="//input[@name='schedules[0].start-minutes']")
 	WebElement startMinutesField;
-	
+
 	@FindBy(xpath="//button[@name='TimeSelector schedules[0].end']")
 	WebElement endTimeInspectorButton;
 
@@ -162,23 +162,23 @@ public class TimeAndVenuePage extends BasePage
 
 	@FindBy(xpath="(//button[text()='Delete'])[2]")
 	WebElement deleteSessionButton;
-	
+
 	@FindBy(xpath="//button[text()='Yes']")
 	WebElement deleteSessionConfirmationAsYes;
-	
+
 	@FindBy(xpath="//button[text()='No']")
 	WebElement deleteSessionConfirmationAsNo;
-	
+
 	@FindBy(xpath="//div[text()='Session']")
 	List<WebElement> listOfSessions;
-	
+
 	@FindBy(xpath="//input[@placeholder='URL']")
 	WebElement onlineURLField;
-	
+
 	@FindBy(xpath="//input[contains(@placeholder,'City')]")
 	WebElement searchField;
-	
-	
+
+
 
 	/************************* Actions *************************/
 
@@ -198,12 +198,16 @@ public class TimeAndVenuePage extends BasePage
 	{
 		checkboxSumeruMandap.click();
 	}
-	
+
 	public void selectVenue(int index)
 	{
-		if(listOfVenues.get(index).getAttribute("data-state").equals("unchecked")) 
+		if(listOfVenues.get(index).getAttribute("data-state").equals("checked")) 
 		{
-		listOfVenues.get(index).click();
+			listOfVenues.get(index+1).click();
+		}
+		else 
+		{
+			listOfVenues.get(index).click();
 		}
 	}
 	public void clickOnExistingVenueSaveButton()
@@ -253,17 +257,17 @@ public class TimeAndVenuePage extends BasePage
 			}
 		}
 	}
-	
+
 	public void selectState(int index)
 	{
 		listOfStates.get(index).click();
 	}
-	
+
 	public void selectCity(int index)
 	{
 		listOfCities.get(index).click();
 	}
-	
+
 	public void selectCenter(int index)
 	{
 		listOfCenters.get(index).click();
@@ -363,7 +367,7 @@ public class TimeAndVenuePage extends BasePage
 	{
 		nextMonthButton.click();
 	}
-	
+
 	public void selectMonthAndYear(int number)
 	{
 		int n = 0;
@@ -373,7 +377,7 @@ public class TimeAndVenuePage extends BasePage
 			n++;
 		}
 	}
-	
+
 
 	public void selectDate(String dateToSelect)
 	{
@@ -453,12 +457,12 @@ public class TimeAndVenuePage extends BasePage
 	{
 		onlineURLField.sendKeys(URL);
 	}
-	
+
 	public String selectedVenue()
 	{
 		return selectedVenue.getText();
 	}
-	
+
 	public String selectedDate()
 	{
 		return selectedDate.getText();

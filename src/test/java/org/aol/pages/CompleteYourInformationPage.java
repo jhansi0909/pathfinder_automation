@@ -1,11 +1,9 @@
 package org.aol.pages;
 
-import java.util.List;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.FindBys;
+import org.openqa.selenium.support.ui.Select;
 
 public class CompleteYourInformationPage extends BasePage
 {
@@ -34,18 +32,32 @@ public class CompleteYourInformationPage extends BasePage
 	@FindBy(xpath="//input[@name='phoneNumber']")
 	public WebElement phoneNumberField;
 	
-	@FindBy(xpath="//abbr[@title='How did you know about the course?']")
+	@FindBy(xpath="//button[@id=':rd:-form-item']")
 	public WebElement howDidYouKnowAboutTheCourseDropdownButton;
 	
-	@FindBy(xpath="//div[@id=':rd:-form-item']//button[@role='checkbox']")
-	public WebElement likeToReceiveUpdatesCheckbox;
+	@FindBy(xpath="//button[@id=':rd:-form-item']/parent::div/following-sibling::select")
+	public WebElement referanceSourcesDropdown;
 	
-	@FindBys(@FindBy(xpath="//div[@role='option']"))
-	public List<WebElement> listOfReferanceSources;
+	@FindBy(xpath="//button[@id=':rb:-form-item']")
+	public WebElement genderDropdownButton;
+	
+	@FindBy(xpath="//button[@id=':rb:-form-item']/parent::div/following-sibling::select")
+	public WebElement genderDropdown;
+	
+	@FindBy(xpath="//div[@id=':rf:-form-item']//button[@role='checkbox']")
+	public WebElement likeToReceiveUpdatesCheckbox;
 	
 	@FindBy(xpath="//button[text()='Continue']")
 	public WebElement continueButton;
 	
+	@FindBy(xpath="(//p[text()='Course Type']//span)[2]")
+	public WebElement courseTypeValue;
+	
+	@FindBy(xpath="(//p[text()='Venue']//span)[2]")
+	public WebElement venueValue;
+	
+	@FindBy(xpath="(//p[text()='Date & Time']//p//span)[2]")
+	public WebElement dateAndTimeValue;
 	
 	/************************* Actions *************************/
 
@@ -92,11 +104,30 @@ public class CompleteYourInformationPage extends BasePage
 		howDidYouKnowAboutTheCourseDropdownButton.click();
 	}
 	
-	public void selectRefferanceSource(int index)
+	public void ClickOnGenderDropdownButton()
 	{
-		listOfReferanceSources.get(index).click();
+		genderDropdownButton.click();
 	}
-	
+	public void selectReferanceSourace(int index)
+	{
+		Select select = new Select(referanceSourcesDropdown);
+		select.selectByIndex(index);
+	}
+	public void selectReferanceSourace(String value)
+	{
+		Select select = new Select(referanceSourcesDropdown);
+		select.selectByVisibleText(value);
+	}
+	public void selectGender(int index)
+	{
+		Select select = new Select(genderDropdown);
+		select.selectByIndex(index);
+	}
+	public void selectGender(String value)
+	{
+		Select select = new Select(genderDropdown);
+		select.selectByVisibleText(value);
+	}
 	public void ClickOnLikeReceiveUpdatesCheckBox()
 	{
 		likeToReceiveUpdatesCheckbox.click();
@@ -120,5 +151,18 @@ public class CompleteYourInformationPage extends BasePage
 	public String enteredPhoneNumber()
 	{
 		return phoneNumberField.getAttribute("value");
+	}
+	
+	public String getCourseType()
+	{
+		return courseTypeValue.getText();
+	}
+	public String getVenue() 
+	{
+		return venueValue.getText();
+	}
+	public String getDateAndTime()
+	{
+		return dateAndTimeValue.getText();
 	}
 }
