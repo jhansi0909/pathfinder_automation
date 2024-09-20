@@ -83,8 +83,10 @@ public class BX_NC_TC_003 extends BaseClass
 		TimeAndVenuePage timeAndVenuePage = new TimeAndVenuePage(driver);
 		timeAndVenuePage.clickOnViewAllButton();
 		
+		Thread.sleep(2000);
 		logger.info("User should click on Sumeru Mandap checkBox.");
 		timeAndVenuePage.selectVenue(0);
+		Thread.sleep(1000);
 		
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();

@@ -120,9 +120,10 @@ public class BX_NC_TC_005 extends BaseClass
 		timeAndVenuePage.selectCenter(0);
 		
 		logger.info("User should click on New Venue Save button.");
-		Thread.sleep(1000);
+		Thread.sleep(2000);
 		timeAndVenuePage.clickOnNewVenueSaveButton();
 		
+		Thread.sleep(2000);
 		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
 		timeAndVenuePage.selectMonthAndYear(randomNumber());

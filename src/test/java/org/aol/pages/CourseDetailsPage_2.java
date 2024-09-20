@@ -29,6 +29,9 @@ public class CourseDetailsPage_2 extends BasePage
 	@FindBy(xpath="//a[contains(@href,'programs')]")
 	public WebElement registrationlink;
 	
+	@FindBy(xpath="//div[text()='Course Accounting Form']/parent::button")
+	public WebElement courseAccountingFormButton;
+	
 	/************************* Actions *************************/
 	
 	public void selectAction(int index)
@@ -65,5 +68,9 @@ public class CourseDetailsPage_2 extends BasePage
 	public void clickOnRegistrationLink()
 	{
 		registrationlink.click();
+	}
+	public void clickOnCourseAccountingFormButton()
+	{
+		courseAccountingFormButton.click();
 	}
 }

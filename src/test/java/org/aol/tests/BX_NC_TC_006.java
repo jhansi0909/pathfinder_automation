@@ -115,7 +115,9 @@ public class BX_NC_TC_006 extends BaseClass
 		timeAndVenuePage.clickOnViewAllButton();
 		
 		logger.info("User should select venue");
+		Thread.sleep(2000);
 		timeAndVenuePage.selectVenue(0);
+		Thread.sleep(1000);
 		
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();

@@ -183,6 +183,9 @@ public class FindCoursePage extends BasePage
 
 	@FindBy(xpath = "//p[text()='CAC00006']")
 	public WebElement seacrhFilteredData;
+	
+	@FindBy(xpath = "//div[@id='findCourse-revenue']")
+	public List<WebElement> listOfRevenues;
 
 	/************************* Actions *************************/
 
@@ -399,7 +402,8 @@ public class FindCoursePage extends BasePage
 	{
 		clickOnCoursetype.click();
 	}	
-	public boolean searchCourseTypeIsPresentInCourseTypeDropdown(String expectedCourseType) {
+	public boolean searchCourseTypeIsPresentInCourseTypeDropdown(String expectedCourseType) 
+	{
 		for (WebElement courseType : listOfCourseTypesInDropdown) {
 			if (courseType.getText().equals(expectedCourseType)) {
 				System.out.println("course type is found: " + courseType.getText());
@@ -416,14 +420,17 @@ public class FindCoursePage extends BasePage
 		SearchInputField.sendKeys(courseType);
 		System.out.println("The state text in the <p> element is: " + courseType);	
 	}
-	public boolean excepctedCoursesTypesFilteredData(String coursetype) {
-		for (WebElement courseTypes : listOfSelectedCourseTypes) {
+	public boolean excepctedCoursesTypesFilteredData(String coursetype) 
+	{
+		for (WebElement courseTypes : listOfSelectedCourseTypes) 
+		{
 			String actualCourseType = courseTypes.getText().trim();
 			if (actualCourseType.equals(coursetype) && courseTypes.isDisplayed()) {
 				System.out.println("Matching course type found " + actualCourseType);
 				return true;
 			}
-			else{
+			else
+			{
 				System.out.println("Expected course type '" + coursetype + "' but found '" + actualCourseType + "'");
 				return false;
 			}
@@ -461,7 +468,8 @@ public class FindCoursePage extends BasePage
 		return false;
 	}
 	// Method to dynamically click on the course status button based on the status text
-	public void clickOnCourseStatusButton(String status) {
+	public void clickOnCourseStatusButton(String status) 
+	{
 		WebElement statusButton = driver.findElement(By.xpath("//button[contains(text(),'" + status + "')]"));
 		statusButton.click();
 	}
@@ -878,6 +886,47 @@ public class FindCoursePage extends BasePage
 			System.out.println("Expected Non-Residential Course but found Residential" );
 			return false;  // Fail the test case
 		}
+	}
+	
+	/*public void clickOnCourseID() 
+	{
+		boolean status = false;
+		for (WebElement revenue : listOfRevenues) 
+		{
+			if (revenue.getText()!="0.00")
+			{
+				System.out.println(revenue.getText());
+				
+				
+			}
+		}
+		for (WebElement courseID : listOfCourseIdsOption) 
+		{
+			System.out.println(courseID.getText());
+			courseID.click();
+			break;
+		}
+	}*/
+	
+	public void clickOnCourseID() throws InterruptedException 
+	{
+	    // Assuming both lists (listOfRevenues and listOfCourseIdsOption) are of equal size
+	    for (int i = 0; i < listOfRevenues.size(); i++)
+	    {
+	        WebElement revenue = listOfRevenues.get(i);
+	        
+	        if (!revenue.getText().equals("0.00"))
+	        {
+	            System.out.println("Revenue: " + revenue.getText());
+	            // Get the corresponding course ID for the revenue
+	            WebElement courseID = listOfCourseIdsOption.get(i);
+	            System.out.println("Course ID: " + courseID.getText());
+	            Thread.sleep(2000);
+	            // Click the course ID since the revenue is not zero
+	            courseID.click();  
+	            break;
+	        }
+	    }
 	}
 
 }

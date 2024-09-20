@@ -56,13 +56,13 @@ public class CourseDetailsPage extends BasePage
 	@FindBy(xpath="//input[@placeholder='Search']") 
 	WebElement assistantTeacherFiled;
 	
-	@FindBy(xpath="(//button[text()='Add'])[1]")
+	@FindBy(xpath="//div[@id='step-2-teacher-dropdown']//div[contains(@class,'relative flex ')]")
 	public WebElement TeacherAddBtn;
 	
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfTeachers;
 
-	@FindBy(xpath="(//button[text()='Add'])[1]") 
+	@FindBy(xpath="//div[@id='step-2-assistant-teacher-dropdown']//div[contains(@class,'relative flex ')]") 
 	WebElement addAssistantTeacherBtn;
 
 	@FindBys(@FindBy(xpath="//div[contains(@class,'truncate font')]")) 
@@ -373,5 +373,4 @@ public class CourseDetailsPage extends BasePage
 	{
 		return teacherFieldDisabled.getAttribute("disabled value");
 	}
-	
 }

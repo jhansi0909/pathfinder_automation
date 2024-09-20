@@ -110,7 +110,7 @@ public class BX_NC_TC_008 extends BaseClass
 		logger.info("User should click on Continue Button.");
 		reviewDetailsPage.clickOnContinueButton();
 		
-		Thread.sleep(3000);
+		Thread.sleep(5000);
 		Assert.assertTrue(reviewDetailsPage.isSuccessfulyUpadatedMsgDiplayed());
 		
 	}

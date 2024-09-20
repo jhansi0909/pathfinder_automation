@@ -326,8 +326,10 @@ public class BX_NC_TC_001 extends BaseClass
 		logger.info("User should click on View All button.");
 		timeAndVenuePage.clickOnViewAllButton();
 
+		Thread.sleep(2000);
 		logger.info("User should select venue");
 		timeAndVenuePage.selectVenue(0);
+		Thread.sleep(1000);
 
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();
@@ -426,7 +428,7 @@ public class BX_NC_TC_001 extends BaseClass
 	}
 
 	@Test(dependsOnMethods= {"verifyNextButtonOnTimesAndVenuePage"}, priority=21, groups = {"regression"})
-	public void verifyNextButtonOnFeesPage()
+	public void verifyNextButtonOnFeesPage() throws InterruptedException
 	{
 		logger.info("****Starting BX_NC_TC_021_Next_Button_Test****");
 
@@ -436,11 +438,13 @@ public class BX_NC_TC_001 extends BaseClass
 		logger.info("User should click on next button.");
 		timeAndVenuePage.clickOnNextBtn();
 
+		Thread.sleep(1000);
 		logger.info("User should be on fees page.");
 		FeesPage feesPage = new FeesPage(driver);
 		Actions action = new Actions(driver);
 		action.sendKeys(Keys.PAGE_DOWN).perform();
 
+		Thread.sleep(1000);
 		logger.info("User should click on next button.");
 		feesPage.clickOnNextBtn();
 

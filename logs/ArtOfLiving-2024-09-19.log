@@ -1,0 +1,499 @@
+08:58:56.741 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:58:56.747 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:58:56.747 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:58:56.748 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:58:56.771 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:58:56.772 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:58:56.786 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:58:56.788 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:58:56.789 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:58:56.789 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:58:56.791 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:58:56.791 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:58:56.791 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:58:56.791 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:58:56.792 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:58:56.793 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:58:56.793 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:58:56.794 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:58:56.794 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:58:56.795 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should Select Gender.
+08:58:57.946 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should Select Referance Source.
+08:58:59.045 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should click On Like To Receive Update CheckBox.
+08:59:00.162 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should click On Continue Button.
+08:59:02.445 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on confirm your registration details page.
+08:59:02.484 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of confirm your registration details page is displayed.
+08:59:03.528 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click On student radio Button.
+08:59:05.629 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter Student ID.
+08:59:06.747 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter issuing autharity.
+08:59:06.851 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click On choose your accomodation type dropdown.
+08:59:06.946 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should select accomodation type.
+08:59:07.015 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of Fees.
+08:59:07.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:07.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:07.055 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:07.055 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:08.130 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on health declaration checkBox
+08:59:08.171 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on privacy policy checkBox
+08:59:09.229 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on continue button.
+08:59:11.314 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on complete your payment page.
+08:59:12.023 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of complete your payment page is displayed.
+08:59:20.095 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter card number.
+08:59:20.227 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter expiry date.
+08:59:20.319 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter CVC code.
+08:59:20.400 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should select country.
+08:59:23.634 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on Pay button.
+08:59:28.696 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on Thank You Page.
+08:59:30.266 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of thank you page is displayed.
+08:59:30.302 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.302 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.319 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.320 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.320 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.321 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.321 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.321 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.321 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.322 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.322 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.323 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.323 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.323 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.323 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.362 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.364 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.365 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.365 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.366 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.366 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.366 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.366 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.367 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.368 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.368 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.368 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.368 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.372 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.373 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.389 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.391 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.392 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.392 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.393 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.393 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.394 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.394 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.395 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.397 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.397 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.397 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.397 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.427 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.427 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.448 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.449 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.450 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.450 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.451 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.451 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.452 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.452 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.452 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.453 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.453 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.453 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.453 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.457 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.458 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.477 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.479 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.480 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.480 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.480 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.481 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.481 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.481 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.481 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.482 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.483 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.483 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.483 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.536 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.537 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.537 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.537 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.538 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.538 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.538 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.538 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.539 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.539 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.539 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.540 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.540 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.542 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.543 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.561 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.563 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+08:59:30.594 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+08:59:30.594 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+08:59:30.613 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+08:59:30.614 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+08:59:30.614 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+08:59:30.614 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+08:59:30.615 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+08:59:30.615 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+08:59:30.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+08:59:30.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+08:59:30.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+08:59:30.617 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+08:59:30.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+08:59:30.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+08:59:30.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+10:20:47.322 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:20:47.322 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:20:47.333 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:20:53.707 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:20:53.788 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:20:54.790 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:21:02.749 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+10:21:02.831 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+10:21:02.911 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+10:21:05.051 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+10:21:06.153 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+10:21:06.233 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+10:21:06.314 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+10:21:06.319 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+10:21:06.472 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+10:21:06.604 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+10:21:06.671 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+10:22:01.091 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:22:01.093 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:22:01.107 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:22:06.905 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:22:06.986 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:22:07.758 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:23:09.341 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:23:09.343 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:23:09.359 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:23:12.303 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:23:12.387 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:23:13.118 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:23:20.777 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+10:23:20.866 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+10:23:20.927 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+10:23:23.801 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+10:23:24.880 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+10:23:24.961 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+10:23:25.029 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+10:23:25.033 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+10:23:25.184 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+10:23:25.328 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+10:23:25.397 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+10:25:26.169 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:25:26.172 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:25:26.184 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:25:32.189 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:25:32.272 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:25:33.247 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:25:40.864 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+10:25:40.948 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+10:25:41.024 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+10:25:43.776 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+10:25:44.852 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+10:25:44.945 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+10:25:45.012 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+10:25:45.018 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+10:25:46.190 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+10:25:46.246 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+10:25:47.302 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+10:28:47.196 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:28:47.199 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:28:47.218 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:28:49.420 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:28:49.519 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:28:50.245 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:28:57.129 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+10:28:57.224 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+10:28:57.294 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+10:28:59.303 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+10:29:00.382 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+10:29:00.475 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+10:29:00.613 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+10:29:00.618 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+10:29:02.658 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+10:29:02.709 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+10:29:03.778 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+10:29:03.979 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+10:44:31.642 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+10:44:31.646 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+10:44:31.660 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+10:44:33.903 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+10:44:34.003 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+10:44:35.120 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+10:44:43.623 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+10:44:43.702 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+10:44:43.792 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+10:44:45.874 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+10:44:46.961 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+10:44:47.031 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+10:44:47.096 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+10:44:47.102 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+10:44:48.234 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+10:44:48.302 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+10:44:49.357 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+10:44:50.563 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:02:47.785 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:02:47.789 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:02:47.806 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:04:42.121 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:04:42.125 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:04:42.141 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:04:47.629 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:04:47.726 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:04:48.896 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:04:57.800 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:04:57.903 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:04:57.997 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:05:00.176 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:05:01.250 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:05:01.347 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:05:01.420 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:05:01.428 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:05:02.575 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:05:02.641 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:05:03.711 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:05:04.932 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:06:50.969 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:06:50.972 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:06:50.988 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:06:53.780 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:06:53.878 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:06:55.001 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:07:03.493 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:07:03.620 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:07:03.740 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:07:06.142 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:07:07.236 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:07:07.317 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:07:07.430 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:07:07.442 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:07:08.606 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:07:08.689 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:07:09.763 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:07:11.008 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:12:44.630 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:12:44.633 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:12:44.648 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:12:45.668 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:12:45.758 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:12:46.894 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:12:54.353 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:12:54.521 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:12:54.650 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:12:56.784 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:12:57.904 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:12:57.982 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:12:58.054 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:12:58.059 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:12:59.213 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:12:59.410 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:13:00.474 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:13:01.780 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:18:02.252 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:18:02.257 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:18:02.274 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:18:04.413 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:18:04.504 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:18:05.347 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:18:13.239 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:18:13.425 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:18:13.536 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:18:16.080 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:18:17.165 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:18:17.245 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:18:17.322 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:18:17.328 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:18:18.487 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:18:18.556 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:18:19.621 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:18:20.907 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:19:32.736 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:19:32.740 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:19:32.759 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:19:35.576 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:19:35.691 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:19:36.484 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:19:44.053 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:19:44.136 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:19:44.216 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:19:46.385 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:19:47.585 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:19:47.745 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:19:47.814 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:19:47.821 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:19:49.899 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:19:49.972 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:19:51.037 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:19:52.258 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:21:05.275 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:21:05.282 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:21:05.302 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:21:07.741 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:21:07.854 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:21:08.790 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:21:16.338 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:21:16.432 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:21:16.502 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:21:18.616 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:21:19.691 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:21:19.769 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:21:19.844 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:21:19.850 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:21:21.008 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:21:21.070 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:21:22.144 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:21:27.487 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+11:24:18.631 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+11:24:18.633 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+11:24:18.646 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+11:24:21.199 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+11:24:21.288 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+11:24:22.227 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+11:24:30.380 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+11:24:30.465 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+11:24:30.534 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+11:24:32.567 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+11:24:33.677 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+11:24:33.748 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+11:24:33.812 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+11:24:33.818 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+11:24:34.958 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+11:24:35.017 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+11:24:36.085 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+11:24:41.300 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+13:08:49.885 [main] INFO  org.aol.tests.BX_NC_TC_012 - **** Starting BX_NC_TC_012_CAF_Submission_Test****
+13:08:49.887 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on login page.
+13:08:49.901 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter email id in email field.
+13:08:52.969 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter password in password field.
+13:08:53.087 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on login button.
+13:08:54.459 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Home Page.
+13:09:03.486 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on profile button.
+13:09:03.558 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on select role Button.
+13:09:03.625 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should select role as Super Admin.
+13:09:05.530 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on My profile button.
+13:09:06.624 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on courses link.
+13:09:06.728 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on find course link.
+13:09:06.795 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on Basic Details Page.
+13:09:06.801 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on all filter button.
+13:09:07.929 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on completed courses status button.
+13:09:07.998 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on not submitted courses accounting status button.
+13:09:09.079 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should click on apply button.
+13:09:14.307 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should enter course id in search by course id field.
+13:09:21.444 [main] INFO  org.aol.tests.BX_NC_TC_012 - User should be on course details page.
+13:46:32.321 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_LF_TC_001_Login_Test  ****
+13:46:32.321 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on login page.
+13:46:32.344 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should enter email id in email field.
+13:46:39.776 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should enter password in password field.
+13:46:39.871 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on login button.
+13:46:41.147 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Home Page.
+13:46:48.658 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verifaction of visibility of home page
+13:46:48.701 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_002_Teaching_This_Course_Radio_Button_Test  ****
+13:46:48.701 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Home Page.
+13:46:48.705 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on courses link.
+13:46:48.779 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on new course link.
+13:46:48.844 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:50.976 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of teaching this course radio button.
+13:46:51.586 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_003_Co-Teaching_This_Course_Radio_Button_Test  ****
+13:46:51.587 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:51.587 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of co-teaching this course radio button.
+13:46:51.775 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_004_Organizing_This_Course_Radio_Button_Test  ****
+13:46:51.775 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:51.775 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of organizing this course radio button.
+13:46:51.904 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_005_Next_Button_Test  ****
+13:46:51.904 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:51.905 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on teaching this course radio button.
+13:46:51.964 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should select the organization.
+13:46:52.111 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should scroll down to next button.
+13:46:52.126 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on the next button.
+13:46:52.258 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of next button on Basic Details Page.
+13:46:52.293 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_006_Previous_Button_Test****
+13:46:52.293 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:46:52.293 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on Previous button.
+13:46:52.397 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:52.423 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Previous button on course details page.
+13:46:52.440 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_007_Course_Type_DropDown_Test  ****
+13:46:52.440 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Basic Details Page.
+13:46:52.440 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should scroll down to next button.
+13:46:52.459 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on the next button.
+13:46:52.543 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:46:52.543 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on the next button.
+13:46:52.670 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of course type is required field.
+13:46:52.692 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_008_Disabled_Teacher_Field_Test****
+13:46:52.692 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:46:52.692 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should select course type.
+13:46:53.108 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of add teacher field is disabled.
+13:46:53.143 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_009_Assitant_Teacher_Field_Test****
+13:46:53.143 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:46:53.143 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should select course type.
+13:46:53.226 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of add assistant teacher field.
+13:47:13.398 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_010_Max_Capacity_Field_Test****
+13:47:13.399 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:13.403 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should enter max Capcity.
+13:47:13.493 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Max Capacity Filed.
+13:47:13.550 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_011_Public_Visibility_Test****
+13:47:13.550 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:13.551 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Public radio button.
+13:47:13.576 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_012_Private_Visibility_Test****
+13:47:13.576 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:13.577 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on Private radio button.
+13:47:13.627 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Private radio button.
+13:47:13.651 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_013_Next_Button_Test****
+13:47:13.652 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:13.653 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on Next button.
+13:47:13.765 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Next button on course details page.
+13:47:14.524 [main] INFO  org.aol.tests.BX_NC_TC_001 - ****Starting BX_NC_TC_014_Previous_Button_Test****
+13:47:14.539 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times And Venue Page.
+13:47:14.539 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on previous button.
+13:47:14.618 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:14.620 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification of Course Details Page Displayed
+13:47:14.648 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_015_Venue_Is_Required_Field_Test****
+13:47:14.648 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Course Details Page.
+13:47:14.649 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on Next button.
+13:47:14.764 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times and Venue page.
+13:47:14.764 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on Next button.
+13:47:14.819 [main] INFO  org.aol.tests.BX_NC_TC_001 - Verification venue is required field error massage.
+13:47:14.841 [main] INFO  org.aol.tests.BX_NC_TC_001 - **** Starting BX_NC_TC_016_Existing_Venue_Selection_Test****
+13:47:14.841 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times And Venue Page.
+13:47:14.842 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on View All button.
+13:47:14.930 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should select venue
+13:47:15.193 [main] INFO  org.aol.tests.BX_NC_TC_001 - ****Starting BX_NC_TC_017_Add_Session_Test****
+13:47:15.193 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times And Venue Page.
+13:47:15.193 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should select Date.
+13:47:16.395 [main] INFO  org.aol.tests.BX_NC_TC_001 - ****Starting BX_NC_TC_018_Delete_Session_Test****
+13:47:16.395 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times And Venue Page.
+13:47:16.395 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should delete added session.
+13:47:36.531 [main] INFO  org.aol.tests.BX_NC_TC_001 - ****Starting BX_NC_TC_019_Fees_Page_Displayed_Test****
+13:47:36.531 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should be on Times And Venue Page.
+13:47:36.531 [main] INFO  org.aol.tests.BX_NC_TC_001 - User should click on next button.
+13:47:46.493 [main] INFO  org.aol.tests.BX_NC_TC_002 - **** Starting BX_NC_TC_002_Co-Teaching_Required_2_Teachers_Test  ****
+13:47:46.493 [main] INFO  org.aol.tests.BX_NC_TC_002 - User should be on login page.
+13:47:46.493 [main] INFO  org.aol.tests.BX_NC_TC_002 - User should enter email id in email field.
+13:47:50.843 [main] INFO  org.aol.tests.BX_NC_TC_002 - User should enter password in password field.
+13:47:50.932 [main] INFO  org.aol.tests.BX_NC_TC_002 - User should click on login button.
+13:47:51.689 [main] INFO  org.aol.tests.BX_NC_TC_002 - User should be on Home Page.

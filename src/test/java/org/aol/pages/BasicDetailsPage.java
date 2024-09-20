@@ -51,9 +51,6 @@ public class BasicDetailsPage extends BasePage
 	@FindBy(xpath="//div[contains(text(),'Art de Vivre - Canada')]") 
 	public WebElement CentralInternational;
 	
-	@FindBy(xpath="//button[text()='Add']") 
-	WebElement programOrgnizerAddBtn;
-	
 	@FindBy(xpath="//button[text()='Next']") 
 	public WebElement nextBtn;
 	
@@ -84,11 +81,6 @@ public class BasicDetailsPage extends BasePage
 	public void clickOnCentralInternational()
 	{
 		CentralInternational.click();
-	}
-	
-	public void clickOnprogramOrgnizerAddBtn()
-	{
-		programOrgnizerAddBtn.click();
 	}
 	
 	public void clickOnNextBtn()

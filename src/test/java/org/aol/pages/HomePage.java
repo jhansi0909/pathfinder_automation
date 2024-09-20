@@ -16,8 +16,6 @@ public class HomePage extends BasePage
 	
 	/************************* Elements *************************/
 
-	@FindBy(xpath="//button[text()='Hello']") 
-	WebElement helloBtn;
 	
 	@FindBy(xpath="//span[contains(@class,'flex h-full')]") 
 	WebElement profileButton;
@@ -51,11 +49,6 @@ public class HomePage extends BasePage
 	public void clickOnEmptySpace()
 	{
 		emptySpace.click();
-	} 
-	
-	public void clickOnHelloBtn()
-	{
-		helloBtn.click();
 	} 
 	
 	public void clickOnProfileButton()

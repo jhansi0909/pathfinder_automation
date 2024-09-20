@@ -99,7 +99,7 @@ public class BX_NC_TC_007 extends BaseClass
 		timeAndVenuePage.clickOnViewAllButton();
 		
 		logger.info("User should select venue");
-		Thread.sleep(1000);
+		Thread.sleep(2000);
 		timeAndVenuePage.selectVenue(0);
 		Thread.sleep(1000);
 		

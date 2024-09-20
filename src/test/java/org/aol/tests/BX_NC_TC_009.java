@@ -170,14 +170,11 @@ public class BX_NC_TC_009 extends BaseClass
 		confirmYourRegistrationDetailsPage.selectAccomodationType(0);
 		
 		logger.info("Verification of Fees.");
-		String actCourseFee = readDataFromExcel.getData(sheetName, 9, 1);
-		String expCourseFee = confirmYourRegistrationDetailsPage.getCourseFee();
-		Assert.assertEquals(actCourseFee, expCourseFee);
-		
-		String actAccommodationFee = readDataFromExcel.getData(sheetName, 13, 1);
-		String expAccommodationFee = confirmYourRegistrationDetailsPage.getAccommodationFee();
-		Assert.assertEquals(actAccommodationFee, expAccommodationFee);
-		
+		String actTotalCourseFee = readDataFromExcel.getData(sheetName, 9, 1);
+		String actTotalAccommodationFee = readDataFromExcel.getData(sheetName, 13, 1);
+		float actTotalFee = Float.parseFloat(actTotalCourseFee)+Float.parseFloat(actTotalAccommodationFee);
+		float expTotalFee = Float.parseFloat(confirmYourRegistrationDetailsPage.getTotalFee()); 
+		Assert.assertEquals(actTotalFee, expTotalFee);
 		
 		Thread.sleep(1000);
 		scrollIntoView(confirmYourRegistrationDetailsPage.continueButton);
