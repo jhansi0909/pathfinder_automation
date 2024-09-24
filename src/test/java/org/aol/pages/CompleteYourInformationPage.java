@@ -35,7 +35,7 @@ public class CompleteYourInformationPage extends BasePage
 	@FindBy(xpath="//button[@id=':rd:-form-item']")
 	public WebElement howDidYouKnowAboutTheCourseDropdownButton;
 	
-	@FindBy(xpath="//button[@id=':rd:-form-item']/parent::div/following-sibling::select")
+	@FindBy(xpath="//button[@id=':rf:-form-item']/parent::div/following-sibling::select")
 	public WebElement referanceSourcesDropdown;
 	
 	@FindBy(xpath="//button[@id=':rb:-form-item']")
@@ -44,7 +44,7 @@ public class CompleteYourInformationPage extends BasePage
 	@FindBy(xpath="//button[@id=':rb:-form-item']/parent::div/following-sibling::select")
 	public WebElement genderDropdown;
 	
-	@FindBy(xpath="//div[@id=':rf:-form-item']//button[@role='checkbox']")
+	@FindBy(xpath="//div[@id=':rh:-form-item']//button[@role='checkbox']")
 	public WebElement likeToReceiveUpdatesCheckbox;
 	
 	@FindBy(xpath="//button[text()='Continue']")

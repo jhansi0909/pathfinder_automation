@@ -110,31 +110,38 @@ public class BX_NC_TC_007 extends BaseClass
 		enterDataInToExcel.enterData(sheetName, 5, 0, "Selected Venue");
 		enterDataInToExcel.enterData(sheetName, 5, 1, timeAndVenuePage.selectedVenue());
 		System.out.println(timeAndVenuePage.selectedVenue());
-
+		
+		Thread.sleep(1000);
 		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
 		timeAndVenuePage.selectMonthAndYear(randomNumber());
 		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
+		Thread.sleep(1000);
 		enterDataInToExcel.enterData(sheetName, 6, 0, "Selected Date");
 		enterDataInToExcel.enterData(sheetName, 6, 1, timeAndVenuePage.selectedDate());
 		
+		Thread.sleep(1000);
 		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
 		timeAndVenuePage.enterStartHour(randomHour());
 		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
+		Thread.sleep(1000);
 		enterDataInToExcel.enterData(sheetName, 7, 0, "Selected Start Time");
 		enterDataInToExcel.enterData(sheetName, 7, 1, timeAndVenuePage.selectedStartTime());
 		
+		Thread.sleep(1000);
 		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
 		timeAndVenuePage.enterEndHour(randomHour());
 		timeAndVenuePage.enterEndMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("PM");
+		Thread.sleep(1000);
 		enterDataInToExcel.enterData(sheetName, 8, 0, "Selected End Time");
 		enterDataInToExcel.enterData(sheetName, 8, 1, timeAndVenuePage.selectedEndTime());
 		
+		Thread.sleep(1000);
 		logger.info("User should click on next button.");
 		timeAndVenuePage.clickOnNextBtn();
 		

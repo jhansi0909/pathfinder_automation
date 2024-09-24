@@ -19,7 +19,7 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	@FindBy(xpath="//p[text()='Confirm your Registration Details']")
 	public WebElement confirmYourRegistrationDetailsMsg;
 	
-	@FindBy(xpath="//button[@id=':r8e:-form-item']")
+	@FindBy(xpath="//button[@value='4636']")
 	public WebElement regularRadioButton;
 	
 	@FindBy(xpath="//p[text()='Regular']")
@@ -31,10 +31,10 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	@FindBy(xpath="//p[text()='Student']")
 	public WebElement studentFeeText;
 
-	@FindBy(xpath="//button[@id=':r8g:-form-item']")
+	@FindBy(xpath="//button[@value='4637']")
 	public WebElement studentRadioButton;
 
-	@FindBy(xpath="//button[@id=':r8i:-form-item']")
+	@FindBy(xpath="//button[@value='4638']")
 	public WebElement repeaterRadioButton;
 
 	@FindBy(xpath="//div[contains(text(),'Choose')]/parent::button")
@@ -46,10 +46,10 @@ public class ConfirmYourRegistrationDetailsPage extends BasePage
 	@FindBy(xpath="//input[@placeholder='Discount code ']")
 	public WebElement discountCodeField;
 
-	@FindBy(xpath="//button[@id=':r8l:-form-item']")
+	@FindBy(xpath="(//button[@value='on'])[1]")
 	public WebElement healthDeclarationCheckbox;
 
-	@FindBy(xpath="//button[@id=':r8m:-form-item']")
+	@FindBy(xpath="(//button[@value='on'])[2]")
 	public WebElement privacyPoclicyCheckbox;
 
 	@FindBy(xpath="//button[text()='Continue']")

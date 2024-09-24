@@ -8,6 +8,33 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
+      <class name="org.aol.tests.BX_EC_TC_301">
+        <methods>
+          <include name="verifyeditCoursePage"/>
+          <include name="setUp1"/>
+          <include name="tearDown2"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_EC_TC_301 -->
+      <class name="org.aol.tests.BX_NC_TC_011">
+        <methods>
+          <include name="setUp1"/>
+          <include name="verifyRXRegistrationOfStudentParticipant"/>
+          <include name="tearDown2"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_011 -->
+      <class name="org.aol.tests.BX_NC_TC_009">
+        <methods>
+          <include name="setUp1"/>
+          <include name="verifyRXRegistrationOfRegularParticipant"/>
+          <include name="tearDown2"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.tests.BX_NC_TC_009 -->
       <class name="org.aol.tests.BX_NC_TC_010">
         <methods>
           <include name="setUp1"/>

@@ -20,8 +20,9 @@
 			<class name="org.aol.tests.BX_NC_TC_009" />
 			<class name="org.aol.tests.BX_NC_TC_010" />
 			<class name="org.aol.tests.BX_NC_TC_011" />
-			<!--<class name="org.aol.tests.BX_FC_TC_201" />
-			<class name="org.aol.tests.BX_NC_TC_012" />-->
+			<class name="org.aol.tests.BX_EC_TC_301" />
+			<!--<class name="org.aol.tests.BX_FC_TC_201" />-->
+			<!--<class name="org.aol.tests.BX_NC_TC_012" />-->
 		</classes>
 	</test>
 	<!--<test name="edgetest">

@@ -91,24 +91,28 @@ public class BX_NC_TC_003 extends BaseClass
 		logger.info("User should click on Existing Venue Save button.");
 		timeAndVenuePage.clickOnExistingVenueSaveButton();
 
+		Thread.sleep(1000);
 		logger.info("User should select Date.");
 		timeAndVenuePage.clickOnSelectDateButton();
 		timeAndVenuePage.selectMonthAndYear(randomNumber());
 		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
 		
+		Thread.sleep(1000);
 		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
 		timeAndVenuePage.enterStartHour(randomHour());
 		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
 		
+		Thread.sleep(1000);
 		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
 		timeAndVenuePage.enterEndHour(randomHour());
 		timeAndVenuePage.enterEndMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("PM");
 		
+		Thread.sleep(1000);
 		logger.info("User should add one more session.");
 		timeAndVenuePage.clickOnAddSessionButton();
 		

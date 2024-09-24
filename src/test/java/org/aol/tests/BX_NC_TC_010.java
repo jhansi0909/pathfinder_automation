@@ -175,6 +175,7 @@ public class BX_NC_TC_010 extends BaseClass
 		logger.info("User should select accomodation type.");
 		confirmYourRegistrationDetailsPage.selectAccomodationType(0);
 		
+		Thread.sleep(1000);
 		logger.info("Verification of Fees.");
 		String actTotalCourseFee = readDataFromExcel.getData(sheetName, 11, 1);
 		String actTotalAccommodationFee = readDataFromExcel.getData(sheetName, 13, 1);
@@ -182,7 +183,7 @@ public class BX_NC_TC_010 extends BaseClass
 		float expTotalFee = Float.parseFloat(confirmYourRegistrationDetailsPage.getTotalFee()); 
 		Assert.assertEquals(actTotalFee, expTotalFee);
 		
-		Thread.sleep(1000);
+		Thread.sleep(2000);
 		scrollIntoView(confirmYourRegistrationDetailsPage.continueButton);
 		logger.info("User should click on health declaration checkBox");
 		confirmYourRegistrationDetailsPage.ClickOnHealthDeclarationCheckbox();

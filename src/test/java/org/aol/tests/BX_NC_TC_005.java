@@ -130,12 +130,14 @@ public class BX_NC_TC_005 extends BaseClass
 		timeAndVenuePage.selectDate(randomDate());
 		timeAndVenuePage.clickOnDateSaveButton();
 		
+		Thread.sleep(1000);
 		logger.info("User should enter Start Time.");
 		timeAndVenuePage.clickOnStartTimeInspectorButton();
 		timeAndVenuePage.enterStartHour(randomHour());
 		timeAndVenuePage.enterStartMinutes(randomMinute());
 		timeAndVenuePage.selectAMOrPM("AM");
 		
+		Thread.sleep(1000);
 		logger.info("User should enter End Time.");
 		timeAndVenuePage.clickOnEndTimeInspectorButton();
 		timeAndVenuePage.enterEndHour(randomHour());

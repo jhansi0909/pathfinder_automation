@@ -96,13 +96,15 @@ public class BX_NC_TC_008 extends BaseClass
 		logger.info("User should click on course details edit box.");
 		reviewDetailsPage.selectRequiredEditBox(1);
 		
-		Thread.sleep(3000);
+		Thread.sleep(2000);
 		logger.info("User should click on Geo Restriction No Button.");
 		reviewDetailsPage.clickOnGeoRestrictionNoButton();
 		
+		Thread.sleep(1000);
 		logger.info("User should click on Save Button.");
 		reviewDetailsPage.clickOSaveButton();
 		
+		Thread.sleep(1000);
 		logger.info("User should scroll down to continue button.");
 		scrollIntoView(reviewDetailsPage.continueButton);
 		

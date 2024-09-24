@@ -17,7 +17,7 @@ public class CourseDetailsPage_2 extends BasePage
 
 	/************************* Elements *************************/
 
-	@FindBy(xpath="//div[contains(@class,'text-[32px]')]") 
+	@FindBy(xpath="//div[contains(@class,'text-[33px]')]") 
 	public WebElement courseDetailsHeading;
 	
 	@FindBy(xpath="//span[text()='Actions']/parent::button") 
