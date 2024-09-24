@@ -1,324 +1,63 @@
-17:42:58.751 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:42:58.758 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:42:58.758 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:42:58.759 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:42:58.759 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:42:58.759 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:42:58.760 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:42:58.760 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:42:58.761 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:42:58.762 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:42:58.762 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:42:58.762 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:42:58.762 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:42:58.784 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:42:58.784 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:42:58.801 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:42:58.803 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:42:58.804 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:42:58.804 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:42:58.805 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:42:58.805 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:42:58.805 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:42:58.805 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:42:58.805 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:42:58.806 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:42:58.806 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:42:58.807 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:42:58.807 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:42:58.808 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should enter LastName Name.
-17:42:59.204 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:42:59.205 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:42:59.226 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:42:59.228 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:42:59.228 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:42:59.229 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:42:59.229 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:42:59.229 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:42:59.230 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:42:59.230 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:42:59.230 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:42:59.231 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:42:59.231 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:42:59.231 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:42:59.231 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:42:59.259 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:42:59.260 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:42:59.280 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:42:59.281 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:42:59.283 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:42:59.283 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:42:59.285 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:42:59.285 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:42:59.286 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:42:59.286 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:42:59.286 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:42:59.287 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:42:59.287 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:42:59.287 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:42:59.287 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:42:59.288 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should enter Email ID.
-17:43:00.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:43:00.091 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:43:00.108 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:43:00.110 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:43:00.110 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:43:00.110 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:43:00.111 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:43:00.111 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:43:00.112 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:43:00.112 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:43:00.112 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:43:00.113 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:43:00.113 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:43:00.113 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:43:00.113 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:43:00.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:43:00.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:43:00.151 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:43:00.152 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:43:00.153 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:43:00.153 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:43:00.153 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:43:00.154 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:43:00.154 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:43:00.154 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:43:00.154 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:43:00.155 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:43:00.155 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:43:00.155 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:43:00.155 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:43:00.156 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should enter Phone Number.
-17:43:00.598 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:43:00.598 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:43:00.613 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:43:00.615 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:43:00.615 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:43:00.615 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:43:00.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:43:00.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:43:00.616 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:43:00.617 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:43:00.617 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:43:00.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:43:00.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:43:00.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:43:00.618 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:43:00.644 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:43:00.644 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:43:00.657 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:43:00.659 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:43:00.659 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:43:00.659 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:43:00.660 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:43:00.660 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:43:00.660 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:43:00.660 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:43:00.661 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:43:00.661 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:43:00.661 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:43:00.661 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:43:00.662 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:43:00.662 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should Select Gender.
-17:43:01.832 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should Select Referance Source.
-17:43:02.936 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should click On Like To Receive Update CheckBox.
-17:43:04.361 [main] INFO  org.aol.tests.BX_NC_TC_010 - User Should click On Continue Button.
-17:43:06.574 [main] INFO  org.aol.tests.BX_NC_TC_010 - User should be on confirm your registration details page.
-17:43:06.598 [main] INFO  org.aol.tests.BX_NC_TC_010 - Verification of confirm your registration details page is displayed.
-17:43:07.624 [main] INFO  org.aol.tests.BX_NC_TC_010 - User should click On repeater radio Button.
-17:43:40.884 [main] INFO  org.aol.tests.BX_NC_TC_011 - **** Starting BX_NC_TC_011_RX_Registration_Test****
-17:43:40.884 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on login page.
-17:43:40.884 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter email id in email field.
-17:43:43.398 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter password in password field.
-17:43:43.471 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on login button.
-17:43:44.259 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on Home Page.
-17:43:52.611 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on courses link.
-17:43:52.705 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on find course link.
-17:43:52.787 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should be on Basic Details Page.
-17:43:52.787 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should enter course id in search by course id field.
-17:43:52.790 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:43:52.790 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:43:52.891 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click Apply button.
-17:43:54.971 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on Course ID Link.
-17:43:55.040 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of Course Details Page 2 is Displayed.
-17:43:59.155 [main] INFO  org.aol.tests.BX_NC_TC_011 - User should click on Registration URL link.
-17:44:02.258 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should be on complete your information page.
-17:44:02.259 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of course is not available in your country msg displayed.
-17:44:04.192 [main] INFO  org.aol.tests.BX_NC_TC_011 - Verification of Program Details.
-17:44:04.194 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.194 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.256 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.256 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.269 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.281 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.281 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.312 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.312 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.327 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.328 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.329 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.329 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.329 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.330 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.330 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.330 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.330 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.331 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.331 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.331 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.331 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.334 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.334 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.350 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.352 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.352 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.353 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.354 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.354 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.354 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.355 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.355 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.356 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.356 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.356 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.357 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.357 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should enter First Name.
-17:44:04.601 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.601 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.623 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.626 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.626 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.626 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.627 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.627 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.628 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.628 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.629 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.629 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.629 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.630 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.630 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.647 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.647 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.665 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.667 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.667 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.668 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.669 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.669 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.669 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.670 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.670 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.671 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.671 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.671 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.672 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.673 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should enter LastName Name.
-17:44:04.880 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.880 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.899 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.901 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.927 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:04.927 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:04.948 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:04.949 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:04.950 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:04.951 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:04.952 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:04.952 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:04.953 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:04.953 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:04.954 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:04.955 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:04.955 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:04.956 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:04.956 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:04.957 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should enter Email ID.
-17:44:05.413 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:05.414 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:05.429 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:05.430 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:05.431 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:05.431 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:05.431 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:05.432 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:05.432 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:05.432 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:05.432 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:05.433 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:05.433 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:05.433 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:05.433 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:05.451 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:05.452 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:05.466 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:05.467 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:05.468 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:05.468 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:05.469 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:05.469 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:05.470 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:05.470 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:05.470 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:05.471 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:05.471 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:05.472 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:05.472 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:05.472 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should enter Phone Number.
-17:44:05.806 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:05.806 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:05.813 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:05.828 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:05.829 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:05.829 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:05.830 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:05.830 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:05.830 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:05.830 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:05.847 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:05.847 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:05.864 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
-17:44:05.865 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
-17:44:05.866 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
-17:44:05.866 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
-17:44:05.867 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
-17:44:05.867 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
-17:44:05.867 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
-17:44:05.867 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
-17:44:05.868 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
-17:44:05.868 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
-17:44:05.868 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
-17:44:05.868 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
-17:44:05.868 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
-17:44:05.869 [main] INFO  org.aol.tests.BX_NC_TC_011 - User Should Select Gender.
-17:44:39.737 [main] INFO  org.aol.tests.BX_EC_TC_301 - **** Starting BX_EC_TC_301_Edit_Course_Test  ****
-17:44:39.737 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should be on login page.
-17:44:39.737 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should enter email id in email field.
-17:44:41.993 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should enter password in password field.
-17:44:42.072 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should click on login button.
-17:44:43.016 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should be on Find Course Page.
-17:44:50.828 [main] INFO  org.aol.tests.BX_EC_TC_301 - Verification of the find course is displayed.
-17:44:50.848 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should enter course id in search by course id field.
-17:44:50.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-17:44:50.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-17:44:50.942 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should click Apply button.
-17:44:53.020 [main] INFO  org.aol.tests.BX_EC_TC_301 - User should click on Course ID Link.
+17:00:29.528 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+17:00:29.546 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+17:00:29.546 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+17:00:29.546 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+17:00:29.546 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet5.xml'
+17:27:18.581 [main] INFO  org.aol.tests.BX_MR_TC_013 - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+17:27:18.584 [main] INFO  org.aol.tests.BX_MR_TC_013 - User is on login page
+17:27:18.599 [main] INFO  org.aol.tests.BX_MR_TC_013 - User entering email.
+17:27:22.324 [main] INFO  org.aol.tests.BX_MR_TC_013 - User entering password.
+17:27:22.411 [main] INFO  org.aol.tests.BX_MR_TC_013 - User clicked on login Button.
+17:27:23.393 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on find course page.
+17:27:34.405 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should enter course id in search by course id field.
+17:27:34.528 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:27:34.545 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:27:35.208 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click Apply button.
+17:27:40.282 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click on Course ID Link.
+17:27:42.370 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Course Details Page 2 is Displayed.
+17:27:49.263 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click on participant tab
+17:27:49.434 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on partipant listing page.
+17:27:52.090 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Participant Page is Displayed.
+17:27:52.111 [main] INFO  org.aol.tests.BX_MR_TC_013 - User click on Participant Registration button.
+17:27:53.162 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on manual registration page.
+17:27:55.677 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Manual Registration Page is Displayed.
+17:27:56.709 [main] INFO  org.aol.tests.BX_MR_TC_013 - User Should verify the course name and course id in manual registration
+17:27:56.727 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:27:56.727 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:27:56.860 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:27:56.861 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:27:57.993 [main] INFO  org.aol.tests.BX_MR_TC_013 - User click on Select Contact dropdown in Manual Registration
+17:27:58.260 [main] INFO  org.aol.tests.BX_MR_TC_013 - user search the contact through firstname in manual registration
+17:27:59.679 [main] INFO  org.aol.tests.BX_MR_TC_013 - User select any contact from the search list
+17:28:02.893 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:28:02.893 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:28:02.940 [main] WARN  org.apache.poi.xssf.usermodel.XSSFWorkbook - Sheet 'ManualPartcipantData_OfflinePayment' will be added with a trimmed name 'ManualPartcipantData_OfflinePay' for MS Excel compliance.
+17:29:52.293 [main] INFO  org.aol.tests.BX_MR_TC_013 - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+17:29:52.297 [main] INFO  org.aol.tests.BX_MR_TC_013 - User is on login page
+17:29:52.309 [main] INFO  org.aol.tests.BX_MR_TC_013 - User entering email.
+17:29:55.891 [main] INFO  org.aol.tests.BX_MR_TC_013 - User entering password.
+17:29:55.979 [main] INFO  org.aol.tests.BX_MR_TC_013 - User clicked on login Button.
+17:29:56.855 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on find course page.
+17:30:08.233 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should enter course id in search by course id field.
+17:30:08.372 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:30:08.372 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:30:09.080 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click Apply button.
+17:30:14.157 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click on Course ID Link.
+17:30:16.248 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Course Details Page 2 is Displayed.
+17:30:24.674 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should click on participant tab
+17:30:24.859 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on partipant listing page.
+17:30:26.936 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Participant Page is Displayed.
+17:30:26.958 [main] INFO  org.aol.tests.BX_MR_TC_013 - User click on Participant Registration button.
+17:30:28.005 [main] INFO  org.aol.tests.BX_MR_TC_013 - User should be on manual registration page.
+17:30:30.805 [main] INFO  org.aol.tests.BX_MR_TC_013 - Verification of Manual Registration Page is Displayed.
+17:30:31.850 [main] INFO  org.aol.tests.BX_MR_TC_013 - User Should verify the course name and course id in manual registration
+17:30:31.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:30:31.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:30:32.418 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:30:32.418 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:30:33.513 [main] INFO  org.aol.tests.BX_MR_TC_013 - User click on Select Contact dropdown in Manual Registration
+17:30:33.892 [main] INFO  org.aol.tests.BX_MR_TC_013 - user search the contact through firstname in manual registration
+17:30:35.775 [main] INFO  org.aol.tests.BX_MR_TC_013 - User select any contact from the search list
+17:30:39.235 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:30:39.235 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+17:30:39.281 [main] WARN  org.apache.poi.xssf.usermodel.XSSFWorkbook - Sheet 'ManualPartcipantData_OfflinePayment' will be added with a trimmed name 'ManualPartcipantData_OfflinePay' for MS Excel compliance.

@@ -4,6 +4,7 @@ import java.util.List;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.FindBys;
 
@@ -31,6 +32,9 @@ public class CourseDetailsPage_2 extends BasePage
 	
 	@FindBy(xpath="//div[text()='Course Accounting Form']/parent::button")
 	public WebElement courseAccountingFormButton;
+	
+	@FindBy(xpath="//div[normalize-space()='Participants']")
+	WebElement participantTab;
 	
 	/************************* Actions *************************/
 	
@@ -73,4 +77,10 @@ public class CourseDetailsPage_2 extends BasePage
 	{
 		courseAccountingFormButton.click();
 	}
+	public void clickOnParticipantTab() 
+	{
+		Actions actions = new Actions(driver);
+		actions.moveToElement(participantTab).click().perform();
+	}
+
 }
