@@ -104,7 +104,7 @@ public class TC_012_BX_MR extends BaseClass
 		
 		Thread.sleep(1000);
 		EnterDataInToExcel eneterdataDataInToExcel = new EnterDataInToExcel();
-		String sheetName3="MR_OfflinePayment";
+		String sheetName3="MR_OnlinePayment";
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 0, "Selected Contact");
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 1, manualRegistrationPage.getSelectedContact());
 
