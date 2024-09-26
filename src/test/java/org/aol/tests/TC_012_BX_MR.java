@@ -100,11 +100,11 @@ public class TC_012_BX_MR extends BaseClass
 		manualRegistrationPage.searchContact("pavani");
 
 		logger.info("User select any contact from the search list");
-		manualRegistrationPage.selectContact(2);
+		manualRegistrationPage.selectContact(0);
 		
 		Thread.sleep(1000);
 		EnterDataInToExcel eneterdataDataInToExcel = new EnterDataInToExcel();
-		String sheetName3="ManualPartcipantData";
+		String sheetName3="MR_OfflinePayment";
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 0, "Selected Contact");
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 1, manualRegistrationPage.getSelectedContact());
 

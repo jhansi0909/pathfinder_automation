@@ -99,11 +99,11 @@ public class TC_013_BX_MR extends BaseClass {
 		manualRegistrationPage.searchContact("pavani");
 
 		logger.info("User select any contact from the search list");
-		manualRegistrationPage.selectContact(2);
+		manualRegistrationPage.selectContact(1);
 
 		Thread.sleep(1000);
 		EnterDataInToExcel eneterdataDataInToExcel = new EnterDataInToExcel();
-		String sheetName3="ManualPartcipantData_OfflinePayment";
+		String sheetName3="MR_OfflinePayment";
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 0, "Selected Contact");
 		eneterdataDataInToExcel.enterData(sheetName3, 1, 1, manualRegistrationPage.getSelectedContact());
 
@@ -128,6 +128,7 @@ public class TC_013_BX_MR extends BaseClass {
 		logger.info("User should select the list of Accommodations");
 		manualRegistrationPage.selectAccommodation(0);
 
+		Thread.sleep(1000);
 		float expaccommodationfee= Float.parseFloat(readDataFromExcel.getData(sheetName, 13, 1));
 		float actaccommodationfee= manualRegistrationPage.getSelectedAccommodationfee();
 		Assert.assertEquals(expaccommodationfee, actaccommodationfee);
@@ -154,12 +155,6 @@ public class TC_013_BX_MR extends BaseClass {
 
 		logger.info("User open payment date calender");
 		manualRegistrationPage.clickOnPaymentDateDropdown();
-
-		logger.info("User Click on month dropdown in payment date calendar");
-		manualRegistrationPage.clickOnMonthDropdownButton();
-
-		logger.info("User select one month from the month dropdown in payment date");
-		manualRegistrationPage.selectPaymentMonth(0);
 
 		logger.info("User selects the payment date");
 		manualRegistrationPage.clickOnPaymentDate();

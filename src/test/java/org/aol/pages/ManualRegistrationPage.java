@@ -2,6 +2,7 @@ package org.aol.pages;
 
 import java.time.Duration;
 import java.util.List;
+import java.util.NoSuchElementException;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -21,10 +22,10 @@ public class ManualRegistrationPage extends BasePage
 
 	@FindBy(xpath="//p[text()='Manual Registration']")
 	public WebElement manualRegistrationHeading;
-	
+
 	@FindBy(xpath="//p[text()='New participant successfully created']")
 	public WebElement newParticipantSuccessfullyCreatedMsg;
-	
+
 	@FindBy(xpath="//div[@class='mb-[30px] text-[33px] font-semibold']")
 	WebElement courseNameValue;
 
@@ -73,7 +74,7 @@ public class ManualRegistrationPage extends BasePage
 	@FindBy(xpath="//div[contains(text(),'Select Payment Method')]")
 	WebElement offlinePaymentMethodDropdown;
 
-	@FindBy(xpath="//div[@class='max-h-[220px] overflow-y-auto overflow-x-hidden']/..//div[@class='truncate']")
+	@FindBy(xpath="//div[@role='option']")
 	List<WebElement> offlinePaymentMethodList;
 
 	@FindBy(xpath="//div[contains(text(),'Course Fee')]/..//input")
@@ -108,12 +109,19 @@ public class ManualRegistrationPage extends BasePage
 
 	@FindBy(xpath="//div[@class='truncate']")
 	WebElement selectedContact;
-	
+
 	@FindBy(xpath="//p[text()='Participant Name']")
 	WebElement participantName;
-	
+
 	@FindBy(xpath="//p[text()='Registration ID']")
 	WebElement registrationID;
+
+	@FindBy(xpath="//span[text()='Participant already registered for the course']")
+	WebElement participantAlreadyRegisteredMsg;
+
+	@FindBy(xpath="//button[contains(@class,'[#FF6D6D]')]/div[2]/button")
+	WebElement removeContactCrossButton;
+
 	/************************* Actions *************************/
 	public boolean isManualRegistrationPageDisplayed() 
 	{
@@ -154,15 +162,23 @@ public class ManualRegistrationPage extends BasePage
 	{
 		searchContact.sendKeys(email);
 	}
-	public void selectContact(int index) 
+	public boolean isDisplayed(WebElement element) 
 	{
-		System.out.println("contact list:"+ contactList.size());
-		WebElement contactsList = contactList.get(index);
-		String listOfContact = contactsList.getText();
-		System.out.println("contact names list"+listOfContact);
-		contactsList.click();
+        try 
+        {
+            return element.isDisplayed();
+        } 
+        catch (NoSuchElementException e) 
+        {
+            return false;
+        }
+    }
+	public void selectContact(int index)
+	{
+		int size = contactList.size();
+		System.out.println("contact list count:"+ size);
+		contactList.get(index).click();
 	}
-
 	public String getSelectedContact() 
 	{
 		return selectedContact.getText();
@@ -247,7 +263,7 @@ public class ManualRegistrationPage extends BasePage
 	{
 		roomPreferenceAsNo.click();
 	}
-	
+
 	public void clickOnOnlinePayment() 
 	{
 		onlinePaymentButton.click();
@@ -260,7 +276,7 @@ public class ManualRegistrationPage extends BasePage
 	{
 		offlinePaymentMethodDropdown.click();
 	}
-	
+
 	public void selectOfflinePaymentMethods(int index) 
 	{
 		System.out.println("Offline Payment Menthods Count : " + offlinePaymentMethodList.size());
@@ -269,7 +285,7 @@ public class ManualRegistrationPage extends BasePage
 		System.out.println("Selected  payment method: " + paymenttext);
 		selectedPaymentMethod.click();
 	}
-	
+
 	public void clickOnPaymentDateDropdown() 
 	{
 		paymentDateDropdown.click();
