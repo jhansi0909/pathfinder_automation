@@ -1,0 +1,470 @@
+10:44:12.193 [main] INFO  org.aol.tests.TC_013_BX_MR - user select do you have Snore confirmation as No
+10:44:12.293 [main] INFO  org.aol.tests.TC_013_BX_MR - user select roommate preferences confirmation as No
+10:44:12.339 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on offine payment
+10:44:12.398 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on payment method dropdown
+10:44:12.449 [main] INFO  org.aol.tests.TC_013_BX_MR - User select one payment method from offline payment methods
+10:44:13.001 [main] INFO  org.aol.tests.TC_013_BX_MR - User open payment date calender
+10:44:13.092 [main] INFO  org.aol.tests.TC_013_BX_MR - User Click on month dropdown in payment date calendar
+10:44:13.092 [main] INFO  org.aol.tests.TC_013_BX_MR - User select one month from the month dropdown in payment date
+10:46:05.503 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+10:46:05.506 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+10:46:05.517 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+10:46:08.032 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+10:46:08.132 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+10:46:08.997 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+10:46:16.115 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+10:46:16.252 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:16.252 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:16.889 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+10:46:21.952 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+10:46:24.018 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+10:46:27.864 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+10:46:28.018 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+10:46:29.567 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+10:46:29.599 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+10:46:30.641 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+10:46:31.879 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+10:46:32.901 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+10:46:32.902 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:32.902 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:33.011 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:33.011 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:34.140 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+10:46:34.200 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+10:46:34.294 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+10:46:36.103 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:36.103 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:36.229 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+10:46:36.296 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet5.xml'
+10:46:36.308 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet6.xml'
+10:46:36.339 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:36.339 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save content types part
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save package relationships
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/app.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/core.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'docProps/custom.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/sharedStrings.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/styles.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/theme/theme1.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/workbook.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet1.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet2.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet3.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet4.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet5.xml'
+10:46:36.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage - Save part 'xl/worksheets/sheet6.xml'
+10:46:37.422 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on fee level dropdown
+10:46:38.502 [main] INFO  org.aol.tests.TC_013_BX_MR - User click Regular fee Level
+10:46:39.604 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:39.604 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:40.670 [main] INFO  org.aol.tests.TC_013_BX_MR - User Click on Accommodation dropdown
+10:46:41.767 [main] INFO  org.aol.tests.TC_013_BX_MR - User should select the list of Accommodations
+10:46:42.885 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+10:46:42.885 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+10:46:43.983 [main] INFO  org.aol.tests.TC_013_BX_MR - User verify the total fee
+10:46:45.096 [main] INFO  org.aol.tests.TC_013_BX_MR - user select do you have Snore confirmation as No
+10:46:45.186 [main] INFO  org.aol.tests.TC_013_BX_MR - user select roommate preferences confirmation as No
+10:46:45.234 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on offine payment
+10:46:45.303 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on payment method dropdown
+10:46:45.351 [main] INFO  org.aol.tests.TC_013_BX_MR - User select one payment method from offline payment methods
+10:46:45.833 [main] INFO  org.aol.tests.TC_013_BX_MR - User open payment date calender
+10:46:45.939 [main] INFO  org.aol.tests.TC_013_BX_MR - User Click on month dropdown in payment date calendar
+10:46:45.939 [main] INFO  org.aol.tests.TC_013_BX_MR - User select one month from the month dropdown in payment date
+10:46:45.939 [main] INFO  org.aol.tests.TC_013_BX_MR - User selects the payment date
+10:46:46.024 [main] INFO  org.aol.tests.TC_013_BX_MR - User eneter the detials in offline payment section
+10:46:46.234 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Save button
+10:46:46.295 [main] INFO  org.aol.tests.TC_013_BX_MR - User close the registration successful popup
+11:10:14.584 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:10:14.587 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:10:14.601 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:10:17.246 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:10:17.345 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:10:18.204 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:10:25.562 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:10:25.689 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:10:25.696 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:10:26.289 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:10:31.368 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:10:33.478 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:10:37.014 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:10:37.181 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:10:38.674 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:10:38.695 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:10:39.748 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:10:41.735 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:10:42.760 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:10:42.763 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:10:42.763 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:10:42.940 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:10:42.940 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:10:44.032 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:10:44.084 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:10:44.084 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:15:26.730 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:15:26.732 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:15:26.747 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:15:28.792 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:15:28.871 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:15:29.677 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:15:36.525 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:15:36.708 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:15:36.712 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:15:37.325 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:15:42.393 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:15:44.493 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:15:47.128 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:15:47.270 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:15:48.792 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:15:48.813 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:15:49.860 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:15:51.953 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:15:52.977 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:15:52.986 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:15:52.986 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:15:53.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:15:53.218 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:15:54.307 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:15:54.376 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:15:54.376 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:24:30.619 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:24:30.623 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:24:30.639 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:24:33.328 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:24:33.458 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:24:35.021 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:24:42.053 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:24:42.186 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:24:42.186 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:24:42.931 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:24:47.993 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:24:50.077 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:24:54.703 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:24:54.874 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:24:56.048 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:24:56.068 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:24:57.112 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:24:59.434 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:25:00.460 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:25:00.463 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:25:00.463 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:25:00.605 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:25:00.606 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:25:01.713 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:25:01.767 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:25:01.767 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:26:42.622 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:26:42.624 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:26:42.639 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:26:45.047 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:26:45.144 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:26:45.905 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:26:55.356 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:26:55.479 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:26:55.479 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:26:56.136 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:27:01.207 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:27:03.292 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:27:06.992 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:27:07.153 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:27:08.523 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:27:08.544 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:27:09.587 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:27:11.648 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:27:12.677 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:27:12.695 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:27:12.695 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:27:12.802 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:27:12.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:27:13.942 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:27:14.011 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:27:14.011 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:43:55.493 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:43:55.498 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:43:55.520 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:43:58.604 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:43:58.694 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:43:59.653 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:44:07.808 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:44:07.945 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:44:07.945 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:44:08.560 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:44:13.621 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:44:15.691 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:44:19.505 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:44:19.643 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:44:21.577 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:44:21.592 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:44:22.649 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:44:24.184 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:44:25.208 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:44:25.209 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:44:25.209 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:44:25.399 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:44:25.400 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:44:26.495 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:44:26.542 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:44:26.542 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:46:40.414 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:46:40.417 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:46:40.432 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:46:42.881 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:46:42.977 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:46:44.077 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:46:53.132 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:46:53.251 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:46:53.251 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:46:54.010 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:46:59.089 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:47:01.189 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:47:06.751 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:47:06.925 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:47:08.601 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:47:08.617 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:47:09.673 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:47:12.034 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:47:13.066 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:47:13.067 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:47:13.067 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:47:13.173 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:47:13.177 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:47:14.307 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:47:14.379 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:47:14.379 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:49:12.804 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:49:12.806 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:49:12.819 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:49:15.251 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:49:15.343 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:49:16.142 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:49:24.541 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:49:24.671 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:49:24.674 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:49:25.316 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:49:30.383 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:49:32.470 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:49:37.109 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:49:37.261 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:49:38.669 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:49:38.692 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:49:39.749 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:49:41.693 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:49:42.725 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:49:42.729 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:49:42.729 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:49:42.914 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:49:42.918 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:49:44.025 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:49:44.076 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:49:44.076 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:51:23.877 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:51:23.879 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:51:23.893 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:51:24.011 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:51:24.091 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:51:24.894 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:51:32.149 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:51:32.298 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:51:32.301 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:51:32.968 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:51:38.087 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:51:40.176 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:51:45.203 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:51:45.353 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:51:47.303 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:51:47.320 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:51:48.378 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:51:51.436 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:51:52.469 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:51:52.487 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:51:52.488 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:51:52.670 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:51:52.670 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:51:53.789 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:51:53.855 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:51:53.855 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:56:48.028 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:56:48.030 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:56:48.045 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:56:50.788 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:56:50.909 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:56:52.077 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:57:01.270 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:57:01.404 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:57:01.405 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:57:02.000 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+11:57:07.076 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+11:57:09.144 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+11:57:14.271 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+11:57:14.421 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+11:57:15.729 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+11:57:15.737 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+11:57:16.808 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+11:57:19.603 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+11:57:20.635 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+11:57:20.654 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:57:20.654 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:57:20.765 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:57:20.765 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:57:21.880 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+11:57:21.974 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+11:57:21.975 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+11:59:42.773 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+11:59:42.776 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+11:59:42.789 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+11:59:46.364 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+11:59:46.476 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+11:59:48.117 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+11:59:56.033 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+11:59:56.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+11:59:56.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:59:56.877 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:00:01.941 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:00:04.020 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:00:08.108 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:00:08.245 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:00:09.673 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:00:09.694 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:00:10.750 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+12:00:12.045 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+12:00:13.071 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+12:00:13.071 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:00:13.071 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:00:13.261 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:00:13.261 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:00:14.345 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+12:00:14.420 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+12:00:14.420 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+12:09:11.853 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+12:09:11.856 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+12:09:11.872 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+12:09:14.547 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+12:09:14.629 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+12:09:15.714 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+12:09:24.394 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+12:09:24.520 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:09:24.523 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:09:25.135 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:09:30.192 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:09:32.307 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:09:36.485 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:09:36.634 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:09:38.042 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:09:38.076 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:09:39.129 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+12:09:41.644 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+12:09:42.680 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+12:09:42.688 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:09:42.690 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:09:42.845 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:09:42.847 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:09:43.948 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+12:09:44.012 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+12:09:44.012 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+12:12:52.314 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+12:12:52.318 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+12:12:52.336 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+12:12:55.582 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+12:12:55.677 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+12:12:56.643 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+12:13:05.908 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+12:13:06.139 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:06.146 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:07.082 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:13:12.167 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:13:14.255 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:13:17.541 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:13:17.707 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:13:18.995 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:13:19.023 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:13:20.075 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+12:13:21.361 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+12:13:22.391 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+12:13:22.403 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:22.404 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:22.530 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:22.533 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:23.646 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+12:13:23.712 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+12:13:23.712 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+12:22:14.609 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+12:22:14.612 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+12:22:14.628 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+12:22:17.170 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+12:22:17.273 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+12:22:18.135 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+12:22:26.472 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+12:22:26.598 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:22:26.601 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:22:27.298 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:22:32.369 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:22:34.451 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:22:38.742 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:22:38.888 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:22:40.301 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:22:40.324 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:22:41.371 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+12:22:44.340 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+12:22:45.371 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+12:22:45.387 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:22:45.389 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:22:45.492 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:22:45.493 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:22:46.608 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+12:22:46.673 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+12:22:46.673 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+12:25:56.190 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+12:25:56.192 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+12:25:56.207 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+12:25:59.062 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+12:25:59.171 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+12:26:00.328 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+12:26:09.551 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+12:26:09.691 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:26:09.695 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:26:10.285 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:26:15.358 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:26:17.426 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:26:21.542 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:26:21.687 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:26:23.024 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:26:23.047 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:26:24.096 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
+12:26:25.741 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Manual Registration Page is Displayed.
+12:26:26.763 [main] INFO  org.aol.tests.TC_013_BX_MR - User Should verify the course name and course id in manual registration
+12:26:26.773 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:26:26.774 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:26:26.972 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:26:26.974 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:26:28.056 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Select Contact dropdown in Manual Registration
+12:26:28.123 [main] INFO  org.aol.tests.TC_013_BX_MR - user search the contact through firstname in manual registration
+12:26:28.124 [main] INFO  org.aol.tests.TC_013_BX_MR - User select any contact from the search list
+12:29:10.741 [main] INFO  org.aol.tests.TC_013_BX_MR - **** Starting BX_MR_TC_013_Manual_Registration_Test  ****
+12:29:10.743 [main] INFO  org.aol.tests.TC_013_BX_MR - User is on login page
+12:29:10.756 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering email.
+12:29:13.132 [main] INFO  org.aol.tests.TC_013_BX_MR - User entering password.
+12:29:13.284 [main] INFO  org.aol.tests.TC_013_BX_MR - User clicked on login Button.
+12:29:14.260 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on find course page.
+12:29:22.888 [main] INFO  org.aol.tests.TC_013_BX_MR - User should enter course id in search by course id field.
+12:29:23.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:29:23.136 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:29:24.076 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click Apply button.
+12:29:29.184 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on Course ID Link.
+12:29:31.270 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Course Details Page 2 is Displayed.
+12:29:34.845 [main] INFO  org.aol.tests.TC_013_BX_MR - User should click on participant tab
+12:29:34.992 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on partipant listing page.
+12:29:36.516 [main] INFO  org.aol.tests.TC_013_BX_MR - Verification of Participant Page is Displayed.
+12:29:36.542 [main] INFO  org.aol.tests.TC_013_BX_MR - User click on Participant Registration button.
+12:29:37.588 [main] INFO  org.aol.tests.TC_013_BX_MR - User should be on manual registration page.
