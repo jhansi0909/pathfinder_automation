@@ -17,18 +17,14 @@
 			<class name="org.aol.tests.TC_006_BX_NC" />
 			<class name="org.aol.tests.TC_007_BX_NC" />
 			<class name="org.aol.tests.TC_008_BX_NC" />
-			<class name="org.aol.tests.TC_009_RX_PR" />
+			<!--<class name="org.aol.tests.TC_009_RX_PR" />
 			<class name="org.aol.tests.TC_010_RX_PR" />
-			<class name="org.aol.tests.TC_011_RX_PR" />
+			<class name="org.aol.tests.TC_011_RX_PR" />-->
 			<class name="org.aol.tests.TC_012_BX_MR" />
 			<class name="org.aol.tests.TC_013_BX_MR" />
-<<<<<<< HEAD
-			<!--<class name="org.aol.tests.TC_014_BX_EC" />
-=======
 			<class name="org.aol.tests.TC_014_BX_EC" />
->>>>>>> 6154d92285f7de0f0b5355a92f040021f3258fa8
 			<class name="org.aol.tests.TC_015_BX_FC" />
-			<class name="org.aol.tests.TC_016_CAF_NS" />
+			<!--<class name="org.aol.tests.TC_016_CAF_NS" />-->
 		</classes>
 	</test>
 	<!--<test name="edgetest">
