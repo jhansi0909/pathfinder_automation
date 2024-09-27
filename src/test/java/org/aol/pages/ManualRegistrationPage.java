@@ -220,7 +220,7 @@ public class ManualRegistrationPage extends BasePage
 	public double getTotalFee() 
 	{
 		WebElement totalAmount = totalFee;
-		String total = totalAmount.getAttribute("value");
+		String total = totalAmount.getAttribute("value").replaceAll(",", "");
 		double totalAmount1=Double.parseDouble(total);
 		return totalAmount1;
 	}

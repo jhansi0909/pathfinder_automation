@@ -1,0 +1,495 @@
+<html>
+<head>
+<title>TestNG:  chrometest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>chrometest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>83/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Sep 27 07:42:42 IST 2024</td>
+</tr>
+<tr><td>Total time:</td><td>758 seconds (758227 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='org.aol.tests.TC_004_BX_NC.verifyAccomodationIsNotAllowedForNonResidentialCourse()'><b>verifyAccomodationIsNotAllowedForNonResidentialCourse</b><br>Test class: org.aol.tests.TC_004_BX_NC</td>
+<td></td>
+<td>47</td>
+<td>org.aol.tests.TC_004_BX_NC@3c3d9b6b</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCenterDropdownFilterInAllFilterSection()'><b>VerifyCenterDropdownFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_006_BX_NC.verifyCreationOfNewCourseBySuperAdmin()'><b>verifyCreationOfNewCourseBySuperAdmin</b><br>Test class: org.aol.tests.TC_006_BX_NC</td>
+<td></td>
+<td>47</td>
+<td>org.aol.tests.TC_006_BX_NC@5fbe4146</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyAssitantTeacherField()'><b>verifyAssitantTeacherField</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>4</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifySearchFunctionalityInPgmOrganizerDropdown()'><b>VerifySearchFunctionalityInPgmOrganizerDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyNonResidentialCoursees()'><b>verifyNonResidentialCoursees</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>4</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyCourseTypeFilteredData()'><b>verifyCourseTypeFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyEmailIsARequiredField()'><b>verifyEmailIsARequiredField</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyTeachingThisCourse()'><b>verifyTeachingThisCourse</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPreviousButtonOnCourseDetailsPage()'><b>verifyPreviousButtonOnCourseDetailsPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPreviousButtonOnFeesPage()'><b>verifyPreviousButtonOnFeesPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifySearchFunctionalityInCourseTypeDropdown()'><b>verifySearchFunctionalityInCourseTypeDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCityFilteredData()'><b>VerifyCityFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyApplyButtonIsDisplayed()'><b>verifyApplyButtonIsDisplayed</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_003_BX_NC.verifyAllRequiredErrorMessagesOnContactInfoPage()'><b>verifyAllRequiredErrorMessagesOnContactInfoPage</b><br>Test class: org.aol.tests.TC_003_BX_NC</td>
+<td></td>
+<td>38</td>
+<td>org.aol.tests.TC_003_BX_NC@158a8276</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyCourseTypeIsARequiredField()'><b>verifyCourseTypeIsARequiredField</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage()'><b>verifyNextButtonOnAccommodationPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_008_BX_NC.verifySuperAdminEditGeoRestriction()'><b>verifySuperAdminEditGeoRestriction</b><br>Test class: org.aol.tests.TC_008_BX_NC</td>
+<td></td>
+<td>34</td>
+<td>org.aol.tests.TC_008_BX_NC@4e50c791</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseVisibilityDataIsFiltered()'><b>VerifyCourseVisibilityDataIsFiltered</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifySelectCourseTypeIsDisplayed()'><b>verifySelectCourseTypeIsDisplayed</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPublicProgramVisibilty()'><b>verifyPublicProgramVisibilty</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()'><b>verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPreviousButtonOnTimesAndVenuePage()'><b>verifyPreviousButtonOnTimesAndVenuePage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifySearchFunctionalityInCenterDropdown()'><b>VerifySearchFunctionalityInCenterDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPrevoiusButtonOnContactInfoPage()'><b>verifyPrevoiusButtonOnContactInfoPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyFeePerPersonIsRequiredFieldErrorMsg()'><b>verifyFeePerPersonIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyCalenderFunctionalityFilteredData()'><b>verifyCalenderFunctionalityFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyFindCoursePage()'><b>verifyFindCoursePage</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>9</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifySearchFunctionalityInCityDropdown()'><b>VerifySearchFunctionalityInCityDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifySelectDateRangeIsDisplayed()'><b>verifySelectDateRangeIsDisplayed</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_012_BX_MR.verifyManualRegistrationWithOnlinePayment()'><b>verifyManualRegistrationWithOnlinePayment</b><br>Test class: org.aol.tests.TC_012_BX_MR</td>
+<td></td>
+<td>51</td>
+<td>org.aol.tests.TC_012_BX_MR@7530ad9c</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseAccountingFilter()'><b>VerifyCourseAccountingFilter</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyVenueIsRequiredFieldErrorMsg()'><b>verifyVenueIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyLoginWithValidCredentials()'><b>verifyLoginWithValidCredentials</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>10</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyTheFunctionalityOfDeleteSessionButton()'><b>verifyTheFunctionalityOfDeleteSessionButton</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_014_BX_EC.verifyeditCoursePage()'><b>verifyeditCoursePage</b><br>Test class: org.aol.tests.TC_014_BX_EC</td>
+<td></td>
+<td>46</td>
+<td>org.aol.tests.TC_014_BX_EC@71e9ddb4</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseAccountingDataIsFiltered()'><b>VerifyCourseAccountingDataIsFiltered</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifySearchFunctionalityInStateDropdown()'><b>VerifySearchFunctionalityInStateDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyAddAccommodationButton()'><b>verifyAddAccommodationButton</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>4</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyDeleteContactOnContactInfoPage()'><b>verifyDeleteContactOnContactInfoPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseStatusInAllFilterSection()'><b>VerifyCourseStatusInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyAllFiltersButtonFunctionality()'><b>VerifyAllFiltersButtonFunctionality</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifySearchCourseIdFilterFunctionalityFilteredData()'><b>verifySearchCourseIdFilterFunctionalityFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyTeacherDropdownFilterInAllFilterSection()'><b>VerifyTeacherDropdownFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyAddContactOnContactInfoPage()'><b>verifyAddContactOnContactInfoPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_007_BX_NC.verifyCreationOfNewCourse()'><b>verifyCreationOfNewCourse</b><br>Test class: org.aol.tests.TC_007_BX_NC</td>
+<td></td>
+<td>53</td>
+<td>org.aol.tests.TC_007_BX_NC@1e66f1f5</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage()'><b>verifyNextButtonOnFeesPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNumberOfSpotIsRequiredFieldErrorMsg()'><b>verifyNumberOfSpotIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCityDropdownFilterInAllFilterSection()'><b>VerifyCityDropdownFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPreviousButtonOnAccommodationPage()'><b>verifyPreviousButtonOnAccommodationPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_013_BX_MR.verifyManualRegistrationWithOfflinePayment()'><b>verifyManualRegistrationWithOfflinePayment</b><br>Test class: org.aol.tests.TC_013_BX_MR</td>
+<td></td>
+<td>49</td>
+<td>org.aol.tests.TC_013_BX_MR@58a9760d</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyStateDropdownFilterInAllFilterSection()'><b>VerifyStateDropdownFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_002_BX_NC.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()'><b>verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching</b><br>Test class: org.aol.tests.TC_002_BX_NC</td>
+<td></td>
+<td>14</td>
+<td>org.aol.tests.TC_002_BX_NC@13b6aecc</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseVisibilityFilterInAllFilterSection()'><b>VerifyCourseVisibilityFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage()'><b>verifyNextButtonForBasicDetailsPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyCreationOfNewCourse()'><b>verifyCreationOfNewCourse</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>9</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyCourseIdIsAHyperlink()'><b>verifyCourseIdIsAHyperlink</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyPgmOrganizerDropdownFilterInAllFilterSection()'><b>VerifyPgmOrganizerDropdownFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyAccomodationTypeIsRequiredFieldErrorMsg()'><b>verifyAccomodationTypeIsRequiredFieldErrorMsg</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyPgmOrganizerFilteredData()'><b>VerifyPgmOrganizerFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyTeacherFilteredData()'><b>VerifyTeacherFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCenterFilteredData()'><b>VerifyCenterFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyDeleteAccommodationButton()'><b>verifyDeleteAccommodationButton</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyApplyButtonInCalender()'><b>verifyApplyButtonInCalender</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyEditBoxesOnReviewDetailsPage()'><b>verifyEditBoxesOnReviewDetailsPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>14</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.verifyclearAllButtonIsDisplayed()'><b>verifyclearAllButtonIsDisplayed</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>1</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifySearchFunctionalityInTeacherDropdown()'><b>VerifySearchFunctionalityInTeacherDropdown</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>7</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyAccommodationText()'><b>VerifyAccommodationText</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyPrivateProgramVisibilty()'><b>verifyPrivateProgramVisibilty</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter()'><b>VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>3</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyIsTeacherFieldIsADisabled()'><b>verifyIsTeacherFieldIsADisabled</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage()'><b>verifyNextButtonOnCourseDetailsPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyOrganizingThisCourse()'><b>verifyOrganizingThisCourse</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_005_BX_NC.NewCourseCreationForNewVenue()'><b>NewCourseCreationForNewVenue</b><br>Test class: org.aol.tests.TC_005_BX_NC</td>
+<td></td>
+<td>45</td>
+<td>org.aol.tests.TC_005_BX_NC@79d8407f</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyTheFunctionalityOfAddSessionButton()'><b>verifyTheFunctionalityOfAddSessionButton</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>4</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyMaxCapacityField()'><b>verifyMaxCapacityField</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyResidentialCourseFilterInAllFilterSection()'><b>VerifyResidentialCourseFilterInAllFilterSection</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>2</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyReviewDetailsButtonOnContactInfoPage()'><b>verifyReviewDetailsButtonOnContactInfoPage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyCoTeachingThisCourse()'><b>verifyCoTeachingThisCourse</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyApplyButtonInAdvancefilter()'><b>VerifyApplyButtonInAdvancefilter</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyStateFilteredData()'><b>VerifyStateFilteredData</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+<tr>
+<td title='org.aol.tests.TC_001_BX_NC.verifyNextButtonOnTimesAndVenuePage()'><b>verifyNextButtonOnTimesAndVenuePage</b><br>Test class: org.aol.tests.TC_001_BX_NC</td>
+<td></td>
+<td>0</td>
+<td>org.aol.tests.TC_001_BX_NC@4988d8b8</td></tr>
+<tr>
+<td title='org.aol.tests.TC_015_BX_FC.VerifyCourseStatusDataIsFiltered()'><b>VerifyCourseStatusDataIsFiltered</b><br>Test class: org.aol.tests.TC_015_BX_FC</td>
+<td></td>
+<td>5</td>
+<td>org.aol.tests.TC_015_BX_FC@394df057</td></tr>
+</table><p>
+</body>
+</html>

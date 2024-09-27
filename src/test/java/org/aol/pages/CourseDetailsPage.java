@@ -54,7 +54,7 @@ public class CourseDetailsPage extends BasePage
 	public WebElement teacherField;
 
 	@FindBy(xpath="//input[@placeholder='Search']") 
-	WebElement assistantTeacherFiled;
+	public WebElement assistantTeacherFiled;
 	
 	@FindBy(xpath="//div[@id='step-2-teacher-dropdown']//div[contains(@class,'relative flex ')]")
 	public WebElement TeacherAddBtn;

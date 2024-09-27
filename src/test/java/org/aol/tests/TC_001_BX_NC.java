@@ -192,7 +192,7 @@ public class TC_001_BX_NC extends BaseClass
 	}
 
 	@Test(dependsOnMethods= {"verifyNextButtonForBasicDetailsPage"}, priority=9, groups = {"regression"})
-	public void verifyAssitantTeacherField() 
+	public void verifyAssitantTeacherField() throws InterruptedException 
 	{
 		logger.info("**** Starting BX_NC_TC_009_Assitant_Teacher_Field_Test****");
 
@@ -210,6 +210,7 @@ public class TC_001_BX_NC extends BaseClass
 		courseDetailsPage.clickOnAddAssistantTeacherBtn();
 
 		logger.info("User should select Assistant Teacher");
+		Thread.sleep(1000);
 		courseDetailsPage.enterAssistantTeacherName("A");
 		courseDetailsPage.selectAssistantTeacher(0);
 		courseDetailsPage.clickOnEmptySpaceForEscape();
