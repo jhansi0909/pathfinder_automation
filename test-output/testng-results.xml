@@ -1,712 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="83" passed="83" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-09-27T07:42:42 IST" name="Suite" finished-at="2024-09-27T07:55:20 IST" duration-ms="758227">
+  <suite started-at="2025-02-05T23:07:19 IST" name="Default suite" finished-at="2025-02-05T23:07:23 IST" duration-ms="4112">
     <groups>
-      <group name="regressio">
-        <method signature="TC_015_BX_FC.VerifyCourseAccountingFilter()[pri:16, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseAccountingFilter" class="org.aol.tests.TC_015_BX_FC"/>
-      </group> <!-- regressio -->
-      <group name="regression">
-        <method signature="TC_002_BX_NC.verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.TC_002_BX_NC@13b6aecc]" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" class="org.aol.tests.TC_002_BX_NC"/>
-        <method signature="TC_003_BX_NC.verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.TC_003_BX_NC@158a8276]" name="verifyAllRequiredErrorMessagesOnContactInfoPage" class="org.aol.tests.TC_003_BX_NC"/>
-        <method signature="TC_004_BX_NC.verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.TC_004_BX_NC@3c3d9b6b]" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" class="org.aol.tests.TC_004_BX_NC"/>
-        <method signature="TC_005_BX_NC.NewCourseCreationForNewVenue()[pri:0, instance:org.aol.tests.TC_005_BX_NC@79d8407f]" name="NewCourseCreationForNewVenue" class="org.aol.tests.TC_005_BX_NC"/>
-        <method signature="TC_006_BX_NC.verifyCreationOfNewCourseBySuperAdmin()[pri:0, instance:org.aol.tests.TC_006_BX_NC@5fbe4146]" name="verifyCreationOfNewCourseBySuperAdmin" class="org.aol.tests.TC_006_BX_NC"/>
-        <method signature="TC_008_BX_NC.verifySuperAdminEditGeoRestriction()[pri:0, instance:org.aol.tests.TC_008_BX_NC@4e50c791]" name="verifySuperAdminEditGeoRestriction" class="org.aol.tests.TC_008_BX_NC"/>
-        <method signature="TC_012_BX_MR.verifyManualRegistrationWithOnlinePayment()[pri:0, instance:org.aol.tests.TC_012_BX_MR@7530ad9c]" name="verifyManualRegistrationWithOnlinePayment" class="org.aol.tests.TC_012_BX_MR"/>
-        <method signature="TC_013_BX_MR.verifyManualRegistrationWithOfflinePayment()[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" name="verifyManualRegistrationWithOfflinePayment" class="org.aol.tests.TC_013_BX_MR"/>
-        <method signature="TC_014_BX_EC.verifyeditCoursePage()[pri:0, instance:org.aol.tests.TC_014_BX_EC@71e9ddb4]" name="verifyeditCoursePage" class="org.aol.tests.TC_014_BX_EC"/>
-        <method signature="TC_001_BX_NC.verifyLoginWithValidCredentials()[pri:1, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyLoginWithValidCredentials" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyFindCoursePage()[pri:1, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyFindCoursePage" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyTeachingThisCourse()[pri:2, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyTeachingThisCourse" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyCourseIdIsAHyperlink()[pri:2, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyCourseIdIsAHyperlink" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyCoTeachingThisCourse()[pri:3, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyCoTeachingThisCourse" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyApplyButtonIsDisplayed()[pri:3, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyApplyButtonIsDisplayed" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyOrganizingThisCourse()[pri:4, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyOrganizingThisCourse" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifySearchCourseIdFilterFunctionalityFilteredData()[pri:4, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifySearchCourseIdFilterFunctionalityFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNextButtonForBasicDetailsPage()[pri:5, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNextButtonForBasicDetailsPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyclearAllButtonIsDisplayed()[pri:5, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyclearAllButtonIsDisplayed" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPreviousButtonOnCourseDetailsPage()[pri:6, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPreviousButtonOnCourseDetailsPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifySelectDateRangeIsDisplayed()[pri:6, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifySelectDateRangeIsDisplayed" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyCourseTypeIsARequiredField()[pri:7, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyCourseTypeIsARequiredField" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyApplyButtonInCalender()[pri:7, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyApplyButtonInCalender" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyIsTeacherFieldIsADisabled()[pri:8, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyIsTeacherFieldIsADisabled" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyCalenderFunctionalityFilteredData()[pri:8, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyCalenderFunctionalityFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyAssitantTeacherField()[pri:9, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyAssitantTeacherField" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifySelectCourseTypeIsDisplayed()[pri:9, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifySelectCourseTypeIsDisplayed" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyMaxCapacityField()[pri:10, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyMaxCapacityField" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifySearchFunctionalityInCourseTypeDropdown()[pri:10, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifySearchFunctionalityInCourseTypeDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPublicProgramVisibilty()[pri:11, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPublicProgramVisibilty" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.verifyCourseTypeFilteredData()[pri:11, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyCourseTypeFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPrivateProgramVisibilty()[pri:12, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPrivateProgramVisibilty" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyAllFiltersButtonFunctionality()[pri:12, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyAllFiltersButtonFunctionality" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage()[pri:13, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNextButtonOnCourseDetailsPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyApplyButtonInAdvancefilter()[pri:13, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyApplyButtonInAdvancefilter" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPreviousButtonOnTimesAndVenuePage()[pri:14, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPreviousButtonOnTimesAndVenuePage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCourseStatusInAllFilterSection()[pri:14, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseStatusInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyVenueIsRequiredFieldErrorMsg()[pri:15, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyVenueIsRequiredFieldErrorMsg" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCourseStatusDataIsFiltered()[pri:15, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseStatusDataIsFiltered" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:16, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_001_BX_NC.verifyTheFunctionalityOfAddSessionButton()[pri:17, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyTheFunctionalityOfAddSessionButton" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCourseAccountingDataIsFiltered()[pri:17, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseAccountingDataIsFiltered" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyTheFunctionalityOfDeleteSessionButton()[pri:18, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyTheFunctionalityOfDeleteSessionButton" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCourseVisibilityFilterInAllFilterSection()[pri:18, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseVisibilityFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNextButtonOnTimesAndVenuePage()[pri:19, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNextButtonOnTimesAndVenuePage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCourseVisibilityDataIsFiltered()[pri:19, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCourseVisibilityDataIsFiltered" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPreviousButtonOnFeesPage()[pri:20, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPreviousButtonOnFeesPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyStateDropdownFilterInAllFilterSection()[pri:20, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyStateDropdownFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNextButtonOnFeesPage()[pri:21, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNextButtonOnFeesPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifySearchFunctionalityInStateDropdown()[pri:21, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifySearchFunctionalityInStateDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPreviousButtonOnAccommodationPage()[pri:22, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPreviousButtonOnAccommodationPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyStateFilteredData()[pri:22, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyStateFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:23, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCityDropdownFilterInAllFilterSection()[pri:23, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCityDropdownFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:24, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyFeePerPersonIsRequiredFieldErrorMsg" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifySearchFunctionalityInCityDropdown()[pri:24, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifySearchFunctionalityInCityDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:25, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCityFilteredData()[pri:25, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCityFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyAddAccommodationButton()[pri:26, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyAddAccommodationButton" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCenterDropdownFilterInAllFilterSection()[pri:26, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCenterDropdownFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyDeleteAccommodationButton()[pri:27, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyDeleteAccommodationButton" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifySearchFunctionalityInCenterDropdown()[pri:27, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifySearchFunctionalityInCenterDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyNextButtonOnAccommodationPage()[pri:28, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyNextButtonOnAccommodationPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyCenterFilteredData()[pri:28, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyCenterFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyPrevoiusButtonOnContactInfoPage()[pri:29, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyPrevoiusButtonOnContactInfoPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyTeacherDropdownFilterInAllFilterSection()[pri:29, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyTeacherDropdownFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyEmailIsARequiredField()[pri:30, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyEmailIsARequiredField" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifySearchFunctionalityInTeacherDropdown()[pri:30, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifySearchFunctionalityInTeacherDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyAddContactOnContactInfoPage()[pri:31, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyAddContactOnContactInfoPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyTeacherFilteredData()[pri:31, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyTeacherFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyDeleteContactOnContactInfoPage()[pri:32, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyDeleteContactOnContactInfoPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyPgmOrganizerDropdownFilterInAllFilterSection()[pri:32, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyPgmOrganizerDropdownFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyReviewDetailsButtonOnContactInfoPage()[pri:33, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyReviewDetailsButtonOnContactInfoPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifySearchFunctionalityInPgmOrganizerDropdown()[pri:33, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifySearchFunctionalityInPgmOrganizerDropdown" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyEditBoxesOnReviewDetailsPage()[pri:34, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyEditBoxesOnReviewDetailsPage" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyPgmOrganizerFilteredData()[pri:34, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyPgmOrganizerFilteredData" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_001_BX_NC.verifyCreationOfNewCourse()[pri:35, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" name="verifyCreationOfNewCourse" class="org.aol.tests.TC_001_BX_NC"/>
-        <method signature="TC_015_BX_FC.VerifyResidentialCourseFilterInAllFilterSection()[pri:35, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyResidentialCourseFilterInAllFilterSection" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_015_BX_FC.VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter()[pri:36, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_015_BX_FC.VerifyAccommodationText()[pri:37, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="VerifyAccommodationText" class="org.aol.tests.TC_015_BX_FC"/>
-        <method signature="TC_015_BX_FC.verifyNonResidentialCoursees()[pri:38, instance:org.aol.tests.TC_015_BX_FC@394df057]" name="verifyNonResidentialCoursees" class="org.aol.tests.TC_015_BX_FC"/>
-      </group> <!-- regression -->
-      <group name="sanity">
-        <method signature="TC_004_BX_NC.verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.TC_004_BX_NC@3c3d9b6b]" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" class="org.aol.tests.TC_004_BX_NC"/>
-        <method signature="TC_005_BX_NC.NewCourseCreationForNewVenue()[pri:0, instance:org.aol.tests.TC_005_BX_NC@79d8407f]" name="NewCourseCreationForNewVenue" class="org.aol.tests.TC_005_BX_NC"/>
-        <method signature="TC_006_BX_NC.verifyCreationOfNewCourseBySuperAdmin()[pri:0, instance:org.aol.tests.TC_006_BX_NC@5fbe4146]" name="verifyCreationOfNewCourseBySuperAdmin" class="org.aol.tests.TC_006_BX_NC"/>
-        <method signature="TC_007_BX_NC.verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.TC_007_BX_NC@1e66f1f5]" name="verifyCreationOfNewCourse" class="org.aol.tests.TC_007_BX_NC"/>
-        <method signature="TC_008_BX_NC.verifySuperAdminEditGeoRestriction()[pri:0, instance:org.aol.tests.TC_008_BX_NC@4e50c791]" name="verifySuperAdminEditGeoRestriction" class="org.aol.tests.TC_008_BX_NC"/>
-        <method signature="TC_013_BX_MR.verifyManualRegistrationWithOfflinePayment()[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" name="verifyManualRegistrationWithOfflinePayment" class="org.aol.tests.TC_013_BX_MR"/>
-      </group> <!-- sanity -->
-      <group name="master">
-        <method signature="TC_013_BX_MR.verifyManualRegistrationWithOfflinePayment()[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" name="verifyManualRegistrationWithOfflinePayment" class="org.aol.tests.TC_013_BX_MR"/>
-      </group> <!-- master -->
     </groups>
-    <test started-at="2024-09-27T07:42:42 IST" name="chrometest" finished-at="2024-09-27T07:55:20 IST" duration-ms="758227">
-      <class name="org.aol.tests.TC_002_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_002_BX_NC@13b6aecc]" started-at="2024-09-27T07:44:00 IST" name="setup" finished-at="2024-09-27T07:44:08 IST" duration-ms="8367" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching()[pri:0, instance:org.aol.tests.TC_002_BX_NC@13b6aecc]" started-at="2024-09-27T07:44:08 IST" name="verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching" finished-at="2024-09-27T07:44:23 IST" duration-ms="14995" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAtLeast2TeachersRequiredErrorMsgForCoTeaching -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_002_BX_NC@13b6aecc]" started-at="2024-09-27T07:44:23 IST" name="tearDown" finished-at="2024-09-27T07:44:24 IST" duration-ms="612" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_002_BX_NC -->
-      <class name="org.aol.tests.TC_001_BX_NC">
-        <test-method is-config="true" signature="setUp1()[pri:0, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:42:42 IST" name="setUp1" finished-at="2024-09-27T07:42:44 IST" duration-ms="2024" status="PASS">
+    <test started-at="2025-02-05T23:07:19 IST" name="Default test" finished-at="2025-02-05T23:07:23 IST" duration-ms="4112">
+      <class name="org.aol.testsapis.TC_001_BX_OrganizationApi">
+        <test-method is-config="true" signature="setUp1()[pri:0, instance:org.aol.testsapis.TC_001_BX_OrganizationApi@5dda768f]" started-at="2025-02-05T23:07:19 IST" name="setUp1" finished-at="2025-02-05T23:07:21 IST" duration-ms="2025" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp1 -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:42:44 IST" name="setup" finished-at="2024-09-27T07:42:54 IST" duration-ms="9808" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.testsapis.TC_001_BX_OrganizationApi@5dda768f]" started-at="2025-02-05T23:07:21 IST" name="setup" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1738777041848" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'os' is required by BeforeClass on method setup but has not been marked @Optional or defined
+in C:\Users\Jhansi Lakshmi\AppData\Local\Temp\testng-eclipse-804555158\testng-customsuite.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'os' is required by BeforeClass on method setup but has not been marked @Optional or defined
+in C:\Users\Jhansi Lakshmi\AppData\Local\Temp\testng-eclipse-804555158\testng-customsuite.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:693)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLoginWithValidCredentials()[pri:1, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:42:54 IST" name="verifyLoginWithValidCredentials" finished-at="2024-09-27T07:43:04 IST" duration-ms="10221" status="PASS">
+        <test-method signature="testGetOrganization()[pri:0, instance:org.aol.testsapis.TC_001_BX_OrganizationApi@5dda768f]" started-at="2025-02-05T23:07:21 IST" name="testGetOrganization" finished-at="2025-02-05T23:07:21 IST" duration-ms="0" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'os' is required by BeforeClass on method setup but has not been marked @Optional or defined
+in C:\Users\Jhansi Lakshmi\AppData\Local\Temp\testng-eclipse-804555158\testng-customsuite.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'os' is required by BeforeClass on method setup but has not been marked @Optional or defined
+in C:\Users\Jhansi Lakshmi\AppData\Local\Temp\testng-eclipse-804555158\testng-customsuite.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:693)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyLoginWithValidCredentials -->
-        <test-method signature="verifyTeachingThisCourse()[pri:2, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:04 IST" name="verifyTeachingThisCourse" finished-at="2024-09-27T07:43:06 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyLoginWithValidCredentials" duration-ms="2071" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyTeachingThisCourse -->
-        <test-method signature="verifyCoTeachingThisCourse()[pri:3, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:06 IST" name="verifyCoTeachingThisCourse" finished-at="2024-09-27T07:43:07 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyLoginWithValidCredentials" duration-ms="369" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCoTeachingThisCourse -->
-        <test-method signature="verifyOrganizingThisCourse()[pri:4, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:07 IST" name="verifyOrganizingThisCourse" finished-at="2024-09-27T07:43:07 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyLoginWithValidCredentials" duration-ms="197" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyOrganizingThisCourse -->
-        <test-method signature="verifyNextButtonForBasicDetailsPage()[pri:5, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:07 IST" name="verifyNextButtonForBasicDetailsPage" finished-at="2024-09-27T07:43:07 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyLoginWithValidCredentials" duration-ms="591" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNextButtonForBasicDetailsPage -->
-        <test-method signature="verifyPreviousButtonOnCourseDetailsPage()[pri:6, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:07 IST" name="verifyPreviousButtonOnCourseDetailsPage" finished-at="2024-09-27T07:43:08 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="174" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPreviousButtonOnCourseDetailsPage -->
-        <test-method signature="verifyCourseTypeIsARequiredField()[pri:7, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:08 IST" name="verifyCourseTypeIsARequiredField" finished-at="2024-09-27T07:43:08 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="395" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCourseTypeIsARequiredField -->
-        <test-method signature="verifyIsTeacherFieldIsADisabled()[pri:8, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:08 IST" name="verifyIsTeacherFieldIsADisabled" finished-at="2024-09-27T07:43:08 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="532" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyIsTeacherFieldIsADisabled -->
-        <test-method signature="verifyAssitantTeacherField()[pri:9, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:09 IST" name="verifyAssitantTeacherField" finished-at="2024-09-27T07:43:13 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="4082" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAssitantTeacherField -->
-        <test-method signature="verifyMaxCapacityField()[pri:10, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:13 IST" name="verifyMaxCapacityField" finished-at="2024-09-27T07:43:13 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="168" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyMaxCapacityField -->
-        <test-method signature="verifyPublicProgramVisibilty()[pri:11, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:13 IST" name="verifyPublicProgramVisibilty" finished-at="2024-09-27T07:43:13 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="32" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPublicProgramVisibilty -->
-        <test-method signature="verifyPrivateProgramVisibilty()[pri:12, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:13 IST" name="verifyPrivateProgramVisibilty" finished-at="2024-09-27T07:43:13 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="113" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPrivateProgramVisibilty -->
-        <test-method signature="verifyNextButtonOnCourseDetailsPage()[pri:13, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:13 IST" name="verifyNextButtonOnCourseDetailsPage" finished-at="2024-09-27T07:43:14 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonForBasicDetailsPage" duration-ms="594" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNextButtonOnCourseDetailsPage -->
-        <test-method signature="verifyPreviousButtonOnTimesAndVenuePage()[pri:14, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:14 IST" name="verifyPreviousButtonOnTimesAndVenuePage" finished-at="2024-09-27T07:43:14 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="146" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPreviousButtonOnTimesAndVenuePage -->
-        <test-method signature="verifyVenueIsRequiredFieldErrorMsg()[pri:15, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:14 IST" name="verifyVenueIsRequiredFieldErrorMsg" finished-at="2024-09-27T07:43:14 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="301" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyVenueIsRequiredFieldErrorMsg -->
-        <test-method signature="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage()[pri:16, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:14 IST" name="verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage" finished-at="2024-09-27T07:43:18 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="3509" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySelectedExistingVenueIsDiplayedOnTimesAndVenuePage -->
-        <test-method signature="verifyTheFunctionalityOfAddSessionButton()[pri:17, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:18 IST" name="verifyTheFunctionalityOfAddSessionButton" finished-at="2024-09-27T07:43:22 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="4719" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyTheFunctionalityOfAddSessionButton -->
-        <test-method signature="verifyTheFunctionalityOfDeleteSessionButton()[pri:18, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:22 IST" name="verifyTheFunctionalityOfDeleteSessionButton" finished-at="2024-09-27T07:43:22 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="228" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyTheFunctionalityOfDeleteSessionButton -->
-        <test-method signature="verifyNextButtonOnTimesAndVenuePage()[pri:19, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:22 IST" name="verifyNextButtonOnTimesAndVenuePage" finished-at="2024-09-27T07:43:23 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnCourseDetailsPage" duration-ms="199" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNextButtonOnTimesAndVenuePage -->
-        <test-method signature="verifyPreviousButtonOnFeesPage()[pri:20, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:23 IST" name="verifyPreviousButtonOnFeesPage" finished-at="2024-09-27T07:43:23 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnTimesAndVenuePage" duration-ms="176" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPreviousButtonOnFeesPage -->
-        <test-method signature="verifyNextButtonOnFeesPage()[pri:21, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:23 IST" name="verifyNextButtonOnFeesPage" finished-at="2024-09-27T07:43:25 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnTimesAndVenuePage" duration-ms="2281" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNextButtonOnFeesPage -->
-        <test-method signature="verifyPreviousButtonOnAccommodationPage()[pri:22, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:25 IST" name="verifyPreviousButtonOnAccommodationPage" finished-at="2024-09-27T07:43:25 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="132" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPreviousButtonOnAccommodationPage -->
-        <test-method signature="verifyAccomodationTypeIsRequiredFieldErrorMsg()[pri:23, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:25 IST" name="verifyAccomodationTypeIsRequiredFieldErrorMsg" finished-at="2024-09-27T07:43:26 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="288" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAccomodationTypeIsRequiredFieldErrorMsg -->
-        <test-method signature="verifyFeePerPersonIsRequiredFieldErrorMsg()[pri:24, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:26 IST" name="verifyFeePerPersonIsRequiredFieldErrorMsg" finished-at="2024-09-27T07:43:26 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="552" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyFeePerPersonIsRequiredFieldErrorMsg -->
-        <test-method signature="verifyNumberOfSpotIsRequiredFieldErrorMsg()[pri:25, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:26 IST" name="verifyNumberOfSpotIsRequiredFieldErrorMsg" finished-at="2024-09-27T07:43:27 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="1276" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNumberOfSpotIsRequiredFieldErrorMsg -->
-        <test-method signature="verifyAddAccommodationButton()[pri:26, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:27 IST" name="verifyAddAccommodationButton" finished-at="2024-09-27T07:43:32 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="4911" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAddAccommodationButton -->
-        <test-method signature="verifyDeleteAccommodationButton()[pri:27, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:32 IST" name="verifyDeleteAccommodationButton" finished-at="2024-09-27T07:43:33 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="219" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyDeleteAccommodationButton -->
-        <test-method signature="verifyNextButtonOnAccommodationPage()[pri:28, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:33 IST" name="verifyNextButtonOnAccommodationPage" finished-at="2024-09-27T07:43:33 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnFeesPage" duration-ms="140" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNextButtonOnAccommodationPage -->
-        <test-method signature="verifyPrevoiusButtonOnContactInfoPage()[pri:29, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:33 IST" name="verifyPrevoiusButtonOnContactInfoPage" finished-at="2024-09-27T07:43:33 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage" duration-ms="108" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPrevoiusButtonOnContactInfoPage -->
-        <test-method signature="verifyEmailIsARequiredField()[pri:30, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:33 IST" name="verifyEmailIsARequiredField" finished-at="2024-09-27T07:43:34 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage" duration-ms="1229" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyEmailIsARequiredField -->
-        <test-method signature="verifyAddContactOnContactInfoPage()[pri:31, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:34 IST" name="verifyAddContactOnContactInfoPage" finished-at="2024-09-27T07:43:35 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage" duration-ms="686" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAddContactOnContactInfoPage -->
-        <test-method signature="verifyDeleteContactOnContactInfoPage()[pri:32, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:35 IST" name="verifyDeleteContactOnContactInfoPage" finished-at="2024-09-27T07:43:35 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage" duration-ms="157" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyDeleteContactOnContactInfoPage -->
-        <test-method signature="verifyReviewDetailsButtonOnContactInfoPage()[pri:33, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:35 IST" name="verifyReviewDetailsButtonOnContactInfoPage" finished-at="2024-09-27T07:43:35 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyNextButtonOnAccommodationPage" duration-ms="354" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyReviewDetailsButtonOnContactInfoPage -->
-        <test-method signature="verifyEditBoxesOnReviewDetailsPage()[pri:34, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:35 IST" name="verifyEditBoxesOnReviewDetailsPage" finished-at="2024-09-27T07:43:50 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyReviewDetailsButtonOnContactInfoPage" duration-ms="14745" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyEditBoxesOnReviewDetailsPage -->
-        <test-method signature="verifyCreationOfNewCourse()[pri:35, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:50 IST" name="verifyCreationOfNewCourse" finished-at="2024-09-27T07:43:59 IST" depends-on-methods="org.aol.tests.TC_001_BX_NC.verifyReviewDetailsButtonOnContactInfoPage" duration-ms="9407" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCreationOfNewCourse -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:43:59 IST" name="tearDown" finished-at="2024-09-27T07:44:00 IST" duration-ms="651" status="PASS">
+        </test-method> <!-- testGetOrganization -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.testsapis.TC_001_BX_OrganizationApi@5dda768f]" started-at="2025-02-05T23:07:21 IST" name="tearDown" finished-at="2025-02-05T23:07:21 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown2()[pri:0, instance:org.aol.tests.TC_001_BX_NC@4988d8b8]" started-at="2024-09-27T07:55:18 IST" name="tearDown2" finished-at="2024-09-27T07:55:20 IST" duration-ms="2010" status="PASS">
+        <test-method is-config="true" signature="tearDown2()[pri:0, instance:org.aol.testsapis.TC_001_BX_OrganizationApi@5dda768f]" started-at="2025-02-05T23:07:21 IST" name="tearDown2" finished-at="2025-02-05T23:07:23 IST" duration-ms="2008" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown2 -->
-      </class> <!-- org.aol.tests.TC_001_BX_NC -->
-      <class name="org.aol.tests.TC_007_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_007_BX_NC@1e66f1f5]" started-at="2024-09-27T07:48:02 IST" name="setup" finished-at="2024-09-27T07:48:10 IST" duration-ms="8861" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyCreationOfNewCourse()[pri:0, instance:org.aol.tests.TC_007_BX_NC@1e66f1f5]" started-at="2024-09-27T07:48:10 IST" name="verifyCreationOfNewCourse" finished-at="2024-09-27T07:49:04 IST" duration-ms="53762" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCreationOfNewCourse -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_007_BX_NC@1e66f1f5]" started-at="2024-09-27T07:49:04 IST" name="tearDown" finished-at="2024-09-27T07:49:05 IST" duration-ms="616" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_007_BX_NC -->
-      <class name="org.aol.tests.TC_005_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_005_BX_NC@79d8407f]" started-at="2024-09-27T07:46:09 IST" name="setup" finished-at="2024-09-27T07:46:19 IST" duration-ms="9321" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="NewCourseCreationForNewVenue()[pri:0, instance:org.aol.tests.TC_005_BX_NC@79d8407f]" started-at="2024-09-27T07:46:19 IST" name="NewCourseCreationForNewVenue" finished-at="2024-09-27T07:47:05 IST" duration-ms="45830" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- NewCourseCreationForNewVenue -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_005_BX_NC@79d8407f]" started-at="2024-09-27T07:47:05 IST" name="tearDown" finished-at="2024-09-27T07:47:05 IST" duration-ms="335" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_005_BX_NC -->
-      <class name="org.aol.tests.TC_003_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_003_BX_NC@158a8276]" started-at="2024-09-27T07:44:24 IST" name="setup" finished-at="2024-09-27T07:44:34 IST" duration-ms="10021" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyAllRequiredErrorMessagesOnContactInfoPage()[pri:0, instance:org.aol.tests.TC_003_BX_NC@158a8276]" started-at="2024-09-27T07:44:34 IST" name="verifyAllRequiredErrorMessagesOnContactInfoPage" finished-at="2024-09-27T07:45:13 IST" duration-ms="38910" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAllRequiredErrorMessagesOnContactInfoPage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_003_BX_NC@158a8276]" started-at="2024-09-27T07:45:13 IST" name="tearDown" finished-at="2024-09-27T07:45:13 IST" duration-ms="405" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_003_BX_NC -->
-      <class name="org.aol.tests.TC_014_BX_EC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_014_BX_EC@71e9ddb4]" started-at="2024-09-27T07:51:48 IST" name="setup" finished-at="2024-09-27T07:51:57 IST" duration-ms="9669" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyeditCoursePage()[pri:0, instance:org.aol.tests.TC_014_BX_EC@71e9ddb4]" started-at="2024-09-27T07:51:57 IST" name="verifyeditCoursePage" finished-at="2024-09-27T07:52:44 IST" duration-ms="46395" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyeditCoursePage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_014_BX_EC@71e9ddb4]" started-at="2024-09-27T07:52:44 IST" name="tearDown" finished-at="2024-09-27T07:52:44 IST" duration-ms="443" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_014_BX_EC -->
-      <class name="org.aol.tests.TC_013_BX_MR">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" started-at="2024-09-27T07:50:48 IST" name="setup" finished-at="2024-09-27T07:50:57 IST" duration-ms="9484" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyManualRegistrationWithOfflinePayment()[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" started-at="2024-09-27T07:50:57 IST" name="verifyManualRegistrationWithOfflinePayment" finished-at="2024-09-27T07:51:47 IST" duration-ms="49686" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyManualRegistrationWithOfflinePayment -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_013_BX_MR@58a9760d]" started-at="2024-09-27T07:51:47 IST" name="tearDown" finished-at="2024-09-27T07:51:48 IST" duration-ms="566" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_013_BX_MR -->
-      <class name="org.aol.tests.TC_015_BX_FC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:52:44 IST" name="setup" finished-at="2024-09-27T07:52:53 IST" duration-ms="9232" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyFindCoursePage()[pri:1, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:52:53 IST" name="verifyFindCoursePage" finished-at="2024-09-27T07:53:03 IST" duration-ms="9752" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyFindCoursePage -->
-        <test-method signature="verifyCourseIdIsAHyperlink()[pri:2, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:03 IST" name="verifyCourseIdIsAHyperlink" finished-at="2024-09-27T07:53:06 IST" duration-ms="3183" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCourseIdIsAHyperlink -->
-        <test-method signature="verifyApplyButtonIsDisplayed()[pri:3, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:06 IST" name="verifyApplyButtonIsDisplayed" finished-at="2024-09-27T07:53:08 IST" duration-ms="1340" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyApplyButtonIsDisplayed -->
-        <test-method signature="verifySearchCourseIdFilterFunctionalityFilteredData()[pri:4, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:08 IST" name="verifySearchCourseIdFilterFunctionalityFilteredData" finished-at="2024-09-27T07:53:11 IST" duration-ms="3595" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySearchCourseIdFilterFunctionalityFilteredData -->
-        <test-method signature="verifyclearAllButtonIsDisplayed()[pri:5, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:11 IST" name="verifyclearAllButtonIsDisplayed" finished-at="2024-09-27T07:53:13 IST" duration-ms="1341" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyclearAllButtonIsDisplayed -->
-        <test-method signature="verifySelectDateRangeIsDisplayed()[pri:6, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:13 IST" name="verifySelectDateRangeIsDisplayed" finished-at="2024-09-27T07:53:14 IST" duration-ms="1240" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySelectDateRangeIsDisplayed -->
-        <test-method signature="verifyApplyButtonInCalender()[pri:7, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:14 IST" name="verifyApplyButtonInCalender" finished-at="2024-09-27T07:53:14 IST" duration-ms="37" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyApplyButtonInCalender -->
-        <test-method signature="verifyCalenderFunctionalityFilteredData()[pri:8, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:14 IST" name="verifyCalenderFunctionalityFilteredData" finished-at="2024-09-27T07:53:17 IST" duration-ms="2985" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCalenderFunctionalityFilteredData -->
-        <test-method signature="verifySelectCourseTypeIsDisplayed()[pri:9, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:17 IST" name="verifySelectCourseTypeIsDisplayed" finished-at="2024-09-27T07:53:18 IST" duration-ms="1706" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySelectCourseTypeIsDisplayed -->
-        <test-method signature="verifySearchFunctionalityInCourseTypeDropdown()[pri:10, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:19 IST" name="verifySearchFunctionalityInCourseTypeDropdown" finished-at="2024-09-27T07:53:19 IST" duration-ms="682" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySearchFunctionalityInCourseTypeDropdown -->
-        <test-method signature="verifyCourseTypeFilteredData()[pri:11, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:19 IST" name="verifyCourseTypeFilteredData" finished-at="2024-09-27T07:53:22 IST" duration-ms="2376" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCourseTypeFilteredData -->
-        <test-method signature="VerifyAllFiltersButtonFunctionality()[pri:12, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:22 IST" name="VerifyAllFiltersButtonFunctionality" finished-at="2024-09-27T07:53:24 IST" duration-ms="2813" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyAllFiltersButtonFunctionality -->
-        <test-method signature="VerifyApplyButtonInAdvancefilter()[pri:13, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:24 IST" name="VerifyApplyButtonInAdvancefilter" finished-at="2024-09-27T07:53:24 IST" duration-ms="78" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyApplyButtonInAdvancefilter -->
-        <test-method signature="VerifyCourseStatusInAllFilterSection()[pri:14, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:24 IST" name="VerifyCourseStatusInAllFilterSection" finished-at="2024-09-27T07:53:25 IST" duration-ms="32" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseStatusInAllFilterSection -->
-        <test-method signature="VerifyCourseStatusDataIsFiltered()[pri:15, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:25 IST" name="VerifyCourseStatusDataIsFiltered" finished-at="2024-09-27T07:53:30 IST" duration-ms="5505" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseStatusDataIsFiltered -->
-        <test-method signature="VerifyCourseAccountingFilter()[pri:16, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:30 IST" name="VerifyCourseAccountingFilter" finished-at="2024-09-27T07:53:33 IST" duration-ms="2701" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseAccountingFilter -->
-        <test-method signature="VerifyCourseAccountingDataIsFiltered()[pri:17, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:33 IST" name="VerifyCourseAccountingDataIsFiltered" finished-at="2024-09-27T07:53:40 IST" duration-ms="7561" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseAccountingDataIsFiltered -->
-        <test-method signature="VerifyCourseVisibilityFilterInAllFilterSection()[pri:18, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:40 IST" name="VerifyCourseVisibilityFilterInAllFilterSection" finished-at="2024-09-27T07:53:43 IST" duration-ms="2650" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseVisibilityFilterInAllFilterSection -->
-        <test-method signature="VerifyCourseVisibilityDataIsFiltered()[pri:19, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:43 IST" name="VerifyCourseVisibilityDataIsFiltered" finished-at="2024-09-27T07:53:49 IST" duration-ms="5770" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCourseVisibilityDataIsFiltered -->
-        <test-method signature="VerifyStateDropdownFilterInAllFilterSection()[pri:20, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:49 IST" name="VerifyStateDropdownFilterInAllFilterSection" finished-at="2024-09-27T07:53:51 IST" duration-ms="2745" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyStateDropdownFilterInAllFilterSection -->
-        <test-method signature="VerifySearchFunctionalityInStateDropdown()[pri:21, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:51 IST" name="VerifySearchFunctionalityInStateDropdown" finished-at="2024-09-27T07:53:59 IST" duration-ms="7450" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifySearchFunctionalityInStateDropdown -->
-        <test-method signature="VerifyStateFilteredData()[pri:22, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:53:59 IST" name="VerifyStateFilteredData" finished-at="2024-09-27T07:54:05 IST" duration-ms="5639" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyStateFilteredData -->
-        <test-method signature="VerifyCityDropdownFilterInAllFilterSection()[pri:23, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:05 IST" name="VerifyCityDropdownFilterInAllFilterSection" finished-at="2024-09-27T07:54:07 IST" duration-ms="2643" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCityDropdownFilterInAllFilterSection -->
-        <test-method signature="VerifySearchFunctionalityInCityDropdown()[pri:24, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:07 IST" name="VerifySearchFunctionalityInCityDropdown" finished-at="2024-09-27T07:54:15 IST" duration-ms="7427" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifySearchFunctionalityInCityDropdown -->
-        <test-method signature="VerifyCityFilteredData()[pri:25, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:15 IST" name="VerifyCityFilteredData" finished-at="2024-09-27T07:54:15 IST" duration-ms="604" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCityFilteredData -->
-        <test-method signature="VerifyCenterDropdownFilterInAllFilterSection()[pri:26, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:15 IST" name="VerifyCenterDropdownFilterInAllFilterSection" finished-at="2024-09-27T07:54:18 IST" duration-ms="3176" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCenterDropdownFilterInAllFilterSection -->
-        <test-method signature="VerifySearchFunctionalityInCenterDropdown()[pri:27, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:18 IST" name="VerifySearchFunctionalityInCenterDropdown" finished-at="2024-09-27T07:54:26 IST" duration-ms="7451" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifySearchFunctionalityInCenterDropdown -->
-        <test-method signature="VerifyCenterFilteredData()[pri:28, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:26 IST" name="VerifyCenterFilteredData" finished-at="2024-09-27T07:54:31 IST" duration-ms="5421" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyCenterFilteredData -->
-        <test-method signature="VerifyTeacherDropdownFilterInAllFilterSection()[pri:29, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:31 IST" name="VerifyTeacherDropdownFilterInAllFilterSection" finished-at="2024-09-27T07:54:34 IST" duration-ms="2771" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyTeacherDropdownFilterInAllFilterSection -->
-        <test-method signature="VerifySearchFunctionalityInTeacherDropdown()[pri:30, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:34 IST" name="VerifySearchFunctionalityInTeacherDropdown" finished-at="2024-09-27T07:54:42 IST" duration-ms="7524" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifySearchFunctionalityInTeacherDropdown -->
-        <test-method signature="VerifyTeacherFilteredData()[pri:31, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:42 IST" name="VerifyTeacherFilteredData" finished-at="2024-09-27T07:54:47 IST" duration-ms="5489" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyTeacherFilteredData -->
-        <test-method signature="VerifyPgmOrganizerDropdownFilterInAllFilterSection()[pri:32, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:47 IST" name="VerifyPgmOrganizerDropdownFilterInAllFilterSection" finished-at="2024-09-27T07:54:50 IST" duration-ms="2821" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyPgmOrganizerDropdownFilterInAllFilterSection -->
-        <test-method signature="VerifySearchFunctionalityInPgmOrganizerDropdown()[pri:33, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:50 IST" name="VerifySearchFunctionalityInPgmOrganizerDropdown" finished-at="2024-09-27T07:54:57 IST" duration-ms="7457" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifySearchFunctionalityInPgmOrganizerDropdown -->
-        <test-method signature="VerifyPgmOrganizerFilteredData()[pri:34, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:54:57 IST" name="VerifyPgmOrganizerFilteredData" finished-at="2024-09-27T07:55:03 IST" duration-ms="5381" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyPgmOrganizerFilteredData -->
-        <test-method signature="VerifyResidentialCourseFilterInAllFilterSection()[pri:35, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:55:03 IST" name="VerifyResidentialCourseFilterInAllFilterSection" finished-at="2024-09-27T07:55:06 IST" duration-ms="2939" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyResidentialCourseFilterInAllFilterSection -->
-        <test-method signature="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter()[pri:36, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:55:06 IST" name="VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter" finished-at="2024-09-27T07:55:09 IST" duration-ms="3578" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyClickOnFirstCourseAfterApplyTheNonResidentialFilter -->
-        <test-method signature="VerifyAccommodationText()[pri:37, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:55:09 IST" name="VerifyAccommodationText" finished-at="2024-09-27T07:55:13 IST" duration-ms="3693" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyAccommodationText -->
-        <test-method signature="verifyNonResidentialCoursees()[pri:38, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:55:13 IST" name="verifyNonResidentialCoursees" finished-at="2024-09-27T07:55:17 IST" duration-ms="4155" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyNonResidentialCoursees -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_015_BX_FC@394df057]" started-at="2024-09-27T07:55:17 IST" name="tearDown" finished-at="2024-09-27T07:55:18 IST" duration-ms="732" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_015_BX_FC -->
-      <class name="org.aol.tests.TC_012_BX_MR">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_012_BX_MR@7530ad9c]" started-at="2024-09-27T07:49:47 IST" name="setup" finished-at="2024-09-27T07:49:56 IST" duration-ms="9192" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyManualRegistrationWithOnlinePayment()[pri:0, instance:org.aol.tests.TC_012_BX_MR@7530ad9c]" started-at="2024-09-27T07:49:56 IST" name="verifyManualRegistrationWithOnlinePayment" finished-at="2024-09-27T07:50:47 IST" duration-ms="51169" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyManualRegistrationWithOnlinePayment -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_012_BX_MR@7530ad9c]" started-at="2024-09-27T07:50:47 IST" name="tearDown" finished-at="2024-09-27T07:50:48 IST" duration-ms="452" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_012_BX_MR -->
-      <class name="org.aol.tests.TC_004_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_004_BX_NC@3c3d9b6b]" started-at="2024-09-27T07:45:13 IST" name="setup" finished-at="2024-09-27T07:45:22 IST" duration-ms="8165" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyAccomodationIsNotAllowedForNonResidentialCourse()[pri:0, instance:org.aol.tests.TC_004_BX_NC@3c3d9b6b]" started-at="2024-09-27T07:45:22 IST" name="verifyAccomodationIsNotAllowedForNonResidentialCourse" finished-at="2024-09-27T07:46:09 IST" duration-ms="47362" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAccomodationIsNotAllowedForNonResidentialCourse -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_004_BX_NC@3c3d9b6b]" started-at="2024-09-27T07:46:09 IST" name="tearDown" finished-at="2024-09-27T07:46:09 IST" duration-ms="587" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_004_BX_NC -->
-      <class name="org.aol.tests.TC_008_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_008_BX_NC@4e50c791]" started-at="2024-09-27T07:49:05 IST" name="setup" finished-at="2024-09-27T07:49:12 IST" duration-ms="7418" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifySuperAdminEditGeoRestriction()[pri:0, instance:org.aol.tests.TC_008_BX_NC@4e50c791]" started-at="2024-09-27T07:49:12 IST" name="verifySuperAdminEditGeoRestriction" finished-at="2024-09-27T07:49:46 IST" duration-ms="34201" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySuperAdminEditGeoRestriction -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_008_BX_NC@4e50c791]" started-at="2024-09-27T07:49:46 IST" name="tearDown" finished-at="2024-09-27T07:49:47 IST" duration-ms="609" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_008_BX_NC -->
-      <class name="org.aol.tests.TC_006_BX_NC">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:org.aol.tests.TC_006_BX_NC@5fbe4146]" started-at="2024-09-27T07:47:05 IST" name="setup" finished-at="2024-09-27T07:47:13 IST" duration-ms="8182" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyCreationOfNewCourseBySuperAdmin()[pri:0, instance:org.aol.tests.TC_006_BX_NC@5fbe4146]" started-at="2024-09-27T07:47:13 IST" name="verifyCreationOfNewCourseBySuperAdmin" finished-at="2024-09-27T07:48:01 IST" duration-ms="47742" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCreationOfNewCourseBySuperAdmin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.aol.tests.TC_006_BX_NC@5fbe4146]" started-at="2024-09-27T07:48:01 IST" name="tearDown" finished-at="2024-09-27T07:48:02 IST" duration-ms="639" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- org.aol.tests.TC_006_BX_NC -->
-    </test> <!-- chrometest -->
-  </suite> <!-- Suite -->
+      </class> <!-- org.aol.testsapis.TC_001_BX_OrganizationApi -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

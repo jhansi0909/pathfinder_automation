@@ -5,6 +5,7 @@ import java.util.Date;
 import java.util.List;
 
 import org.aol.testbase.BaseClass;
+import org.aol.testbase.EmailSender;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -14,7 +15,6 @@ import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.Status;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
-import org.aol.testbase.EmailSender;
 
 public class ExtentReportManager implements ITestListener
 {

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="org.aol.utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="chrometest(failed)">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="org.aol.testsapis.TC_001_BX_OrganizationApi">
+        <methods>
+          <include name="testGetOrganization"/>
+          <include name="setUp1"/>
+          <include name="tearDown2"/>
+          <include name="tearDown"/>
+          <include name="testGetTenantIds"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- org.aol.testsapis.TC_001_BX_OrganizationApi -->
+    </classes>
+  </test> <!-- chrometest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

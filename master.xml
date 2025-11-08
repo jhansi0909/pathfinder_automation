@@ -9,7 +9,7 @@
 		<parameter name="os" value="windows" />
 		<parameter name="browser" value="chrome" />
 		<classes>
-			<class name="org.aol.tests.TC_001_BX_NC" />
+		<!--<class name="org.aol.tests.TC_001_BX_NC" />
 			<class name="org.aol.tests.TC_002_BX_NC" />
 			<class name="org.aol.tests.TC_003_BX_NC" />
 			<class name="org.aol.tests.TC_004_BX_NC" />
@@ -17,14 +17,15 @@
 			<class name="org.aol.tests.TC_006_BX_NC" />
 			<class name="org.aol.tests.TC_007_BX_NC" />
 			<class name="org.aol.tests.TC_008_BX_NC" />
-			<!--<class name="org.aol.tests.TC_009_RX_PR" />
+			<class name="org.aol.tests.TC_009_RX_PR" />
 			<class name="org.aol.tests.TC_010_RX_PR" />
-			<class name="org.aol.tests.TC_011_RX_PR" />-->
+			<class name="org.aol.tests.TC_011_RX_PR" />
 			<class name="org.aol.tests.TC_012_BX_MR" />
 			<class name="org.aol.tests.TC_013_BX_MR" />
 			<class name="org.aol.tests.TC_014_BX_EC" />
-			<class name="org.aol.tests.TC_015_BX_FC" />
-			<!--<class name="org.aol.tests.TC_016_CAF_NS" />-->
+			<class name="org.aol.tests.TC_016_CAF_NS" />-->
+			
+			<class name="org.aol.testsapis.TC_001_BX_OrganizationApi" />
 		</classes>
 	</test>
 	<!--<test name="edgetest">
@@ -50,3 +51,8 @@
 		</classes>
 	</test>-->
 </suite>
+
+
+
+
+

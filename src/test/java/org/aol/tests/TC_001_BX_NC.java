@@ -1,5 +1,6 @@
 package org.aol.tests;
 
+import java.io.IOException;
 import java.time.Duration;
 
 import org.aol.pages.AccommodationPage;
@@ -13,6 +14,7 @@ import org.aol.pages.LoginPage;
 import org.aol.pages.ReviewDetailsPage;
 import org.aol.pages.TimeAndVenuePage;
 import org.aol.testbase.BaseClass;
+import org.aol.testsapis.TC_001_BX_OrganizationApi;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -105,8 +107,8 @@ public class TC_001_BX_NC extends BaseClass
 	}
 
 	@Test(dependsOnMethods= {"verifyLoginWithValidCredentials"}, priority=5, groups = {"regression"})
-	public void verifyNextButtonForBasicDetailsPage() 
-	{
+	public void verifyNextButtonForBasicDetailsPage() throws IOException, InterruptedException 
+	{			
 		logger.info("**** Starting BX_NC_TC_005_Next_Button_Test  ****");
 
 		logger.info("User should be on Basic Details Page.");
@@ -114,9 +116,14 @@ public class TC_001_BX_NC extends BaseClass
 
 		logger.info("User should click on teaching this course radio button.");
 		basicDetailsPage.clickOnTeachingThisCourseRadioBtn();
-
+		TC_001_BX_OrganizationApi organizationApi = new TC_001_BX_OrganizationApi();
+		organizationApi.testGetTenantIds(properties.getProperty("countryCode"));
+		
 		logger.info("User should select the organization.");
 		basicDetailsPage.clickOnSelectOrgnizationBtn();
+		Thread.sleep(2000);
+		
+		organizationApi.testGetOrganization();
 		basicDetailsPage.selectOrganization(0);
 
 		logger.info("User should scroll down to next button.");

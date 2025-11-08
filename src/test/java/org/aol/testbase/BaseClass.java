@@ -115,7 +115,8 @@ public class BaseClass
 		}
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
-		driver.get(properties.getProperty("appURL"));
+		System.out.println("country code is :"+properties.getProperty("countryCode"));
+		driver.get(properties.getProperty("appURL1")+properties.getProperty("countryCode")+properties.getProperty("appURL2"));
 		driver.manage().window().maximize();
 	}
 	@AfterClass(groups = {"sanity", "regression", "master"})
