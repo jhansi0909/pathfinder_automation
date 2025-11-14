@@ -1,8 +1,8 @@
 package org.aol.testbase;
 
 import java.io.File;
-import java.io.FileReader;
 import java.io.IOException;
+import java.io.InputStream;
 import java.net.URL;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
@@ -30,7 +30,6 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeTest;
-import org.testng.annotations.Parameters;
 
 import com.google.common.io.Files;
 
@@ -44,10 +43,14 @@ public class BaseClass
 	@BeforeClass(groups = {"sanity", "regression", "master"})
 	public void setup() throws IOException 
 	{
-		// Loading properties file
-		FileReader file = new FileReader(".//src//test//resources//config.properties");
+		// Loading properties file from classpath (works on all platforms and environments)
+		InputStream inputStream = getClass().getClassLoader().getResourceAsStream("config.properties");
+		if (inputStream == null) {
+			throw new IOException("Unable to find config.properties in classpath");
+		}
 		properties = new Properties();
-		properties.load(file);
+		properties.load(inputStream);
+		inputStream.close();
 
 		// Loading log4j
 		logger = LogManager.getLogger(this.getClass());
