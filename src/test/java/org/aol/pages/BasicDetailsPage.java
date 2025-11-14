@@ -15,13 +15,13 @@ public class BasicDetailsPage extends BasePage
 		super(driver);
 	}
 	/************************* Elements *************************/
-	@FindBy(xpath="//span[text()='Basic Details']") 
+	@FindBy(xpath="//*[normalize-space(text())='Basic Details']") 
 	public WebElement basicDetailsHeading;
 	
 	@FindBy(xpath="//input[@type='radio' and @value='I_AM_TEACHING']") 
 	WebElement teachingThisCourseRadioCheck;
 
-	@FindBy(xpath="//button[@id='I_AM_TEACHING']") 
+	@FindBy(xpath="//button[@value='I_AM_TEACHING']")
 	public WebElement teachingThisCourseRadioBtn;
 	
 	@FindBy(xpath="//button[@value='I_AM_CO_TEACHING']") 
@@ -108,11 +108,8 @@ public class BasicDetailsPage extends BasePage
 	
 	public boolean verifyTeachingThisCourseFieldIsSelected() 
 	{
-		if(teachingThisCourseRadioCheck.isSelected()) 
-		{
-			return true;
-		}
-		return false;
+		return teachingThisCourseRadioBtn.getAttribute("aria-checked").equals("true");
+
 	}
 	
 	public boolean verifyCoTeachingThisCourseFieldIsDisplayed() 
@@ -126,11 +123,7 @@ public class BasicDetailsPage extends BasePage
 	
 	public boolean verifyCoTeachingThisCourseFieldIsSelected() 
 	{
-		if(coTeachingThisCourseRadioBtn.isDisplayed()) 
-		{
-			return true;
-		}
-		return false;
+		return coTeachingThisCourseRadioBtn.getAttribute("aria-checked").equals("true");
 	}
 	
 	public boolean verifyOrganizingThisCourseFieldIsDiplayed() 
@@ -144,11 +137,8 @@ public class BasicDetailsPage extends BasePage
 	
 	public boolean verifyOrganizingThisCourseFieldIsSelected() 
 	{
-		if(organizingThisCourseRadioCheck.isSelected()) 
-		{
-			return true;
-		}
-		return false;
+		return organizingThisCourseRadioBtn.getAttribute("aria-checked").equals("true");
+
 	}
 	
 	public void selectOrganization(int index)

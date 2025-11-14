@@ -40,10 +40,9 @@ public class BaseClass
 	public Logger logger;
 	public Properties properties;
 
-	//setUp Method
+	//setUp Method - Auto-detects OS, reads browser from config.properties
 	@BeforeClass(groups = {"sanity", "regression", "master"})
-	@Parameters({"os","browser"})
-	public void setup(String os,String br) throws IOException 
+	public void setup() throws IOException 
 	{
 		// Loading properties file
 		FileReader file = new FileReader(".//src//test//resources//config.properties");
@@ -53,20 +52,40 @@ public class BaseClass
 		// Loading log4j
 		logger = LogManager.getLogger(this.getClass());
 
+		// Get browser from config.properties
+		String br = properties.getProperty("browser", "chrome"); // default to chrome if not specified
+		logger.info("Browser from config: " + br);
+		System.out.println("Browser from config: " + br);
+
+		// Auto-detect OS
+		String osName = System.getProperty("os.name").toLowerCase();
+		String detectedOS = "unknown";
+		
+		if (osName.contains("win")) {
+			detectedOS = "windows";
+		} else if (osName.contains("nix") || osName.contains("nux") || osName.contains("aix")) {
+			detectedOS = "linux";
+		} else if (osName.contains("mac")) {
+			detectedOS = "mac";
+		}
+		
+		logger.info("Detected OS: " + detectedOS);
+		System.out.println("Detected OS: " + detectedOS);
+
 		// Setting Execution Environment
 		if(properties.getProperty("execution_env").equalsIgnoreCase("remote"))
 		{
 			DesiredCapabilities capabilities=new DesiredCapabilities();
-			//Setting Os
-			if(os.equalsIgnoreCase("windows"))
+			//Setting Os based on auto-detection
+			if(detectedOS.equalsIgnoreCase("windows"))
 			{
 				capabilities.setPlatform(Platform.WINDOWS);
 			}
-			else if(os.equalsIgnoreCase("linux"))
+			else if(detectedOS.equalsIgnoreCase("linux"))
 			{
 				capabilities.setPlatform(Platform.LINUX);
 			}
-			else if (os.equalsIgnoreCase("mac"))
+			else if (detectedOS.equalsIgnoreCase("mac"))
 			{
 				capabilities.setPlatform(Platform.MAC);
 			}
@@ -88,8 +107,8 @@ public class BaseClass
 		//Setting Local Env.
 		if(properties.getProperty("execution_env").equalsIgnoreCase("local"))
 		{
-			//Setting linux
-			if (os.equalsIgnoreCase("linux") && br.equalsIgnoreCase("chrome")) 
+			//Setting linux headless mode
+			if (detectedOS.equalsIgnoreCase("linux") && br.equalsIgnoreCase("chrome")) 
 			{
 				System.setProperty("webdriver.chrome.driver", "/usr/bin/chromedriver");
 				ChromeOptions options = new ChromeOptions(); 

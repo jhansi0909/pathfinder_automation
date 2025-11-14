@@ -32,7 +32,7 @@ public class HomePage extends BasePage
 	@FindBy(xpath="//div[contains(@class,'flex h-16')]") 
 	WebElement emptySpace;
 
-	@FindBy(xpath="//button[text()='Courses']") 
+	@FindBy(xpath="//p[text()='Program']") 
 	public WebElement courseLink;
 
 	@FindBy(xpath="//a[text()='New Course']") 
