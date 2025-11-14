@@ -52,7 +52,7 @@ public class TC_001_BX_NC extends BaseClass
 	}
 
 	@Test(dependsOnMethods= {"verifyLoginWithValidCredentials"}, priority=2, groups = {"regression"})
-	public void verifyTeachingThisCourse() 
+	public void verifyTeachingThisCourse()
 	{
 		logger.info("**** Starting BX_NC_TC_002_Teaching_This_Course_Radio_Button_Test  ****");
 
@@ -82,18 +82,8 @@ public class TC_001_BX_NC extends BaseClass
 	{
 		logger.info("**** Starting BX_NC_TC_003_Co-Teaching_This_Course_Radio_Button_Test  ****");
 
-		logger.info("User should be on Home Page.");
-		HomePage homePage = new HomePage(driver);
-
-		logger.info("User should click on courses link.");
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.visibilityOf(homePage.courseLink));
-		homePage.clickOnCourseLink();
-
-		logger.info("User should click on new course link.");
-		homePage.clickOnNewCourseLink();
-
 		logger.info("User should be on Basic Details Page.");
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 		BasicDetailsPage basicDetailsPage = new BasicDetailsPage(driver);
 		wait.until(ExpectedConditions.visibilityOf(basicDetailsPage.basicDetailsHeading));
 
