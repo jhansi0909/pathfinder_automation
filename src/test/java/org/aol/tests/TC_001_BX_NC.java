@@ -136,7 +136,7 @@ public class TC_001_BX_NC extends BaseClass
 
 		logger.info("Verification of next button on Basic Details Page.");
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
-		Assert.assertTrue(courseDetailsPage.isCourseDetailsPageDisplayed());
+		Assert.assertTrue(courseDetailsPage.courseType.isDisplayed(),"Course Type is not displayed.");
 	}
 
 	@Test(dependsOnMethods= {"verifyNextButtonForBasicDetailsPage"}, priority=6, groups = {"regression"})

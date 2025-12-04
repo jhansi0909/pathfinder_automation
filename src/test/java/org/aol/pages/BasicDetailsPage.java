@@ -42,8 +42,11 @@ public class BasicDetailsPage extends BasePage
 	@FindBy(xpath="//div[@class='truncate']") 
 	WebElement selectedOrganization;
 	
-	@FindBy(xpath="//button[contains(@class,'text-sm w-80')]") 
+	@FindBy(xpath="//button[@id='courses-add-basic-details-organization-select']") 
 	public WebElement selectOrgnizationBtn;
+
+	@FindBy(id = "courses-add-basic-details-program-organizer-multi-select")
+	public WebElement programOrganizer;	
 	
 	@FindBy(xpath="//div[text()='Art of Living Foundation Canada']") 
 	public WebElement AOLFoundationCanada;
@@ -72,7 +75,9 @@ public class BasicDetailsPage extends BasePage
 	
 	public void clickOnSelectOrgnizationBtn()
 	{
-		selectOrgnizationBtn.click();
+		if(selectOrgnizationBtn.isEnabled()) {
+			selectOrgnizationBtn.click();
+		}
 	}
 	public void clickOnAOLFoundationCanada()
 	{

@@ -17,13 +17,13 @@ public class CourseDetailsPage extends BasePage
 
 	/************************* Elements *************************/
 
-	@FindBy(xpath="//span[text()='Course Details']") 
-	WebElement courseDetailsHeading;
+	@FindBy(xpath="//p[text()='Course Type']") 
+	public WebElement courseType;
 	
-	@FindBy(xpath="//button[contains(@class,'px-4 text-sm')]") 
+	@FindBy(xpath = "//*[@id='courses-add-course-details-course-type-select']")
 	public WebElement courseTypeDropDownBtn;
 	
-	@FindBys(@FindBy(xpath="//div[@class='truncate']")) 
+	@FindBys(@FindBy(xpath="//div[@cmdk-item]/div")) 
 	List<WebElement> listOfCourseTypes;
 
 	@FindBy(xpath="//div[text()='Sahaj Samadhi Meditation']") 
@@ -262,14 +262,7 @@ public class CourseDetailsPage extends BasePage
 		}
 	}
 
-	public boolean isCourseDetailsPageDisplayed() 
-	{
-		if(courseDetailsHeading.isDisplayed()) 
-		{
-			return true;
-		}
-		return false;
-	}
+
 	public boolean isCourseTypeIsRequiredFieldErrorMsgDisplayed() 
 	{
 		if(courseTypeIsRequiredErrorMsg.isDisplayed()) 
@@ -372,5 +365,16 @@ public class CourseDetailsPage extends BasePage
 	public String selectedTeacher() 
 	{
 		return teacherFieldDisabled.getAttribute("disabled value");
+	}
+	public void selectCourseType(String courseType)
+	{
+		courseTypeDropDownBtn.click();
+		for (WebElement course : listOfCourseTypes) {
+			if (course.getText().trim().equals(courseType)) {
+				course.click();
+				break;
+			}
+		}
+
 	}
 }
