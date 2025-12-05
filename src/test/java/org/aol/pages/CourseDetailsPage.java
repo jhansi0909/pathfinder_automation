@@ -125,6 +125,14 @@ public class CourseDetailsPage extends BasePage
 	{
 		courseTypeDropDownBtn.click();
 	}
+	public boolean isCourseTypeDisplayed()
+	{
+		if(courseType.isDisplayed()) 
+		{
+			return true;
+		}
+		return false;
+	}
 	
 	public void clickOnSahajSamadhiMeditation()
 	{

@@ -35,7 +35,7 @@ public class HomePage extends BasePage
 	@FindBy(xpath="//p[text()='Program']") 
 	public WebElement courseLink;
 
-	@FindBy(xpath="//a[text()='New Course']") 
+	@FindBy(xpath="//a[normalize-space()='New Course']") 
 	WebElement newCourseLink;
 	
 	@FindBy(xpath="//a[text()='Find Course']") 

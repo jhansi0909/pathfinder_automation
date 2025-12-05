@@ -16,8 +16,14 @@ public class FeesPage extends BasePage
 
 	/************************* Elements *************************/
 
-	@FindBy(xpath="//div[text()='Fees']")
+	@FindBy(xpath="//p[text()='Fees']")
 	public WebElement feesTitle;
+	
+	@FindBy(xpath="//p[text()='Standard']")
+	public WebElement selectStandard;
+	
+	@FindBy(xpath="//p[text()='Adaptive']")
+	public WebElement selectAdaptive;
 
 	@FindBy(xpath="//div[contains(text(),'There is no price set')]")
 	public WebElement NoPriceSetForCurrentSettingsMsg;
@@ -75,6 +81,11 @@ public class FeesPage extends BasePage
 			return true;
 		}
 		return false;
+	}
+	
+	public void clickOnAdaptiveFee()
+	{
+		selectAdaptive.click();
 	}
 
 	public boolean isNoPriceSetMsgDisplayed()

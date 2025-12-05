@@ -109,7 +109,7 @@ public class TimeAndVenuePage extends BasePage
 	@FindBys(@FindBy(xpath="//div[@role='option']")) 
 	List<WebElement> listOfTimeZones;
 
-	@FindBy(xpath="//button[contains(@class,'gap-2')]")
+	@FindBy(xpath="//button[@id='courses-add-time-and-venue-schedule-1-date-button']")
 	WebElement selectDateButton;
 
 	@FindBy(xpath="//div[@class='text-[20px] capitalize']")
@@ -136,7 +136,7 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//button[contains(@name,'end')]//div//div//div")
 	WebElement selectedEndTime;
 
-	@FindBy(xpath="//button[@name='TimeSelector schedules[0].start']")
+	@FindBy(xpath="(//button[@id='step-3-timeselectordropdown-trigger'])[1]")
 	WebElement startTimeInspectorButton;
 
 	@FindBy(xpath="//input[@name='schedules[0].start-hours']")
@@ -145,7 +145,7 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//input[@name='schedules[0].start-minutes']")
 	WebElement startMinutesField;
 
-	@FindBy(xpath="//button[@name='TimeSelector schedules[0].end']")
+	@FindBy(xpath="(//button[@id='step-3-timeselectordropdown-trigger'])[2]")
 	WebElement endTimeInspectorButton;
 
 	@FindBy(xpath="//input[@name='schedules[0].end-hours']")
@@ -157,7 +157,7 @@ public class TimeAndVenuePage extends BasePage
 	@FindBy(xpath="//div[contains(@class,'w-12')]")
 	List<WebElement> listOfAMandPM;
 
-	@FindBy(xpath="//div[text()='Add']")
+	@FindBy(xpath="//button[@id='courses-add-time-and-venue-schedule-1-add-button']")
 	WebElement addSessionButton;
 
 	@FindBy(xpath="(//button[text()='Delete'])[2]")
@@ -214,6 +214,19 @@ public class TimeAndVenuePage extends BasePage
 	{
 		exsitingVenueSaveButton.click();
 	}
+//	public boolean verifyVenueIsExisting() {
+//
+//	    if (exsitingVenueRadioButton.isSelected()) {
+//	        System.out.println("Existing venue is already selected.");
+//	        return true;   // venue already selected
+//	    } 
+//	    else {
+//	        System.out.println("Existing venue is NOT selected. Clicking View All button...");
+//	        viewAllButton.click();
+//	        return false;  // venue was not selected
+//	    }
+//	}
+
 	public boolean isExstingVenueSelected()
 	{
 		if(exsitingVenueRadioButton.isDisplayed()) 

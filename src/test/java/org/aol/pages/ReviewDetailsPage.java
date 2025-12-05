@@ -29,8 +29,8 @@ public class ReviewDetailsPage extends BasePage
 	@FindBy(xpath="//button[text()='Cancel']")
 	WebElement cancelButton;
 	
-	@FindBy(xpath="//button[text()='Continue']")
-	public WebElement continueButton;
+	@FindBy(xpath="//button[@id='course-details-details-countinue-button']")
+	public WebElement submitButton;
 	
 	@FindBy(xpath="//div[@id='step-2-geo-restriction-toggle']//button[@id='false']") 
 	WebElement geoRestrictionNoButton;
@@ -79,17 +79,17 @@ public class ReviewDetailsPage extends BasePage
 		}
 		return false;
 	}
-	public boolean isContinueBtnDisplayed()
+	public boolean isSubmitBtnDisplayed()
 	{
-		if(continueButton.isDisplayed()) 
+		if(submitButton.isDisplayed()) 
 		{
 			return true;
 		}
 		return false;
 	}
-	public void clickOnContinueButton()
+	public void clickOnSubmitButton()
 	{
-		continueButton.click();
+		submitButton.click();
 	}
 	
 	public void selectRequiredEditBox(int index)

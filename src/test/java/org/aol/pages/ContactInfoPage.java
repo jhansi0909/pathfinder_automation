@@ -17,13 +17,13 @@ public class ContactInfoPage extends BasePage
 	@FindBy(xpath=" //span[text()='Contact Info']")
 	public WebElement contactInfoHeading;
 	
-	@FindBy(xpath="//input[@placeholder='Enter contact name']")
+	@FindBy(xpath="//input[@id='step-6-contact-name-0']")
 	public WebElement contactNameField;
 	
-	@FindBy(xpath="//input[@placeholder='Enter contact email']")
+	@FindBy(xpath="//input[@id='step-6-contact-email-0']")
 	public WebElement contactEmailField;
 	
-	@FindBy(xpath="//input[@placeholder='Enter contact number']")
+	@FindBy(xpath="//input[@id='step-6-contact-number-0']")
 	public WebElement contactNumberField;
 	
 	@FindBy(xpath="//textarea[@placeholder='Enter course email']")

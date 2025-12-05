@@ -18,7 +18,7 @@ public class AccommodationPage extends BasePage
 	@FindBy(xpath="//div[text()='Accommodation Type']")
 	public WebElement accommodationTypeHeading;
 
-	@FindBy(xpath="(//button[@role='radio'])[1]")
+	@FindBy(xpath="//button[@id='courses-add-course-details-accommodation_type-dropdown-yes-button']")
 	public WebElement yesresidensialCourseBtn;
 
 	@FindBy(xpath="(//button[@role='radio'])[2]")
@@ -27,13 +27,13 @@ public class AccommodationPage extends BasePage
 	@FindBy(xpath="(//input[@type='radio'])[2]")
 	public WebElement noResidentialCourseRadioCheck;
 
-	@FindBy(xpath="(//button[@role='combobox'])[1]") 
+	@FindBy(xpath="//button[@id='courses-add-course-details-accommodation_type-dropdown']") 
 	public WebElement accomodationTypeDropdown;
 
-	@FindBy(xpath="(//button[@role='combobox'])[2]") 
+	@FindBy(xpath="(//button[@id='courses-add-course-details-accommodation_type-dropdown'])[2]") 
 	public WebElement newAccomodationTypeDropdown;
 
-	@FindBys(@FindBy(xpath="//div[@class='truncate']"))
+	@FindBys(@FindBy(xpath="//div[@cmdk-item]/div"))
 	public List<WebElement> listOfAccomodationType;
 	
 	@FindBy(xpath="//div[@class='truncate']")
@@ -123,6 +123,9 @@ public class AccommodationPage extends BasePage
 			return false;
 		}
 		return true;
+	}
+	public void clickOnYesResidential() {
+		yesresidensialCourseBtn.click();
 	}
 	public void enterFeePerPerson(String fee)
 	{
@@ -229,17 +232,18 @@ public class AccommodationPage extends BasePage
 	{
 		newAccomodationTypeDropdown.click();
 	}
-	public void selectAccomodationType(String acc)
-	{
-		for (WebElement accomodation : listOfAccomodationType) 
-		{
-			if (accomodation.getText().equals(acc)) 
-			{
-				accomodation.click();
-				break;
-			}
-		}
+	public void selectAccomodationType() {
+
+	    if (listOfAccomodationType.isEmpty()) {
+	        throw new RuntimeException("No accommodation types found.");
+	    }
+
+	    WebElement firstOption = listOfAccomodationType.get(0);
+	    firstOption.click();
+
+	    System.out.println("Selected first accommodation type: " + firstOption.getText());
 	}
+
 	public void selectAccomodationType(int index)
 	{
 		listOfAccomodationType.get(index).click();

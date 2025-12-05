@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="org.aol.testsapis.TC_001_BX_OrganizationApi">
+      <class name="org.aol.tests.LoginAndCreateCourse">
         <methods>
-          <include name="testGetOrganization"/>
           <include name="setUp1"/>
+          <include name="verifyIAMTeachingCourseCreation"/>
           <include name="tearDown2"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- org.aol.testsapis.TC_001_BX_OrganizationApi -->
+      </class> <!-- org.aol.tests.LoginAndCreateCourse -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

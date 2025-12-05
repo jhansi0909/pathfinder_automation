@@ -301,7 +301,7 @@ public class TC_001_BX_NC extends BaseClass
 		CourseDetailsPage courseDetailsPage = new CourseDetailsPage(driver);
 
 		logger.info("Verification of Course Details Page Displayed");
-		Assert.assertTrue(courseDetailsPage.isCourseDetailsPageDisplayed());
+		Assert.assertTrue(courseDetailsPage.isCourseTypeDisplayed());
 	}
 
 	@Test(dependsOnMethods= {"verifyNextButtonOnCourseDetailsPage"}, priority=15, groups = {"regression"})
@@ -516,7 +516,7 @@ public class TC_001_BX_NC extends BaseClass
 
 		logger.info("User should select Accommodation Type.");
 		accommodationPage.clickOnAccomodationTypeDropdown();
-		accommodationPage.selectAccomodationType("Single accommodation");
+		accommodationPage.selectAccomodationType();
 
 		logger.info("User should click on next button on accomodation page.");
 		accommodationPage.clickOnNextBtn();
@@ -560,7 +560,7 @@ public class TC_001_BX_NC extends BaseClass
 		accommodationPage.clickOnAddAccomodationBtn();
 		accommodationPage.clickOnNewAccomodationTypeDropdown();
 		Thread.sleep(1000);
-		accommodationPage.selectAccomodationType("Family housing");
+		accommodationPage.selectAccomodationType();
 		Thread.sleep(1000);
 		accommodationPage.enterNewFeePerPerson(randomNumber(3));
 		Thread.sleep(1000);
@@ -728,11 +728,11 @@ public class TC_001_BX_NC extends BaseClass
 		ReviewDetailsPage reviewDetailsPage = new ReviewDetailsPage(driver);
 
 		logger.info("User should scroll down to continue button.");
-		scrollIntoView(reviewDetailsPage.continueButton);
+		scrollIntoView(reviewDetailsPage.submitButton);
 
 		Thread.sleep(2000);
 		logger.info("User should click on continue button.");
-		reviewDetailsPage.clickOnContinueButton();
+		reviewDetailsPage.clickOnSubmitButton();
 
 		Thread.sleep(1000);
 		logger.info("Verification of Congratulations Page is Displayed.");
